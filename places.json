@@ -3390,6 +3390,570 @@
      "Ostankino Pond"
     ]
    }
+  },
+  {
+   "id": "ivanovskaya-gorka",
+   "km": 2.6,
+   "n": {
+    "ru": "Ивановская горка и Хитровка",
+    "en": "Ivanovskaya Hill and Khitrovka"
+   },
+   "d": {
+    "ru": "Маршрут «Афиши» для вечерней прогулки: от Забелина к монастырю, затем во все закоулки Хитровки.",
+    "en": "An Afisha evening route: from Zabelina Street to the convent, then into every corner of Khitrovka."
+   },
+   "pts": [
+    [
+     55.7548,
+     37.6388
+    ],
+    [
+     55.7545,
+     37.6415
+    ],
+    [
+     55.7536,
+     37.6428
+    ],
+    [
+     55.7525,
+     37.6437
+    ],
+    [
+     55.752,
+     37.6452
+    ],
+    [
+     55.754,
+     37.646
+    ],
+    [
+     55.7565,
+     37.6452
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "улица Забелина",
+     "Ивановский монастырь",
+     "Малый Ивановский переулок",
+     "Подколокольный переулок",
+     "Хитровская площадь",
+     "Подкопаевский переулок",
+     "Покровский бульвар"
+    ],
+    "en": [
+     "Zabelina St",
+     "Ivanovsky Convent",
+     "Maly Ivanovsky Lane",
+     "Podkolokolny Lane",
+     "Khitrovskaya Square",
+     "Podkopayevsky Lane",
+     "Pokrovsky Blvd"
+    ]
+   }
+  },
+  {
+   "id": "shvivaya-gorka",
+   "km": 3.2,
+   "n": {
+    "ru": "Швивая горка и Таганка",
+    "en": "Shvivaya Hill and Taganka"
+   },
+   "d": {
+    "ru": "Высотка, старые церкви на холме над Яузой и спуск к Новоспасскому монастырю.",
+    "en": "The high-rise, old churches on the hill above the Yauza, and the descent to Novospassky Monastery."
+   },
+   "pts": [
+    [
+     55.7471,
+     37.6425
+    ],
+    [
+     55.7462,
+     37.6448
+    ],
+    [
+     55.7455,
+     37.6465
+    ],
+    [
+     55.743,
+     37.65
+    ],
+    [
+     55.7405,
+     37.6535
+    ],
+    [
+     55.736,
+     37.655
+    ],
+    [
+     55.732,
+     37.6565
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Котельническая набережная",
+     "Швивая горка",
+     "Гончарная улица",
+     "Верхняя Радищевская улица",
+     "Таганская площадь",
+     "Народная улица",
+     "Новоспасский монастырь"
+    ],
+    "en": [
+     "Kotelnicheskaya Embankment",
+     "Shvivaya Hill",
+     "Goncharnaya St",
+     "Verkhnyaya Radishchevskaya St",
+     "Taganskaya Square",
+     "Narodnaya St",
+     "Novospassky Monastery"
+    ]
+   }
+  },
+  {
+   "id": "myasnitskaya",
+   "km": 2.8,
+   "n": {
+    "ru": "Переулки Мясницкой",
+    "en": "The lanes off Myasnitskaya"
+   },
+   "d": {
+    "ru": "Чайный дом Перлова, кривые переулки и выход к Чистым прудам.",
+    "en": "The Perlov tea house, winding lanes and the way out to Chistye Prudy."
+   },
+   "pts": [
+    [
+     55.7595,
+     37.628
+    ],
+    [
+     55.7615,
+     37.6315
+    ],
+    [
+     55.7633,
+     37.634
+    ],
+    [
+     55.7625,
+     37.6358
+    ],
+    [
+     55.7612,
+     37.6395
+    ],
+    [
+     55.761,
+     37.643
+    ],
+    [
+     55.7625,
+     37.645
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Лубянская площадь",
+     "улица Мясницкая",
+     "Банковский переулок",
+     "Кривоколенный переулок",
+     "Архангельский переулок",
+     "Чистопрудный бульвар",
+     "Покровка"
+    ],
+    "en": [
+     "Lubyanka Square",
+     "Myasnitskaya St",
+     "Bankovsky Lane",
+     "Krivokolenny Lane",
+     "Arkhangelsky Lane",
+     "Chistoprudny Blvd",
+     "Pokrovka St"
+    ]
+   }
+  },
+  {
+   "id": "balchug",
+   "km": 2.9,
+   "n": {
+    "ru": "Балчуг и «Красный Октябрь»",
+    "en": "Balchug and Red October"
+   },
+   "d": {
+    "ru": "Маршрут «Афиши» по непарадной Москве: остров, бывшая фабрика, ГЭС-2 и мост к храму.",
+    "en": "An Afisha route through unofficial Moscow: the island, the old factory, GES-2 and the bridge to the cathedral."
+   },
+   "pts": [
+    [
+     55.7488,
+     37.6252
+    ],
+    [
+     55.747,
+     37.6248
+    ],
+    [
+     55.7445,
+     37.6205
+    ],
+    [
+     55.7428,
+     37.615
+    ],
+    [
+     55.742,
+     37.6118
+    ],
+    [
+     55.7413,
+     37.6095
+    ],
+    [
+     55.7421,
+     37.6085
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Большой Москворецкий мост",
+     "улица Балчуг",
+     "Садовническая набережная",
+     "Болотная набережная",
+     "ГЭС-2",
+     "Берсеневская набережная",
+     "Патриарший мост"
+    ],
+    "en": [
+     "Bolshoy Moskvoretsky Bridge",
+     "Balchug St",
+     "Sadovnicheskaya Embankment",
+     "Bolotnaya Embankment",
+     "GES-2",
+     "Bersenevskaya Embankment",
+     "Patriarshy Bridge"
+    ]
+   }
+  },
+  {
+   "id": "ordynka",
+   "km": 2.7,
+   "n": {
+    "ru": "Большая Ордынка и обитель",
+    "en": "Bolshaya Ordynka and the convent"
+   },
+   "d": {
+    "ru": "Осенний маршрут из роликов: камерная Ордынка, Марфо-Мариинская обитель и выход к Третьяковке.",
+    "en": "An autumn route from the videos: intimate Ordynka, the Martha and Mary Convent and on to the Tretyakov."
+   },
+   "pts": [
+    [
+     55.7285,
+     37.6232
+    ],
+    [
+     55.732,
+     37.6245
+    ],
+    [
+     55.7358,
+     37.6247
+    ],
+    [
+     55.7378,
+     37.6265
+    ],
+    [
+     55.7392,
+     37.6285
+    ],
+    [
+     55.7405,
+     37.625
+    ],
+    [
+     55.7414,
+     37.6208
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Добрынинская",
+     "улица Большая Ордынка",
+     "Марфо-Мариинская обитель",
+     "Большой Толмачёвский переулок",
+     "Климентовский переулок",
+     "Лаврушинский переулок",
+     "Третьяковская галерея"
+    ],
+    "en": [
+     "Dobryninskaya metro",
+     "Bolshaya Ordynka St",
+     "Martha and Mary Convent",
+     "Bolshoy Tolmachyovsky Lane",
+     "Klimentovsky Lane",
+     "Lavrushinsky Lane",
+     "Tretyakov Gallery"
+    ]
+   },
+   "src": "tiktok",
+   "tr": 1
+  },
+  {
+   "id": "kamergersky",
+   "km": 2.2,
+   "n": {
+    "ru": "Камергерский и театральный центр",
+    "en": "Kamergersky and the theatre quarter"
+   },
+   "d": {
+    "ru": "От Охотного Ряда мимо Большого в Камергерский, дальше Столешников и Петровка.",
+    "en": "From Okhotny Ryad past the Bolshoi into Kamergersky, then Stoleshnikov and Petrovka."
+   },
+   "pts": [
+    [
+     55.757,
+     37.616
+    ],
+    [
+     55.7595,
+     37.6185
+    ],
+    [
+     55.7607,
+     37.6155
+    ],
+    [
+     55.7607,
+     37.6128
+    ],
+    [
+     55.762,
+     37.6135
+    ],
+    [
+     55.763,
+     37.6148
+    ],
+    [
+     55.7655,
+     37.6152
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Охотный Ряд",
+     "Театральная площадь",
+     "Большая Дмитровка",
+     "Камергерский переулок",
+     "Столешников переулок",
+     "Петровские линии",
+     "улица Петровка"
+    ],
+    "en": [
+     "Okhotny Ryad",
+     "Teatralnaya Square",
+     "Bolshaya Dmitrovka",
+     "Kamergersky Lane",
+     "Stoleshnikov Lane",
+     "Petrovskiye Linii",
+     "Petrovka St"
+    ]
+   },
+   "src": "tiktok",
+   "tr": 1
+  },
+  {
+   "id": "sokol",
+   "km": 3.0,
+   "n": {
+    "ru": "Посёлок Сокол и Песчаные",
+    "en": "Sokol village and the Peschanye streets"
+   },
+   "d": {
+    "ru": "Деревянные дома кооператива двадцатых годов, затем кварталы сталинок и Берёзовая роща.",
+    "en": "The wooden houses of a 1920s cooperative, then blocks of Stalin-era flats and a birch grove."
+   },
+   "pts": [
+    [
+     55.805,
+     37.515
+    ],
+    [
+     55.8068,
+     37.5105
+    ],
+    [
+     55.808,
+     37.5075
+    ],
+    [
+     55.804,
+     37.513
+    ],
+    [
+     55.8012,
+     37.5192
+    ],
+    [
+     55.801,
+     37.5245
+    ],
+    [
+     55.8018,
+     37.5262
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Сокол",
+     "улица Алабяна",
+     "посёлок Сокол",
+     "улица Левитана",
+     "Новопесчаная улица",
+     "2-я Песчаная улица",
+     "парк «Берёзовая роща»"
+    ],
+    "en": [
+     "Sokol metro",
+     "Alabyana St",
+     "Sokol village",
+     "Levitana St",
+     "Novopeschanaya St",
+     "2nd Peschanaya St",
+     "Beryozovaya Roshcha Park"
+    ]
+   }
+  },
+  {
+   "id": "krylatskoe",
+   "km": 4.4,
+   "n": {
+    "ru": "Крылатское и Живописный мост",
+    "en": "Krylatskoye and the Zhivopisny Bridge"
+   },
+   "d": {
+    "ru": "Панорамный маршрут: гребной канал, открытые холмы и красная арка моста.",
+    "en": "A panoramic route: the rowing canal, open hillsides and the red arch of the bridge."
+   },
+   "pts": [
+    [
+     55.7568,
+     37.4105
+    ],
+    [
+     55.7575,
+     37.416
+    ],
+    [
+     55.7612,
+     37.4262
+    ],
+    [
+     55.764,
+     37.433
+    ],
+    [
+     55.77,
+     37.442
+    ],
+    [
+     55.776,
+     37.448
+    ],
+    [
+     55.7795,
+     37.4515
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Крылатское",
+     "Гребной канал",
+     "Крылатская улица",
+     "Крылатские холмы",
+     "улица Нижние Мнёвники",
+     "Карамышевская набережная",
+     "Живописный мост"
+    ],
+    "en": [
+     "Krylatskoye metro",
+     "Rowing Canal",
+     "Krylatskaya St",
+     "Krylatskiye Hills",
+     "Nizhniye Mnyovniki St",
+     "Karamyshevskaya Embankment",
+     "Zhivopisny Bridge"
+    ]
+   }
+  },
+  {
+   "id": "shelepikha",
+   "km": 4.2,
+   "n": {
+    "ru": "Шелепиха и набережные Сити",
+    "en": "Shelepikha and the City embankments"
+   },
+   "d": {
+    "ru": "Вечерний маршрут из роликов: от набережной у «Берегового» вдоль воды к башням Сити.",
+    "en": "An evening route from the videos: from the Beregovoy embankment along the water to the City towers."
+   },
+   "pts": [
+    [
+     55.7595,
+     37.5095
+    ],
+    [
+     55.757,
+     37.516
+    ],
+    [
+     55.753,
+     37.5265
+    ],
+    [
+     55.749,
+     37.536
+    ],
+    [
+     55.747,
+     37.5455
+    ],
+    [
+     55.7468,
+     37.55
+    ],
+    [
+     55.7473,
+     37.5385
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "набережная у ЖК «Береговой»",
+     "Шелепихинская набережная",
+     "Причал Трёхгорный",
+     "Краснопресненская набережная",
+     "набережная Тараса Шевченко",
+     "Киевская площадь",
+     "мост «Багратион»"
+    ],
+    "en": [
+     "Beregovoy embankment",
+     "Shelepikhinskaya Embankment",
+     "Tryokhgorny pier",
+     "Krasnopresnenskaya Embankment",
+     "Taras Shevchenko Embankment",
+     "Kiyevskaya Square",
+     "Bagration Bridge"
+    ]
+   },
+   "src": "tiktok",
+   "tr": 1
   }
  ]
 }
