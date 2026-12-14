@@ -109,6 +109,14 @@ form input,form select,form textarea{width:100%;min-height:44px;font-size:16px;b
 .soft{filter:saturate(.2) brightness(1.07) contrast(.93)}
 .leaflet-tile{image-rendering:-webkit-optimize-contrast}
 #ph{margin:0 0 12px}
+#det .meta{font-size:15px;margin:0 0 8px}
+#det .meta b{font-size:18px}
+.cont{margin-top:4px}
+.cont h4{font:600 13px/1 "Golos Text",sans-serif;color:var(--mute);margin:14px 0 8px;text-transform:uppercase;letter-spacing:.04em}
+.lnk{display:block;width:100%;text-align:start;min-height:52px;padding:8px 12px;margin-bottom:6px;
+  border:1px solid var(--line);border-radius:10px;background:var(--bg)}
+.lnk b{display:block;font-weight:600}
+.lnk span{display:block;font-size:13px;color:var(--mute);margin-top:2px}
 .from{font-size:12px;font-weight:600;color:var(--red);margin:0 0 8px;text-transform:uppercase;letter-spacing:.04em}
 .strip{display:flex;gap:8px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;margin:0 -16px;padding-inline:16px}
 .strip figure{flex:none;margin:0;width:230px;scroll-snap-align:start}
@@ -152,7 +160,7 @@ const T={
   ban:'Нажмите на карту, чтобы поставить метку',osm:'OpenStreetMap',ya:'Яндекс Карты',tip:'Совет фотографу',km:'км',src:'Источник',
   fn:'Название',fl:'Ссылка (Pinterest, TikTok и др.)',fc:'Категория',fd:'Заметка',save:'Сохранить',cancel:'Отмена',del:'Удалить',
   newp:'Новое место',copy:'Скопировать мои места (JSON)',copied:'Скопировано — пришлите в чат, и я добавлю их в базу',nores:'Ничего не найдено',
-  mhint:'Хранятся только в этом браузере.',route1:'Пеший маршрут',b0:'Чистая',b1:'Улицы',b2:'Спутник',
+  mhint:'Хранятся только в этом браузере.',route1:'Пеший маршрут',hrs:'ч',mins:'мин',cont:'Продолжить рядом',walkto:'переход',mtr:'м',b0:'Чистая',b1:'Улицы',b2:'Спутник',
   ph:'Фото',phnone:'Свободных фото этого места на Викискладе не нашлось.',phfail:'Фото не загрузились — нет связи с Викискладом.',phwait:'Загружаю фото…',pin:'Pinterest',tik:'TikTok',trend:'В тренде',trhint:'Места, которые сейчас чаще всего снимают в Pinterest и TikTok',frm:'Найдено в',places:'Места',show:'Показать места',add2:'+ Место',phsrc:'Фото: Викисклад, по лицензии автора',
   rok:'Маршрут проложен по пешеходным путям OpenStreetMap (OSRM).',rbusy:'Прокладываю по улицам…',rfail:'Не удалось проложить по улицам — показана приблизительная линия и список улиц.',
   tilefail:'Карта не загружается. Проверьте интернет или попробуйте другую подложку кнопками слева сверху.'},
@@ -160,7 +168,7 @@ const T={
   ban:'Tap the map to drop a pin',osm:'OpenStreetMap',ya:'Yandex Maps',tip:'Photo tip',km:'km',src:'Source',
   fn:'Name',fl:'Link (Pinterest, TikTok, etc.)',fc:'Category',fd:'Note',save:'Save',cancel:'Cancel',del:'Delete',
   newp:'New place',copy:'Copy my places (JSON)',copied:'Copied — paste it in the chat and I will add them to the database',nores:'Nothing found',
-  mhint:'Stored in this browser only.',route1:'Walking route',b0:'Clean',b1:'Streets',b2:'Satellite',
+  mhint:'Stored in this browser only.',route1:'Walking route',hrs:'h',mins:'min',cont:'Continue nearby',walkto:'walk',mtr:'m',b0:'Clean',b1:'Streets',b2:'Satellite',
   ph:'Photos',phnone:'No freely licensed photos of this place on Wikimedia Commons.',phfail:'Photos did not load — no connection to Wikimedia Commons.',phwait:'Loading photos…',pin:'Pinterest',tik:'TikTok',trend:'Trending',trhint:'Places most photographed on Pinterest and TikTok right now',frm:'Found on',places:'Places',show:'Show places',add2:'+ Add',phsrc:'Photos: Wikimedia Commons, under each author\'s licence',
   rok:'Routed along OpenStreetMap footpaths (OSRM).',rbusy:'Routing along the streets…',rfail:'Could not route along streets — showing an approximate line and a street list.',
   tilefail:'The map is not loading. Check your connection or try another base map with the buttons at the top left.'}
@@ -268,7 +276,7 @@ async function fillPhotos(p){
 // --- real walking geometry from OSRM (runs in the viewer's browser) ---
 const RT='https://routing.openstreetmap.de/routed-foot/route/v1/foot/';
 const snapped={};let snapState='idle';
-for(const r of DB.routes){const c=st('mm.rt.'+r.id);if(c&&c.v===2)snapped[r.id]=c}
+for(const r of DB.routes){const c=st('mm.rt.'+r.id);if(c&&c.v===3)snapped[r.id]=c}
 async function snapOne(r){
   const url=RT+r.pts.map(p=>p[1]+','+p[0]).join(';')+'?overview=full&geometries=geojson&steps=true';
   const j=await (await fetch(url)).json();
@@ -276,7 +284,7 @@ async function snapOne(r){
   const g=j.routes[0],names=[];
   for(const leg of g.legs||[])for(const stp of leg.steps||[]){
     const n=(stp.name||'').trim();if(n&&names[names.length-1]!==n)names.push(n)}
-  const o={v:2,pts:g.geometry.coordinates.map(c=>[c[1],c[0]]),km:+(g.distance/1000).toFixed(1),streets:names};
+  const o={v:3,pts:g.geometry.coordinates.map(c=>[c[1],c[0]]),km:+(g.distance/1000).toFixed(1),min:Math.round(g.duration/60),streets:names};
   snapped[r.id]=o;sv('mm.rt.'+r.id,o);return o;
 }
 async function snapAll(){
@@ -288,6 +296,10 @@ async function snapAll(){
   snapState=ok?'ok':'fail';draw();if(sel)select(sel);
 }
 const L_=o=>o?(o[lang]||o.ru||''):'';
+const rmin=r=>{const s=snapped[r.id];return s&&s.min?s.min:Math.round(r.km/4.5*60)};
+const fmtT=m=>{const t=T[lang];m=Math.max(5,Math.round(m/5)*5);
+  return m>=60?Math.floor(m/60)+' '+t.hrs+(m%60?' '+(m%60)+' '+t.mins:''):m+' '+t.mins};
+const rkm=r=>(snapped[r.id]||r).km;
 function items(){
   const s=q.trim().toLowerCase();
   const m=x=>(!s||((x.n?(x.n.ru||'')+' '+(x.n.en||''):x.name||'')).toLowerCase().includes(s))&&(!onlyTrend||x.tr);
@@ -320,7 +332,7 @@ function draw(){
   const t=T[lang];
   const html=CATS.filter(c=>on.has(c)).map(c=>{
     const g=list.filter(i=>i.cat===c);if(!g.length)return'';
-    return `<h2 class="sec">${t[c]} · ${g.length}</h2>`+g.map(i=>`<button class="it${i.id===sel?' sel':''}" data-id="${esc(i.id)}"><i style="background:${c==='mine'?COL.mine:COL[c]}"></i><div><b>${i.tr?'★ ':''}${esc(L_(i.n)||i.name)}</b><span>${esc(c==='route'?i.km+' '+t.km+' · '+L_(i.d):c==='mine'?(i.note||i.link||''):L_(i.d))}</span></div></button>`).join('')}).join('');
+    return `<h2 class="sec">${t[c]} · ${g.length}</h2>`+g.map(i=>`<button class="it${i.id===sel?' sel':''}" data-id="${esc(i.id)}"><i style="background:${c==='mine'?COL.mine:COL[c]}"></i><div><b>${i.tr?'★ ':''}${esc(L_(i.n)||i.name)}</b><span>${esc(c==='route'?rkm(i)+' '+t.km+' · '+fmtT(rmin(i))+' · '+L_(i.d):c==='mine'?(i.note||i.link||''):L_(i.d))}</span></div></button>`).join('')}).join('');
   if(phone())grabText();
   $('list').innerHTML=html||`<p style="padding:16px;color:var(--mute)">${t.nores}</p>`;
   if(on.has('mine')&&mine.length)$('list').insertAdjacentHTML('beforeend',`<div style="padding:12px 16px"><button class="btn" id="cp">${t.copy}</button><p id="cpm" style="font-size:14px;color:var(--mute);margin:8px 0 0">${t.mhint}</p></div>`);
@@ -338,9 +350,12 @@ function select(id,center){
     if(center)map.fitBounds(L.latLngBounds(geo).pad(.15));
     const names=sn&&sn.streets&&sn.streets.length?sn.streets:(p.streets?(p.streets[lang]||p.streets.ru):[]);
     const note=sn?t.rok:snapState==='busy'?t.rbusy:snapState==='fail'?t.rfail:'';
-    body=`<p>${esc(L_(p.d))}</p><p><b>${(sn?sn.km:p.km)} ${t.km}</b> · ${t.route1}</p>
+    const near=(p.links||[]).map(l=>{const q=DB.routes.find(x=>x.id===l.id);return q?{q,m:l.m}:null}).filter(Boolean);
+    body=`<p class="meta"><b>${fmtT(rmin(p))}</b> · ${(sn?sn.km:p.km)} ${t.km} · ${t.route1}</p>
+      <p>${esc(L_(p.d))}</p>
       <ul class="streets">${(names||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
-      ${note?`<p class="rst">${note}</p>`:''}`}
+      ${note?`<p class="rst">${note}</p>`:''}
+      ${near.length?`<div class="cont"><h4>${t.cont}</h4>${near.map(x=>`<button class="lnk" data-go="${esc(x.q.id)}"><b>${esc(L_(x.q.n))}</b><span>${t.walkto} ${x.m<50?'&lt;50':x.m} ${t.mtr} · ${fmtT(rmin(x.q))}</span></button>`).join('')}</div>`:''}`}
   else{ll=[p.lat,p.lon];if(center)map.setView(ll,Math.max(map.getZoom(),16));
     body=p.cat==='mine'
       ?`${p.note?`<p>${esc(p.note)}</p>`:''}${p.link?`<p><a href="${esc(p.link)}" target="_blank" rel="noopener">${t.src} ↗</a></p>`:''}`
@@ -351,6 +366,7 @@ function select(id,center){
    ${p.cat!=='route'?`<div id="ph" data-for="${esc(p.id)}"><p class="rst">${t.phwait}</p></div>`:''}${body}
    <div class="lk"><a href="https://www.openstreetmap.org/?mlat=${ll[0]}&mlon=${ll[1]}#map=17/${ll[0]}/${ll[1]}" target="_blank" rel="noopener">${t.osm} ↗</a><a href="https://yandex.ru/maps/?pt=${ll[1]},${ll[0]}&z=17&l=map" target="_blank" rel="noopener">${t.ya} ↗</a>${p.cat!=='route'?`<a href="https://ru.pinterest.com/search/pins/?q=${encodeURIComponent((L_(p.n)||p.name)+' Москва')}" target="_blank" rel="noopener">${t.pin} ↗</a><a href="https://www.tiktok.com/search?q=${encodeURIComponent((L_(p.n)||p.name)+' Москва')}" target="_blank" rel="noopener">${t.tik} ↗</a>`:''}${p.cat==='mine'?`<button class="btn" id="dd">${t.del}</button>`:''}</div>`;
   if(phone()&&sheet===0)setSheet(1);
+  for(const btn of $('det').querySelectorAll('[data-go]'))btn.onclick=()=>select(btn.dataset.go,true);
   $('dx').onclick=()=>select(null);
   if(p.cat!=='route')fillPhotos(p);
   if($('dd'))$('dd').onclick=()=>{mine=mine.filter(m=>m.id!==id);sv('mm.mine',mine);select(null)};
