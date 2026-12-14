@@ -1,0 +1,3395 @@
+{
+ "version": 1,
+ "city": {
+  "ru": "Москва",
+  "en": "Moscow"
+ },
+ "places": [
+  {
+   "id": "tretyakov",
+   "cat": "museum",
+   "lat": 55.7414,
+   "lon": 37.6208,
+   "n": {
+    "ru": "Третьяковская галерея",
+    "en": "Tretyakov Gallery"
+   },
+   "d": {
+    "ru": "Главное собрание русского искусства в Лаврушинском переулке: от икон до Репина.",
+    "en": "The main collection of Russian art in Lavrushinsky Lane, from icons to Repin."
+   }
+  },
+  {
+   "id": "new-tretyakov",
+   "cat": "museum",
+   "lat": 55.7346,
+   "lon": 37.606,
+   "n": {
+    "ru": "Новая Третьяковка",
+    "en": "New Tretyakov"
+   },
+   "d": {
+    "ru": "Искусство XX века на Крымском Валу, рядом Музеон и Парк Горького.",
+    "en": "20th-century art on Krymsky Val, next to Muzeon and Gorky Park."
+   }
+  },
+  {
+   "id": "pushkin",
+   "cat": "museum",
+   "lat": 55.7473,
+   "lon": 37.605,
+   "n": {
+    "ru": "ГМИИ им. Пушкина",
+    "en": "Pushkin Museum of Fine Arts"
+   },
+   "d": {
+    "ru": "Античность, европейская живопись, импрессионисты; Волхонка, 12.",
+    "en": "Antiquity, European painting and Impressionists; 12 Volkhonka St."
+   }
+  },
+  {
+   "id": "historical",
+   "cat": "museum",
+   "lat": 55.7553,
+   "lon": 37.6178,
+   "n": {
+    "ru": "Исторический музей",
+    "en": "State Historical Museum"
+   },
+   "d": {
+    "ru": "Краснокирпичное здание на Красной площади с историей России от древности.",
+    "en": "The red-brick building on Red Square covering Russian history from antiquity."
+   }
+  },
+  {
+   "id": "armoury",
+   "cat": "museum",
+   "lat": 55.7495,
+   "lon": 37.6132,
+   "n": {
+    "ru": "Оружейная палата",
+    "en": "Kremlin Armoury"
+   },
+   "d": {
+    "ru": "Сокровищница Кремля: царские регалии, кареты, яйца Фаберже.",
+    "en": "The Kremlin treasury: royal regalia, carriages and Fabergé eggs."
+   }
+  },
+  {
+   "id": "garage",
+   "cat": "museum",
+   "lat": 55.7277,
+   "lon": 37.6013,
+   "n": {
+    "ru": "Музей «Гараж»",
+    "en": "Garage Museum"
+   },
+   "d": {
+    "ru": "Современное искусство в здании ресторана «Времена года» в Парке Горького.",
+    "en": "Contemporary art in the former Seasons restaurant building in Gorky Park."
+   }
+  },
+  {
+   "id": "ges2",
+   "cat": "museum",
+   "lat": 55.7425,
+   "lon": 37.6125,
+   "n": {
+    "ru": "ГЭС-2",
+    "en": "GES-2 House of Culture"
+   },
+   "d": {
+    "ru": "Бывшая электростанция на Болотной набережной, переделанная Ренцо Пьяно.",
+    "en": "A former power station on Bolotnaya Embankment, rebuilt by Renzo Piano."
+   }
+  },
+  {
+   "id": "polytech",
+   "cat": "museum",
+   "lat": 55.7576,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Политехнический музей",
+    "en": "Polytechnic Museum"
+   },
+   "d": {
+    "ru": "Музей науки и техники в историческом здании на Новой площади.",
+    "en": "Science and technology museum in its historic building on Novaya Square."
+   }
+  },
+  {
+   "id": "cosmonautics",
+   "cat": "museum",
+   "lat": 55.8226,
+   "lon": 37.6398,
+   "n": {
+    "ru": "Музей космонавтики",
+    "en": "Museum of Cosmonautics"
+   },
+   "d": {
+    "ru": "Под монументом «Покорителям космоса» у ВДНХ: корабли, скафандры, Белка и Стрелка.",
+    "en": "Beneath the Conquerors of Space monument by VDNKh: spacecraft, suits, Belka and Strelka."
+   }
+  },
+  {
+   "id": "mamm",
+   "cat": "museum",
+   "lat": 55.7436,
+   "lon": 37.6018,
+   "n": {
+    "ru": "Мультимедиа Арт Музей",
+    "en": "Multimedia Art Museum"
+   },
+   "d": {
+    "ru": "Фотография и медиаискусство на Остоженке — особенно интересно для фотографов.",
+    "en": "Photography and media art on Ostozhenka — a must for photographers."
+   }
+  },
+  {
+   "id": "museum-moscow",
+   "cat": "museum",
+   "lat": 55.7351,
+   "lon": 37.5938,
+   "n": {
+    "ru": "Музей Москвы",
+    "en": "Museum of Moscow"
+   },
+   "d": {
+    "ru": "История города в Провиантских складах на Зубовском бульваре.",
+    "en": "City history in the Provision Warehouses on Zubovsky Boulevard."
+   }
+  },
+  {
+   "id": "bulgakov",
+   "cat": "museum",
+   "lat": 55.7668,
+   "lon": 37.5935,
+   "n": {
+    "ru": "Музей Булгакова",
+    "en": "Bulgakov Museum"
+   },
+   "d": {
+    "ru": "«Нехорошая квартира» на Большой Садовой, 10 — рядом Патриаршие.",
+    "en": "The ‘bad apartment’ at 10 Bolshaya Sadovaya, close to Patriarch’s Ponds."
+   }
+  },
+  {
+   "id": "jewish",
+   "cat": "museum",
+   "lat": 55.7891,
+   "lon": 37.6054,
+   "n": {
+    "ru": "Еврейский музей и центр толерантности",
+    "en": "Jewish Museum and Tolerance Center"
+   },
+   "d": {
+    "ru": "Интерактивный музей в Бахметьевском гараже Мельникова и Шухова.",
+    "en": "An interactive museum in the Bakhmetevsky bus garage by Melnikov and Shukhov."
+   }
+  },
+  {
+   "id": "victory",
+   "cat": "museum",
+   "lat": 55.731,
+   "lon": 37.506,
+   "n": {
+    "ru": "Музей Победы",
+    "en": "Victory Museum"
+   },
+   "d": {
+    "ru": "Военно-исторический музей на Поклонной горе, вокруг большой парк.",
+    "en": "Military history museum on Poklonnaya Hill, set in a large park."
+   }
+  },
+  {
+   "id": "borodino",
+   "cat": "museum",
+   "lat": 55.7413,
+   "lon": 37.5434,
+   "n": {
+    "ru": "Бородинская панорама",
+    "en": "Borodino Panorama"
+   },
+   "d": {
+    "ru": "Огромное полотно Рубо о битве 1812 года на Кутузовском проспекте.",
+    "en": "Roubaud’s huge canvas of the 1812 battle on Kutuzovsky Prospekt."
+   }
+  },
+  {
+   "id": "shchusev",
+   "cat": "museum",
+   "lat": 55.752,
+   "lon": 37.604,
+   "n": {
+    "ru": "Музей архитектуры им. Щусева",
+    "en": "Shchusev Museum of Architecture"
+   },
+   "d": {
+    "ru": "Усадьба Талызиных на Воздвиженке и полуразрушенный флигель «Руина».",
+    "en": "The Talyzin estate on Vozdvizhenka with its half-ruined ‘Ruin’ wing."
+   }
+  },
+  {
+   "id": "impressionism",
+   "cat": "museum",
+   "lat": 55.7829,
+   "lon": 37.5717,
+   "n": {
+    "ru": "Музей русского импрессионизма",
+    "en": "Museum of Russian Impressionism"
+   },
+   "d": {
+    "ru": "Частный музей в бывшем цехе фабрики «Большевик».",
+    "en": "A private museum in a former Bolshevik factory building."
+   }
+  },
+  {
+   "id": "darwin",
+   "cat": "museum",
+   "lat": 55.6906,
+   "lon": 37.5617,
+   "n": {
+    "ru": "Дарвиновский музей",
+    "en": "Darwin Museum"
+   },
+   "d": {
+    "ru": "Крупнейший в Европе естественнонаучный музей — хорошо с детьми.",
+    "en": "One of Europe’s largest natural history museums — great with kids."
+   }
+  },
+  {
+   "id": "kolomenskoye",
+   "cat": "museum",
+   "lat": 55.667,
+   "lon": 37.671,
+   "n": {
+    "ru": "Коломенское",
+    "en": "Kolomenskoye"
+   },
+   "d": {
+    "ru": "Музей-заповедник на берегу Москвы-реки: шатровая церковь Вознесения, деревянный дворец.",
+    "en": "Museum-reserve on the Moskva river: the tented Church of the Ascension and a wooden palace."
+   },
+   "tip": {
+    "ru": "Церковь Вознесения красивее всего на закате со стороны реки.",
+    "en": "The Ascension church looks best at sunset from the river side."
+   }
+  },
+  {
+   "id": "tsaritsyno",
+   "cat": "museum",
+   "lat": 55.6155,
+   "lon": 37.683,
+   "n": {
+    "ru": "Царицыно",
+    "en": "Tsaritsyno"
+   },
+   "d": {
+    "ru": "Псевдоготический дворец Екатерины II, пруды и поющий фонтан.",
+    "en": "Catherine the Great’s neo-Gothic palace, ponds and a musical fountain."
+   },
+   "tip": {
+    "ru": "Фигурный мост через овраг — классический кадр.",
+    "en": "The ornamental bridge over the ravine is the classic shot."
+   }
+  },
+  {
+   "id": "kuskovo",
+   "cat": "museum",
+   "lat": 55.7356,
+   "lon": 37.809,
+   "n": {
+    "ru": "Кусково",
+    "en": "Kuskovo"
+   },
+   "d": {
+    "ru": "Усадьба Шереметевых с регулярным парком, Гротом и Голландским домиком.",
+    "en": "The Sheremetev estate with a formal garden, a Grotto and the Dutch House."
+   }
+  },
+  {
+   "id": "red-square",
+   "cat": "photo",
+   "lat": 55.7539,
+   "lon": 37.6208,
+   "n": {
+    "ru": "Красная площадь",
+    "en": "Red Square"
+   },
+   "d": {
+    "ru": "Кремль, ГУМ, Исторический музей и собор Василия Блаженного в одном кадре.",
+    "en": "The Kremlin, GUM, the Historical Museum and St Basil’s in one frame."
+   },
+   "tip": {
+    "ru": "Рано утром людей почти нет; вечером включается подсветка ГУМа.",
+    "en": "Almost empty early in the morning; GUM’s lights come on in the evening."
+   }
+  },
+  {
+   "id": "st-basil",
+   "cat": "photo",
+   "lat": 55.7525,
+   "lon": 37.6231,
+   "n": {
+    "ru": "Собор Василия Блаженного",
+    "en": "St Basil’s Cathedral"
+   },
+   "d": {
+    "ru": "Главный символ Москвы, удобнее снимать от Васильевского спуска.",
+    "en": "Moscow’s main icon, best framed from Vasilyevsky Descent."
+   },
+   "tip": {
+    "ru": "Синий час после заката.",
+    "en": "Blue hour after sunset."
+   }
+  },
+  {
+   "id": "floating-bridge",
+   "cat": "photo",
+   "lat": 55.7497,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Парящий мост в Зарядье",
+    "en": "Zaryadye Floating Bridge"
+   },
+   "d": {
+    "ru": "Консольный мост над рекой с видом на Кремль и Котельническую высотку.",
+    "en": "A cantilevered bridge over the river with views of the Kremlin and the Kotelnicheskaya tower."
+   },
+   "tip": {
+    "ru": "Закат за Кремлём, особенно летом.",
+    "en": "Sunset behind the Kremlin, especially in summer."
+   }
+  },
+  {
+   "id": "bagration",
+   "cat": "photo",
+   "lat": 55.7473,
+   "lon": 37.5385,
+   "n": {
+    "ru": "Москва-Сити и мост «Багратион»",
+    "en": "Moscow City and Bagration Bridge"
+   },
+   "d": {
+    "ru": "Небоскрёбы делового центра; лучший общий план — с Краснопресненской набережной.",
+    "en": "The business-district towers; the best wide view is from Krasnopresnenskaya Embankment."
+   },
+   "tip": {
+    "ru": "Вечером, когда зажигаются окна.",
+    "en": "In the evening when the windows light up."
+   }
+  },
+  {
+   "id": "sparrow-hills",
+   "cat": "photo",
+   "lat": 55.7106,
+   "lon": 37.5536,
+   "n": {
+    "ru": "Смотровая на Воробьёвых горах",
+    "en": "Sparrow Hills viewpoint"
+   },
+   "d": {
+    "ru": "Панорама на Лужники, Сити и центр с высокого берега.",
+    "en": "Panorama over Luzhniki, Moscow City and the centre from the high bank."
+   }
+  },
+  {
+   "id": "msu",
+   "cat": "photo",
+   "lat": 55.7033,
+   "lon": 37.5306,
+   "n": {
+    "ru": "Главное здание МГУ",
+    "en": "Moscow State University main building"
+   },
+   "d": {
+    "ru": "Самая высокая из сталинских высоток, аллея с фонтанами перед фасадом.",
+    "en": "The tallest of the Stalinist high-rises, with a fountain alley in front."
+   }
+  },
+  {
+   "id": "patriarch-bridge",
+   "cat": "photo",
+   "lat": 55.7421,
+   "lon": 37.6085,
+   "n": {
+    "ru": "Патриарший мост",
+    "en": "Patriarshy Bridge"
+   },
+   "d": {
+    "ru": "Пешеходный мост между Храмом Христа Спасителя и «Красным Октябрём» с видом на Кремль.",
+    "en": "Footbridge between Christ the Saviour Cathedral and Red October with a Kremlin view."
+   },
+   "tip": {
+    "ru": "Рассвет над Кремлём.",
+    "en": "Sunrise over the Kremlin."
+   }
+  },
+  {
+   "id": "pashkov",
+   "cat": "photo",
+   "lat": 55.7495,
+   "lon": 37.609,
+   "n": {
+    "ru": "Дом Пашкова",
+    "en": "Pashkov House"
+   },
+   "d": {
+    "ru": "Классицистский особняк на холме напротив Кремля.",
+    "en": "A neoclassical mansion on a hill facing the Kremlin."
+   }
+  },
+  {
+   "id": "novodevichy",
+   "cat": "photo",
+   "lat": 55.7262,
+   "lon": 37.5562,
+   "n": {
+    "ru": "Новодевичий монастырь",
+    "en": "Novodevichy Convent"
+   },
+   "d": {
+    "ru": "Отражение монастыря в Большом Новодевичьем пруду.",
+    "en": "The convent reflected in the Bolshoy Novodevichy Pond."
+   },
+   "tip": {
+    "ru": "Снимать с противоположного берега пруда, в безветрие.",
+    "en": "Shoot from the far side of the pond on a calm day."
+   }
+  },
+  {
+   "id": "vdnkh",
+   "cat": "photo",
+   "lat": 55.8297,
+   "lon": 37.6328,
+   "n": {
+    "ru": "ВДНХ: фонтан «Дружба народов»",
+    "en": "VDNKh: Friendship of Nations fountain"
+   },
+   "d": {
+    "ru": "Золотые фигуры, павильоны и Центральная аллея — советский ампир.",
+    "en": "Golden statues, pavilions and the Central Alley in Soviet Empire style."
+   }
+  },
+  {
+   "id": "worker",
+   "cat": "photo",
+   "lat": 55.8283,
+   "lon": 37.6463,
+   "n": {
+    "ru": "«Рабочий и колхозница»",
+    "en": "Worker and Kolkhoz Woman"
+   },
+   "d": {
+    "ru": "Скульптура Мухиной у северного входа на ВДНХ.",
+    "en": "Mukhina’s sculpture by the northern entrance to VDNKh."
+   }
+  },
+  {
+   "id": "ostankino",
+   "cat": "photo",
+   "lat": 55.8197,
+   "lon": 37.6117,
+   "n": {
+    "ru": "Останкинская башня",
+    "en": "Ostankino Tower"
+   },
+   "d": {
+    "ru": "Телебашня, красиво смотрится через Останкинский пруд.",
+    "en": "The TV tower, best seen across the Ostankino pond."
+   }
+  },
+  {
+   "id": "izmailovo",
+   "cat": "photo",
+   "lat": 55.7948,
+   "lon": 37.7495,
+   "n": {
+    "ru": "Измайловский кремль",
+    "en": "Izmailovo Kremlin"
+   },
+   "d": {
+    "ru": "Яркий деревянный «теремок» в русском стиле — очень фотогенично.",
+    "en": "A colourful wooden complex in Russian revival style — very photogenic."
+   }
+  },
+  {
+   "id": "kotelnicheskaya",
+   "cat": "photo",
+   "lat": 55.7471,
+   "lon": 37.6425,
+   "n": {
+    "ru": "Высотка на Котельнической",
+    "en": "Kotelnicheskaya Embankment Building"
+   },
+   "d": {
+    "ru": "Сталинская высотка у впадения Яузы; хорошо видна с Большого Устьинского моста.",
+    "en": "A Stalinist tower at the mouth of the Yauza; best seen from Bolshoy Ustyinsky Bridge."
+   }
+  },
+  {
+   "id": "ukraina",
+   "cat": "photo",
+   "lat": 55.7517,
+   "lon": 37.566,
+   "n": {
+    "ru": "Гостиница «Украина»",
+    "en": "Hotel Ukraina"
+   },
+   "d": {
+    "ru": "Высотка над рекой, рядом мост Богдана Хмельницкого и вид на Сити.",
+    "en": "A riverside high-rise beside the Bogdan Khmelnitsky Bridge, looking toward Moscow City."
+   }
+  },
+  {
+   "id": "nikolskaya",
+   "cat": "photo",
+   "lat": 55.7577,
+   "lon": 37.6229,
+   "n": {
+    "ru": "Никольская улица",
+    "en": "Nikolskaya Street"
+   },
+   "d": {
+    "ru": "Пешеходная улица; зимой над ней висят праздничные гирлянды.",
+    "en": "A pedestrian street hung with festive lights in winter."
+   },
+   "tip": {
+    "ru": "Декабрь–январь, вечером.",
+    "en": "December–January, in the evening."
+   }
+  },
+  {
+   "id": "mayakovskaya",
+   "cat": "photo",
+   "lat": 55.7698,
+   "lon": 37.596,
+   "n": {
+    "ru": "Метро «Маяковская»",
+    "en": "Mayakovskaya metro"
+   },
+   "d": {
+    "ru": "Ар-деко, мозаики Дейнеки в плафонах свода.",
+    "en": "Art Deco with Deineka’s mosaics in the ceiling cupolas."
+   },
+   "tip": {
+    "ru": "Снимать без вспышки, лучше в выходные утром.",
+    "en": "No flash; weekend mornings are quietest."
+   }
+  },
+  {
+   "id": "komsomolskaya",
+   "cat": "photo",
+   "lat": 55.7757,
+   "lon": 37.6545,
+   "n": {
+    "ru": "Метро «Комсомольская» (кольцевая)",
+    "en": "Komsomolskaya metro (Circle line)"
+   },
+   "d": {
+    "ru": "Жёлтый барочный зал с люстрами и мозаиками.",
+    "en": "A yellow baroque hall with chandeliers and mosaics."
+   }
+  },
+  {
+   "id": "revolution-sq",
+   "cat": "photo",
+   "lat": 55.7568,
+   "lon": 37.6215,
+   "n": {
+    "ru": "Метро «Площадь Революции»",
+    "en": "Ploshchad Revolyutsii metro"
+   },
+   "d": {
+    "ru": "Бронзовые скульптуры Манизера; нос собаки трут на удачу.",
+    "en": "Manizer’s bronze statues; people rub the dog’s nose for luck."
+   }
+  },
+  {
+   "id": "kievskaya",
+   "cat": "photo",
+   "lat": 55.7432,
+   "lon": 37.5653,
+   "n": {
+    "ru": "Метро «Киевская» (кольцевая)",
+    "en": "Kiyevskaya metro (Circle line)"
+   },
+   "d": {
+    "ru": "Мозаики в золотых рамах вдоль всего зала.",
+    "en": "Mosaics in gilded frames along the whole hall."
+   }
+  },
+  {
+   "id": "moskvoretsky",
+   "cat": "photo",
+   "lat": 55.7488,
+   "lon": 37.6252,
+   "n": {
+    "ru": "Большой Москворецкий мост",
+    "en": "Bolshoy Moskvoretsky Bridge"
+   },
+   "d": {
+    "ru": "Вид на Кремлёвскую набережную, стены и соборы.",
+    "en": "View of the Kremlin Embankment, walls and cathedrals."
+   }
+  },
+  {
+   "id": "red-october",
+   "cat": "photo",
+   "lat": 55.7413,
+   "lon": 37.6095,
+   "n": {
+    "ru": "«Красный Октябрь»",
+    "en": "Red October"
+   },
+   "d": {
+    "ru": "Кирпичные корпуса бывшей кондитерской фабрики на Берсеневской набережной.",
+    "en": "Brick buildings of the former chocolate factory on Bersenevskaya Embankment."
+   }
+  },
+  {
+   "id": "cdm",
+   "cat": "photo",
+   "lat": 55.7604,
+   "lon": 37.6248,
+   "n": {
+    "ru": "Смотровая Центрального детского магазина",
+    "en": "Central Children’s Store viewpoint"
+   },
+   "d": {
+    "ru": "Бесплатная крыша на Лубянке с видом на Кремль и центр.",
+    "en": "A free rooftop at Lubyanka overlooking the Kremlin and the centre."
+   }
+  },
+  {
+   "id": "morozov",
+   "cat": "photo",
+   "lat": 55.7517,
+   "lon": 37.5951,
+   "n": {
+    "ru": "Особняк Арсения Морозова",
+    "en": "Arseny Morozov Mansion"
+   },
+   "d": {
+    "ru": "Неомавританский замок с ракушками на Воздвиженке.",
+    "en": "A neo-Moorish ‘castle’ with shell motifs on Vozdvizhenka."
+   }
+  },
+  {
+   "id": "pertsov",
+   "cat": "photo",
+   "lat": 55.7425,
+   "lon": 37.6031,
+   "n": {
+    "ru": "Дом Перцова",
+    "en": "Pertsov House"
+   },
+   "d": {
+    "ru": "Сказочный модерн с майоликой у Пречистенской набережной.",
+    "en": "Fairy-tale Art Nouveau with majolica near Prechistenskaya Embankment."
+   }
+  },
+  {
+   "id": "khokhlovka",
+   "cat": "photo",
+   "lat": 55.7558,
+   "lon": 37.6418,
+   "n": {
+    "ru": "Хохловская площадь и Ивановская горка",
+    "en": "Khokhlovskaya Square and Ivanovskaya Hill"
+   },
+   "d": {
+    "ru": "Кривые переулки, палаты XVII века и граффити — атмосферная старая Москва.",
+    "en": "Winding lanes, 17th-century chambers and graffiti — old Moscow at its most atmospheric."
+   }
+  },
+  {
+   "id": "gorky-park",
+   "cat": "walk",
+   "lat": 55.7298,
+   "lon": 37.6011,
+   "n": {
+    "ru": "Парк Горького",
+    "en": "Gorky Park"
+   },
+   "d": {
+    "ru": "Главный городской парк: набережная, пруды, зимой каток.",
+    "en": "The main city park: embankment, ponds and an ice rink in winter."
+   }
+  },
+  {
+   "id": "neskuchny",
+   "cat": "walk",
+   "lat": 55.718,
+   "lon": 37.588,
+   "n": {
+    "ru": "Нескучный сад",
+    "en": "Neskuchny Garden"
+   },
+   "d": {
+    "ru": "Тенистые овраги и мостики между Парком Горького и Воробьёвыми горами.",
+    "en": "Shady ravines and footbridges between Gorky Park and Sparrow Hills."
+   }
+  },
+  {
+   "id": "muzeon",
+   "cat": "walk",
+   "lat": 55.735,
+   "lon": 37.607,
+   "n": {
+    "ru": "Парк искусств «Музеон»",
+    "en": "Muzeon Art Park"
+   },
+   "d": {
+    "ru": "Скульптуры под открытым небом и Крымская набережная.",
+    "en": "Open-air sculptures and the Krymskaya Embankment."
+   }
+  },
+  {
+   "id": "zaryadye",
+   "cat": "walk",
+   "lat": 55.7512,
+   "lon": 37.628,
+   "n": {
+    "ru": "Парк «Зарядье»",
+    "en": "Zaryadye Park"
+   },
+   "d": {
+    "ru": "Ландшафты разных зон России в двух шагах от Кремля.",
+    "en": "Russia’s natural zones in miniature, steps from the Kremlin."
+   }
+  },
+  {
+   "id": "sokolniki",
+   "cat": "walk",
+   "lat": 55.793,
+   "lon": 37.677,
+   "n": {
+    "ru": "Сокольники",
+    "en": "Sokolniki Park"
+   },
+   "d": {
+    "ru": "Большой парк с лучевыми просеками, переходящий в лес.",
+    "en": "A large park with radial alleys that turns into forest."
+   }
+  },
+  {
+   "id": "aptekarsky",
+   "cat": "walk",
+   "lat": 55.7775,
+   "lon": 37.6325,
+   "n": {
+    "ru": "Аптекарский огород",
+    "en": "Aptekarsky Garden"
+   },
+   "d": {
+    "ru": "Старейший ботанический сад России, оранжереи с пальмами.",
+    "en": "Russia’s oldest botanical garden, with palm greenhouses."
+   }
+  },
+  {
+   "id": "patriarch-ponds",
+   "cat": "walk",
+   "lat": 55.7631,
+   "lon": 37.5925,
+   "n": {
+    "ru": "Патриаршие пруды",
+    "en": "Patriarch’s Ponds"
+   },
+   "d": {
+    "ru": "Пруд из «Мастера и Маргариты», вокруг тихие переулки и кафе.",
+    "en": "The pond from The Master and Margarita, ringed by quiet lanes and cafés."
+   }
+  },
+  {
+   "id": "hermitage",
+   "cat": "walk",
+   "lat": 55.771,
+   "lon": 37.6105,
+   "n": {
+    "ru": "Сад «Эрмитаж»",
+    "en": "Hermitage Garden"
+   },
+   "d": {
+    "ru": "Небольшой уютный сад с театрами на Каретном Ряду.",
+    "en": "A small cosy garden with theatres on Karetny Ryad."
+   }
+  },
+  {
+   "id": "chistye",
+   "cat": "walk",
+   "lat": 55.761,
+   "lon": 37.643,
+   "n": {
+    "ru": "Чистые пруды",
+    "en": "Chistye Prudy"
+   },
+   "d": {
+    "ru": "Бульвар с прудом, зимой — каток.",
+    "en": "A boulevard with a pond; an ice rink in winter."
+   }
+  },
+  {
+   "id": "lefortovo",
+   "cat": "walk",
+   "lat": 55.7637,
+   "lon": 37.696,
+   "n": {
+    "ru": "Лефортовский парк",
+    "en": "Lefortovo Park"
+   },
+   "d": {
+    "ru": "Петровский регулярный парк с прудами и гротом.",
+    "en": "A formal Petrine park with ponds and a grotto."
+   }
+  },
+  {
+   "id": "botanical",
+   "cat": "walk",
+   "lat": 55.84,
+   "lon": 37.596,
+   "n": {
+    "ru": "Ботанический сад РАН и Японский сад",
+    "en": "Main Botanical Garden and Japanese Garden"
+   },
+   "d": {
+    "ru": "Огромный ботсад у ВДНХ; весной цветёт сакура в Японском саду.",
+    "en": "A vast botanical garden by VDNKh; sakura blooms in the Japanese Garden in spring."
+   }
+  },
+  {
+   "id": "serebryany",
+   "cat": "walk",
+   "lat": 55.781,
+   "lon": 37.422,
+   "n": {
+    "ru": "Серебряный бор",
+    "en": "Serebryany Bor"
+   },
+   "d": {
+    "ru": "Сосновый лес на острове, пляжи и экотропы.",
+    "en": "Pine forest on an island, with beaches and nature trails."
+   }
+  },
+  {
+   "id": "arbat",
+   "cat": "walk",
+   "lat": 55.7495,
+   "lon": 37.5915,
+   "n": {
+    "ru": "Старый Арбат",
+    "en": "Old Arbat"
+   },
+   "d": {
+    "ru": "Пешеходная улица с уличными музыкантами и переулками вокруг.",
+    "en": "A pedestrian street with buskers and side lanes to explore."
+   }
+  },
+  {
+   "id": "prechistenka",
+   "cat": "walk",
+   "lat": 55.7405,
+   "lon": 37.595,
+   "n": {
+    "ru": "Пречистенка и Остоженка",
+    "en": "Prechistenka and Ostozhenka"
+   },
+   "d": {
+    "ru": "Особняки и доходные дома «Золотой мили» Хамовников.",
+    "en": "Mansions and apartment houses of Khamovniki’s ‘Golden Mile’."
+   }
+  },
+  {
+   "id": "krymskaya",
+   "cat": "walk",
+   "lat": 55.7345,
+   "lon": 37.605,
+   "n": {
+    "ru": "Крымская набережная",
+    "en": "Krymskaya Embankment"
+   },
+   "d": {
+    "ru": "Пешеходная набережная с волнами-скамейками и видом на Петра I.",
+    "en": "A pedestrian embankment with wave-shaped benches facing the Peter the Great statue."
+   }
+  },
+  {
+   "id": "mmoma",
+   "cat": "museum",
+   "lat": 55.7657,
+   "lon": 37.6161,
+   "n": {
+    "ru": "ММОМА на Петровке",
+    "en": "MMOMA on Petrovka"
+   },
+   "d": {
+    "ru": "Московский музей современного искусства в усадьбе Губина, с двориком со скульптурами.",
+    "en": "Moscow Museum of Modern Art in the Gubin estate, with a sculpture courtyard."
+   }
+  },
+  {
+   "id": "zotov",
+   "cat": "museum",
+   "lat": 55.7645,
+   "lon": 37.57,
+   "n": {
+    "ru": "Центр «Зотов»",
+    "en": "Zotov Centre"
+   },
+   "d": {
+    "ru": "Конструктивистский хлебозавод Марсакова, теперь центр об авангарде.",
+    "en": "Marsakov's constructivist bakery, now a centre devoted to the avant-garde."
+   }
+  },
+  {
+   "id": "vostok",
+   "cat": "museum",
+   "lat": 55.7574,
+   "lon": 37.5965,
+   "n": {
+    "ru": "Музей Востока",
+    "en": "Museum of Oriental Art"
+   },
+   "d": {
+    "ru": "Искусство Азии и Кавказа в ампирном доме Луниных на Никитском бульваре.",
+    "en": "Asian and Caucasian art in the Empire-style Lunin house on Nikitsky Boulevard."
+   }
+  },
+  {
+   "id": "melnikov",
+   "cat": "museum",
+   "lat": 55.749,
+   "lon": 37.588,
+   "n": {
+    "ru": "Дом Мельникова",
+    "en": "Melnikov House"
+   },
+   "d": {
+    "ru": "Круглый дом архитектора в Кривоарбатском переулке, памятник авангарда.",
+    "en": "The architect's round house in Krivoarbatsky Lane, an avant-garde landmark."
+   },
+   "tip": {
+    "ru": "Фасад с окнами-сотами снимают с переулка, внутрь — только по записи.",
+    "en": "The honeycomb-window facade is shot from the lane; inside by appointment only."
+   }
+  },
+  {
+   "id": "narkomfin",
+   "cat": "museum",
+   "lat": 55.7585,
+   "lon": 37.582,
+   "n": {
+    "ru": "Дом Наркомфина",
+    "en": "Narkomfin Building"
+   },
+   "d": {
+    "ru": "Отреставрированный дом-коммуна Гинзбурга на Новинском бульваре.",
+    "en": "Ginzburg's restored communal house on Novinsky Boulevard."
+   }
+  },
+  {
+   "id": "gulag",
+   "cat": "museum",
+   "lat": 55.7805,
+   "lon": 37.6175,
+   "n": {
+    "ru": "Музей истории ГУЛАГа",
+    "en": "Gulag History Museum"
+   },
+   "d": {
+    "ru": "Музей о репрессиях в 1-м Самотёчном переулке.",
+    "en": "A museum of the Soviet repressions in 1st Samotyochny Lane."
+   }
+  },
+  {
+   "id": "planetarium",
+   "cat": "museum",
+   "lat": 55.7612,
+   "lon": 37.5833,
+   "n": {
+    "ru": "Московский планетарий",
+    "en": "Moscow Planetarium"
+   },
+   "d": {
+    "ru": "Звёздный зал, музей Урании и парк неба на крыше.",
+    "en": "The star hall, the Urania museum and a sky park on the roof."
+   }
+  },
+  {
+   "id": "tolstoy",
+   "cat": "museum",
+   "lat": 55.7345,
+   "lon": 37.582,
+   "n": {
+    "ru": "Усадьба Толстого в Хамовниках",
+    "en": "Tolstoy Estate in Khamovniki"
+   },
+   "d": {
+    "ru": "Деревянный дом писателя с садом, обстановка сохранена.",
+    "en": "The writer's wooden house and garden, with the original interiors."
+   }
+  },
+  {
+   "id": "pushkin-house",
+   "cat": "museum",
+   "lat": 55.7437,
+   "lon": 37.5965,
+   "n": {
+    "ru": "Музей Пушкина на Пречистенке",
+    "en": "Pushkin Museum on Prechistenka"
+   },
+   "d": {
+    "ru": "Усадьба Хрущёвых-Селезнёвых, литературная экспозиция.",
+    "en": "The Khrushchov-Seleznyov estate with a literary collection."
+   }
+  },
+  {
+   "id": "gorky-house",
+   "cat": "museum",
+   "lat": 55.7568,
+   "lon": 37.5948,
+   "n": {
+    "ru": "Особняк Рябушинского",
+    "en": "Ryabushinsky Mansion"
+   },
+   "d": {
+    "ru": "Шехтелевский модерн с лестницей-волной, музей-квартира Горького.",
+    "en": "Shekhtel's Art Nouveau with its wave staircase, now the Gorky house museum."
+   },
+   "tip": {
+    "ru": "Лестница-волна в холле — главный кадр, съёмка бесплатная.",
+    "en": "The wave staircase in the hall is the shot; photography is free."
+   }
+  },
+  {
+   "id": "tsvetaeva",
+   "cat": "museum",
+   "lat": 55.752,
+   "lon": 37.5895,
+   "n": {
+    "ru": "Дом-музей Цветаевой",
+    "en": "Tsvetaeva House Museum"
+   },
+   "d": {
+    "ru": "Квартира поэта в Борисоглебском переулке.",
+    "en": "The poet's flat in Borisoglebsky Lane."
+   }
+  },
+  {
+   "id": "scriabin",
+   "cat": "museum",
+   "lat": 55.7495,
+   "lon": 37.5885,
+   "n": {
+    "ru": "Музей Скрябина",
+    "en": "Scriabin Museum"
+   },
+   "d": {
+    "ru": "Квартира композитора с сохранённым интерьером и роялем.",
+    "en": "The composer's flat with its original interior and grand piano."
+   }
+  },
+  {
+   "id": "vasnetsov",
+   "cat": "museum",
+   "lat": 55.7795,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Дом-музей Васнецова",
+    "en": "Vasnetsov House Museum"
+   },
+   "d": {
+    "ru": "Деревянный терем, построенный художником по своему проекту.",
+    "en": "A wooden terem the painter designed for himself."
+   }
+  },
+  {
+   "id": "romanov-palaty",
+   "cat": "museum",
+   "lat": 55.7523,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Палаты бояр Романовых",
+    "en": "Romanov Boyars' Chambers"
+   },
+   "d": {
+    "ru": "Быт XVII века в подклете на Варварке.",
+    "en": "17th-century daily life in the cellars on Varvarka."
+   }
+  },
+  {
+   "id": "english-court",
+   "cat": "museum",
+   "lat": 55.7518,
+   "lon": 37.6268,
+   "n": {
+    "ru": "Старый Английский двор",
+    "en": "Old English Court"
+   },
+   "d": {
+    "ru": "Белокаменные палаты XVI века, подворье английских купцов.",
+    "en": "16th-century white-stone chambers, once the English merchants' house."
+   }
+  },
+  {
+   "id": "bunker42",
+   "cat": "museum",
+   "lat": 55.7415,
+   "lon": 37.649,
+   "n": {
+    "ru": "Бункер-42 на Таганке",
+    "en": "Bunker-42 on Taganka"
+   },
+   "d": {
+    "ru": "Бывший командный пункт на глубине 65 метров.",
+    "en": "A former command post 65 metres underground."
+   }
+  },
+  {
+   "id": "glazunov",
+   "cat": "museum",
+   "lat": 55.7463,
+   "lon": 37.6045,
+   "n": {
+    "ru": "Галерея Глазунова",
+    "en": "Glazunov Gallery"
+   },
+   "d": {
+    "ru": "Монументальные полотна художника напротив Пушкинского музея.",
+    "en": "The painter's monumental canvases opposite the Pushkin Museum."
+   }
+  },
+  {
+   "id": "ostankino-estate",
+   "cat": "museum",
+   "lat": 55.8215,
+   "lon": 37.615,
+   "n": {
+    "ru": "Усадьба Останкино",
+    "en": "Ostankino Estate"
+   },
+   "d": {
+    "ru": "Деревянный дворец Шереметевых с театром, у пруда.",
+    "en": "The Sheremetevs' wooden palace with its theatre, by the pond."
+   }
+  },
+  {
+   "id": "zoo-museum",
+   "cat": "museum",
+   "lat": 55.7555,
+   "lon": 37.604,
+   "n": {
+    "ru": "Зоологический музей МГУ",
+    "en": "Zoological Museum"
+   },
+   "d": {
+    "ru": "Старые витрины и скелеты в здании на Большой Никитской.",
+    "en": "Old display cases and skeletons on Bolshaya Nikitskaya."
+   }
+  },
+  {
+   "id": "bio-museum",
+   "cat": "museum",
+   "lat": 55.7625,
+   "lon": 37.576,
+   "n": {
+    "ru": "Биологический музей Тимирязева",
+    "en": "Timiryazev Biological Museum"
+   },
+   "d": {
+    "ru": "Краснокирпичный терем Щукина на Малой Грузинской.",
+    "en": "Shchukin's red-brick terem on Malaya Gruzinskaya."
+   }
+  },
+  {
+   "id": "icon-museum",
+   "cat": "museum",
+   "lat": 55.7452,
+   "lon": 37.649,
+   "n": {
+    "ru": "Музей русской иконы",
+    "en": "Museum of Russian Icon"
+   },
+   "d": {
+    "ru": "Частное собрание икон на Гончарной улице, вход свободный.",
+    "en": "A private icon collection on Goncharnaya Street, free entry."
+   }
+  },
+  {
+   "id": "sobranie",
+   "cat": "museum",
+   "lat": 55.752,
+   "lon": 37.6405,
+   "n": {
+    "ru": "Музей «Собрание»",
+    "en": "Sobranie Museum"
+   },
+   "d": {
+    "ru": "Механическая музыка и самоиграющие инструменты на Солянке.",
+    "en": "Mechanical music and self-playing instruments on Solyanka."
+   }
+  },
+  {
+   "id": "az-museum",
+   "cat": "museum",
+   "lat": 55.7735,
+   "lon": 37.5905,
+   "n": {
+    "ru": "Музей AZ",
+    "en": "AZ Museum"
+   },
+   "d": {
+    "ru": "Небольшой музей Анатолия Зверева и шестидесятников.",
+    "en": "A small museum of Anatoly Zverev and the Sixties generation."
+   }
+  },
+  {
+   "id": "christ-saviour",
+   "cat": "photo",
+   "lat": 55.7446,
+   "lon": 37.6054,
+   "n": {
+    "ru": "Храм Христа Спасителя",
+    "en": "Christ the Saviour Cathedral"
+   },
+   "d": {
+    "ru": "Золотые купола над Пречистенской набережной.",
+    "en": "Golden domes above Prechistenskaya Embankment."
+   },
+   "tip": {
+    "ru": "С Патриаршего моста и с противоположного берега у «Красного Октября».",
+    "en": "From Patriarshy Bridge and from the far bank by Red October."
+   }
+  },
+  {
+   "id": "bolshoi",
+   "cat": "photo",
+   "lat": 55.7601,
+   "lon": 37.6186,
+   "n": {
+    "ru": "Большой театр",
+    "en": "Bolshoi Theatre"
+   },
+   "d": {
+    "ru": "Портик с квадригой Аполлона и фонтан на Театральной площади.",
+    "en": "The portico with Apollo's quadriga and the fountain on Teatralnaya Square."
+   },
+   "tip": {
+    "ru": "Вечерняя подсветка и фонтан в кадре.",
+    "en": "Evening floodlights with the fountain in frame."
+   }
+  },
+  {
+   "id": "gum",
+   "cat": "photo",
+   "lat": 55.7546,
+   "lon": 37.6215,
+   "n": {
+    "ru": "ГУМ",
+    "en": "GUM"
+   },
+   "d": {
+    "ru": "Стеклянные своды Шухова над тремя линиями пассажа.",
+    "en": "Shukhov's glass vaults over the three arcades."
+   },
+   "tip": {
+    "ru": "Со второй линии вниз на мостики; зимой — ярмарка на Красной площади.",
+    "en": "From the upper gallery down onto the bridges; the Red Square fair in winter."
+   }
+  },
+  {
+   "id": "manezh-sq",
+   "cat": "photo",
+   "lat": 55.7558,
+   "lon": 37.6137,
+   "n": {
+    "ru": "Манежная площадь",
+    "en": "Manezhnaya Square"
+   },
+   "d": {
+    "ru": "Купола подземного торгового центра, фонтаны и Александровский сад рядом.",
+    "en": "The domes of the underground mall, fountains and the Alexander Garden nearby."
+   }
+  },
+  {
+   "id": "krymsky-bridge",
+   "cat": "photo",
+   "lat": 55.7345,
+   "lon": 37.6035,
+   "n": {
+    "ru": "Крымский мост",
+    "en": "Krymsky Bridge"
+   },
+   "d": {
+    "ru": "Единственный висячий мост в центре, цепи и пилоны.",
+    "en": "The only suspension bridge in the centre, with its chains and pylons."
+   }
+  },
+  {
+   "id": "pushkinsky-bridge",
+   "cat": "photo",
+   "lat": 55.719,
+   "lon": 37.5865,
+   "n": {
+    "ru": "Пушкинский мост",
+    "en": "Pushkinsky Bridge"
+   },
+   "d": {
+    "ru": "Крытый пешеходный мост между Нескучным садом и Фрунзенской набережной.",
+    "en": "A covered footbridge between Neskuchny Garden and Frunzenskaya Embankment."
+   }
+  },
+  {
+   "id": "zhivopisny",
+   "cat": "photo",
+   "lat": 55.7795,
+   "lon": 37.4515,
+   "n": {
+    "ru": "Живописный мост",
+    "en": "Zhivopisny Bridge"
+   },
+   "d": {
+    "ru": "Красная арка вантового моста над Москвой-рекой в Серебряном бору.",
+    "en": "The red arch of the cable-stayed bridge over the river at Serebryany Bor."
+   }
+  },
+  {
+   "id": "shukhov-tower",
+   "cat": "photo",
+   "lat": 55.719,
+   "lon": 37.6115,
+   "n": {
+    "ru": "Шуховская башня",
+    "en": "Shukhov Tower"
+   },
+   "d": {
+    "ru": "Сетчатая гиперболоидная башня на Шаболовке.",
+    "en": "The hyperboloid lattice tower on Shabolovka."
+   },
+   "tip": {
+    "ru": "Снимают из дворов вокруг — на территорию не пускают.",
+    "en": "Shot from the surrounding courtyards; the grounds are closed."
+   }
+  },
+  {
+   "id": "krutitsy",
+   "cat": "photo",
+   "lat": 55.729,
+   "lon": 37.6565,
+   "n": {
+    "ru": "Крутицкое подворье",
+    "en": "Krutitsy Metochion"
+   },
+   "d": {
+    "ru": "Изразцовый Теремок и булыжные переулки — будто другой город.",
+    "en": "The tiled Teremok gate and cobbled lanes feel like another city."
+   }
+  },
+  {
+   "id": "donskoy",
+   "cat": "photo",
+   "lat": 55.715,
+   "lon": 37.601,
+   "n": {
+    "ru": "Донской монастырь",
+    "en": "Donskoy Monastery"
+   },
+   "d": {
+    "ru": "Краснокирпичные стены, старое кладбище и горельефы Храма Христа Спасителя.",
+    "en": "Red-brick walls, an old cemetery and reliefs saved from Christ the Saviour."
+   }
+  },
+  {
+   "id": "danilov",
+   "cat": "photo",
+   "lat": 55.7108,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Данилов монастырь",
+    "en": "Danilov Monastery"
+   },
+   "d": {
+    "ru": "Древнейший монастырь Москвы с надвратной колокольней.",
+    "en": "Moscow's oldest monastery, with a gate bell tower."
+   }
+  },
+  {
+   "id": "andronikov",
+   "cat": "photo",
+   "lat": 55.749,
+   "lon": 37.671,
+   "n": {
+    "ru": "Спасо-Андроников монастырь",
+    "en": "Andronikov Monastery"
+   },
+   "d": {
+    "ru": "Спасский собор начала XV века, самое старое здание Москвы.",
+    "en": "The early 15th-century Saviour Cathedral, Moscow's oldest building."
+   }
+  },
+  {
+   "id": "novospassky",
+   "cat": "photo",
+   "lat": 55.732,
+   "lon": 37.6565,
+   "n": {
+    "ru": "Новоспасский монастырь",
+    "en": "Novospassky Monastery"
+   },
+   "d": {
+    "ru": "Высокая колокольня и пруд с отражением.",
+    "en": "A tall bell tower and a pond that reflects it."
+   }
+  },
+  {
+   "id": "vysokopetrovsky",
+   "cat": "photo",
+   "lat": 55.7672,
+   "lon": 37.615,
+   "n": {
+    "ru": "Высоко-Петровский монастырь",
+    "en": "Vysokopetrovsky Monastery"
+   },
+   "d": {
+    "ru": "Тихий двор с нарышкинским барокко в двух шагах от Петровки.",
+    "en": "A quiet yard of Naryshkin baroque steps from Petrovka."
+   }
+  },
+  {
+   "id": "fili-church",
+   "cat": "photo",
+   "lat": 55.747,
+   "lon": 37.5125,
+   "n": {
+    "ru": "Храм Покрова в Филях",
+    "en": "Church of the Intercession at Fili"
+   },
+   "d": {
+    "ru": "Образцовое нарышкинское барокко, красное с белым.",
+    "en": "A model of Naryshkin baroque in red and white."
+   }
+  },
+  {
+   "id": "nirnsee",
+   "cat": "photo",
+   "lat": 55.761,
+   "lon": 37.605,
+   "n": {
+    "ru": "Дом Нирнзее",
+    "en": "Nirnsee House"
+   },
+   "d": {
+    "ru": "Первый московский небоскрёб 1913 года в Большом Гнездниковском.",
+    "en": "Moscow's first skyscraper, built in 1913 in Bolshoy Gnezdnikovsky Lane."
+   }
+  },
+  {
+   "id": "centrosoyuz",
+   "cat": "photo",
+   "lat": 55.77,
+   "lon": 37.646,
+   "n": {
+    "ru": "Дом Центросоюза",
+    "en": "Tsentrosoyuz Building"
+   },
+   "d": {
+    "ru": "Единственное здание Ле Корбюзье в Москве, на Мясницкой.",
+    "en": "Le Corbusier's only building in Moscow, on Myasnitskaya."
+   }
+  },
+  {
+   "id": "mid",
+   "cat": "photo",
+   "lat": 55.7455,
+   "lon": 37.5825,
+   "n": {
+    "ru": "Высотка МИД",
+    "en": "Foreign Ministry high-rise"
+   },
+   "d": {
+    "ru": "Сталинская высотка на Смоленской-Сенной площади.",
+    "en": "A Stalinist tower on Smolenskaya-Sennaya Square."
+   }
+  },
+  {
+   "id": "red-gates",
+   "cat": "photo",
+   "lat": 55.77,
+   "lon": 37.648,
+   "n": {
+    "ru": "Высотка у Красных ворот",
+    "en": "Red Gates high-rise"
+   },
+   "d": {
+    "ru": "Высотка над площадью Красные Ворота и вестибюль метро.",
+    "en": "The tower above Krasnye Vorota Square and its metro vestibule."
+   }
+  },
+  {
+   "id": "dom-na-naberezhnoy",
+   "cat": "photo",
+   "lat": 55.7445,
+   "lon": 37.61,
+   "n": {
+    "ru": "Дом на набережной",
+    "en": "House on the Embankment"
+   },
+   "d": {
+    "ru": "Серый конструктивистский гигант Иофана напротив Кремля.",
+    "en": "Iofan's grey constructivist giant opposite the Kremlin."
+   }
+  },
+  {
+   "id": "vinzavod",
+   "cat": "photo",
+   "lat": 55.7545,
+   "lon": 37.664,
+   "n": {
+    "ru": "Винзавод",
+    "en": "Winzavod"
+   },
+   "d": {
+    "ru": "Галереи современного искусства в корпусах бывшего винного комбината.",
+    "en": "Contemporary art galleries in a former wine factory."
+   }
+  },
+  {
+   "id": "artplay",
+   "cat": "photo",
+   "lat": 55.754,
+   "lon": 37.669,
+   "n": {
+    "ru": "Artplay",
+    "en": "Artplay"
+   },
+   "d": {
+    "ru": "Дизайн-кластер на Яузе с кирпичными цехами и граффити.",
+    "en": "A design cluster on the Yauza with brick workshops and murals."
+   }
+  },
+  {
+   "id": "flacon",
+   "cat": "photo",
+   "lat": 55.806,
+   "lon": 37.5795,
+   "n": {
+    "ru": "Дизайн-завод «Флакон»",
+    "en": "Flacon Design Factory"
+   },
+   "d": {
+    "ru": "Бывший стекольный завод с муралами и двориками.",
+    "en": "A former glass factory with murals and courtyards."
+   }
+  },
+  {
+   "id": "rechnoy",
+   "cat": "photo",
+   "lat": 55.8515,
+   "lon": 37.478,
+   "n": {
+    "ru": "Северный речной вокзал",
+    "en": "Northern River Terminal"
+   },
+   "d": {
+    "ru": "Белый «корабль» со шпилем и звездой, парк и фонтаны.",
+    "en": "A white 'ship' with a spire and star, set in a park with fountains."
+   },
+   "tip": {
+    "ru": "Фасад со стороны парка на закате.",
+    "en": "The park-side facade at sunset."
+   }
+  },
+  {
+   "id": "kazansky",
+   "cat": "photo",
+   "lat": 55.7765,
+   "lon": 37.656,
+   "n": {
+    "ru": "Комсомольская площадь",
+    "en": "Komsomolskaya Square"
+   },
+   "d": {
+    "ru": "Три вокзала разных эпох вокруг одной площади.",
+    "en": "Three railway terminals of different eras around one square."
+   }
+  },
+  {
+   "id": "kievsky",
+   "cat": "photo",
+   "lat": 55.743,
+   "lon": 37.566,
+   "n": {
+    "ru": "Киевский вокзал",
+    "en": "Kievsky Railway Terminal"
+   },
+   "d": {
+    "ru": "Дебаркадер Шухова и часовая башня у реки.",
+    "en": "Shukhov's train shed and the clock tower by the river."
+   }
+  },
+  {
+   "id": "akveduk",
+   "cat": "photo",
+   "lat": 55.837,
+   "lon": 37.669,
+   "n": {
+    "ru": "Ростокинский акведук",
+    "en": "Rostokino Aqueduct"
+   },
+   "d": {
+    "ru": "Белокаменные арки екатерининского водопровода над Яузой.",
+    "en": "The white-stone arches of Catherine's aqueduct over the Yauza."
+   }
+  },
+  {
+   "id": "lyublino",
+   "cat": "photo",
+   "lat": 55.683,
+   "lon": 37.749,
+   "n": {
+    "ru": "Усадьба Люблино",
+    "en": "Lyublino Estate"
+   },
+   "d": {
+    "ru": "Дворец Дурасова в форме ордена, у пруда.",
+    "en": "Durasov's palace, shaped like an order of merit, beside a pond."
+   }
+  },
+  {
+   "id": "izmailovo-island",
+   "cat": "photo",
+   "lat": 55.7885,
+   "lon": 37.751,
+   "n": {
+    "ru": "Измайловский остров",
+    "en": "Izmailovo Island"
+   },
+   "d": {
+    "ru": "Покровский собор, мостовая башня и усадьба среди парка.",
+    "en": "The Intercession Cathedral, the bridge tower and the estate inside the park."
+   }
+  },
+  {
+   "id": "vdnh-main",
+   "cat": "photo",
+   "lat": 55.8265,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Главный павильон ВДНХ",
+    "en": "VDNKh Main Pavilion"
+   },
+   "d": {
+    "ru": "Шпиль со звездой в начале Центральной аллеи.",
+    "en": "The star-topped spire at the head of the Central Alley."
+   }
+  },
+  {
+   "id": "vdnh-cosmos",
+   "cat": "photo",
+   "lat": 55.833,
+   "lon": 37.626,
+   "n": {
+    "ru": "Павильон «Космос»",
+    "en": "Cosmos Pavilion"
+   },
+   "d": {
+    "ru": "Огромный стеклянный купол, внутри — ракеты и самолёты.",
+    "en": "A huge glass dome sheltering rockets and aircraft."
+   }
+  },
+  {
+   "id": "stone-flower",
+   "cat": "photo",
+   "lat": 55.829,
+   "lon": 37.633,
+   "n": {
+    "ru": "Фонтан «Каменный цветок»",
+    "en": "Stone Flower fountain"
+   },
+   "d": {
+    "ru": "Золотая смальта и подсветка вечером.",
+    "en": "Gold smalt mosaics, lit up in the evening."
+   }
+  },
+  {
+   "id": "luzhniki",
+   "cat": "photo",
+   "lat": 55.7158,
+   "lon": 37.5535,
+   "n": {
+    "ru": "Лужники",
+    "en": "Luzhniki"
+   },
+   "d": {
+    "ru": "Стадион и набережная с видом на Воробьёвы горы.",
+    "en": "The stadium and the embankment facing Sparrow Hills."
+   }
+  },
+  {
+   "id": "novoslobodskaya",
+   "cat": "photo",
+   "lat": 55.779,
+   "lon": 37.6,
+   "n": {
+    "ru": "Метро «Новослободская»",
+    "en": "Novoslobodskaya metro"
+   },
+   "d": {
+    "ru": "Подсвеченные витражи в латунных рамах.",
+    "en": "Backlit stained-glass panels in brass frames."
+   }
+  },
+  {
+   "id": "belorusskaya",
+   "cat": "photo",
+   "lat": 55.776,
+   "lon": 37.582,
+   "n": {
+    "ru": "Метро «Белорусская» (кольцевая)",
+    "en": "Belorusskaya metro (Circle line)"
+   },
+   "d": {
+    "ru": "Потолок с лепниной и мозаичный пол-ковёр.",
+    "en": "A moulded ceiling and a mosaic 'carpet' floor."
+   }
+  },
+  {
+   "id": "taganskaya",
+   "cat": "photo",
+   "lat": 55.7405,
+   "lon": 37.6535,
+   "n": {
+    "ru": "Метро «Таганская» (кольцевая)",
+    "en": "Taganskaya metro (Circle line)"
+   },
+   "d": {
+    "ru": "Голубые майоликовые панно в барочных рамах.",
+    "en": "Blue majolica panels in baroque frames."
+   }
+  },
+  {
+   "id": "arbatskaya",
+   "cat": "photo",
+   "lat": 55.752,
+   "lon": 37.601,
+   "n": {
+    "ru": "Метро «Арбатская»",
+    "en": "Arbatskaya metro"
+   },
+   "d": {
+    "ru": "Один из самых длинных залов московского метро.",
+    "en": "One of the longest halls in the Moscow metro."
+   }
+  },
+  {
+   "id": "elektrozavodskaya",
+   "cat": "photo",
+   "lat": 55.782,
+   "lon": 37.705,
+   "n": {
+    "ru": "Метро «Электрозаводская»",
+    "en": "Elektrozavodskaya metro"
+   },
+   "d": {
+    "ru": "Потолок из 318 круглых ламп.",
+    "en": "A ceiling of 318 round lamps."
+   }
+  },
+  {
+   "id": "dostoevskaya",
+   "cat": "photo",
+   "lat": 55.7815,
+   "lon": 37.613,
+   "n": {
+    "ru": "Метро «Достоевская»",
+    "en": "Dostoevskaya metro"
+   },
+   "d": {
+    "ru": "Графичные чёрно-белые панно по романам Достоевского.",
+    "en": "Stark black-and-white panels illustrating Dostoevsky's novels."
+   }
+  },
+  {
+   "id": "fili-park",
+   "cat": "walk",
+   "lat": 55.744,
+   "lon": 37.487,
+   "n": {
+    "ru": "Парк «Фили»",
+    "en": "Fili Park"
+   },
+   "d": {
+    "ru": "Лесопарк над рекой с пляжем и лодочной станцией.",
+    "en": "A riverside woodland park with a beach and a boat station."
+   }
+  },
+  {
+   "id": "kuzminki",
+   "cat": "walk",
+   "lat": 55.694,
+   "lon": 37.776,
+   "n": {
+    "ru": "Кузьминки",
+    "en": "Kuzminki Park"
+   },
+   "d": {
+    "ru": "Каскад прудов и усадьба Влахернское-Кузьминки.",
+    "en": "A cascade of ponds and the Vlakhernskoye-Kuzminki estate."
+   }
+  },
+  {
+   "id": "izmailovsky-park",
+   "cat": "walk",
+   "lat": 55.788,
+   "lon": 37.77,
+   "n": {
+    "ru": "Измайловский парк",
+    "en": "Izmailovsky Park"
+   },
+   "d": {
+    "ru": "Один из крупнейших городских лесов Европы.",
+    "en": "One of Europe's largest urban forests."
+   }
+  },
+  {
+   "id": "timiryazevsky",
+   "cat": "walk",
+   "lat": 55.83,
+   "lon": 37.554,
+   "n": {
+    "ru": "Тимирязевский парк",
+    "en": "Timiryazevsky Park"
+   },
+   "d": {
+    "ru": "Старый лес и пруды у Петровской академии.",
+    "en": "Old woodland and ponds by the Petrovsky Academy."
+   }
+  },
+  {
+   "id": "pokrovskoe",
+   "cat": "walk",
+   "lat": 55.82,
+   "lon": 37.46,
+   "n": {
+    "ru": "Покровское-Стрешнево",
+    "en": "Pokrovskoye-Streshnevo"
+   },
+   "d": {
+    "ru": "Усадьба, родники и тропы вдоль Химкинского водохранилища.",
+    "en": "An estate, springs and trails along the Khimki Reservoir."
+   }
+  },
+  {
+   "id": "krylatskie",
+   "cat": "walk",
+   "lat": 55.763,
+   "lon": 37.433,
+   "n": {
+    "ru": "Крылатские холмы",
+    "en": "Krylatskiye Hills"
+   },
+   "d": {
+    "ru": "Открытые склоны с видом на город, велотрасса.",
+    "en": "Open slopes overlooking the city, with a cycling track."
+   }
+  },
+  {
+   "id": "vorontsovsky",
+   "cat": "walk",
+   "lat": 55.663,
+   "lon": 37.528,
+   "n": {
+    "ru": "Воронцовский парк",
+    "en": "Vorontsovsky Park"
+   },
+   "d": {
+    "ru": "Усадебные пруды, оранжерея и тихие аллеи.",
+    "en": "Estate ponds, a greenhouse and quiet alleys."
+   }
+  },
+  {
+   "id": "krasnaya-presnya",
+   "cat": "walk",
+   "lat": 55.756,
+   "lon": 37.552,
+   "n": {
+    "ru": "Парк «Красная Пресня»",
+    "en": "Krasnaya Presnya Park"
+   },
+   "d": {
+    "ru": "Регулярный парк на месте усадьбы Студенец.",
+    "en": "A formal park on the site of the Studenets estate."
+   }
+  },
+  {
+   "id": "bolotnaya",
+   "cat": "walk",
+   "lat": 55.7425,
+   "lon": 37.615,
+   "n": {
+    "ru": "Болотная набережная",
+    "en": "Bolotnaya Embankment"
+   },
+   "d": {
+    "ru": "От ГЭС-2 до Третьяковки через сквер с фонтанами.",
+    "en": "From GES-2 to the Tretyakov through a fountain square."
+   }
+  },
+  {
+   "id": "sadovniki",
+   "cat": "walk",
+   "lat": 55.678,
+   "lon": 37.664,
+   "n": {
+    "ru": "Парк «Садовники»",
+    "en": "Sadovniki Park"
+   },
+   "d": {
+    "ru": "Зелёный склон к Коломенскому, спокойно и малолюдно.",
+    "en": "A green slope down to Kolomenskoye, calm and uncrowded."
+   }
+  },
+  {
+   "id": "strogino",
+   "cat": "walk",
+   "lat": 55.805,
+   "lon": 37.41,
+   "n": {
+    "ru": "Строгинская пойма",
+    "en": "Strogino Floodplain"
+   },
+   "d": {
+    "ru": "Вода, песок и закаты почти без городской застройки.",
+    "en": "Water, sand and sunsets with almost no city in sight."
+   }
+  },
+  {
+   "id": "brateevo",
+   "cat": "walk",
+   "lat": 55.635,
+   "lon": 37.752,
+   "n": {
+    "ru": "Братеевский каскадный парк",
+    "en": "Brateyevo Cascade Park"
+   },
+   "d": {
+    "ru": "Террасы, фонтан и вид на излучину реки.",
+    "en": "Terraces, a fountain and a view of the river bend."
+   }
+  },
+  {
+   "id": "krivoarbatsky",
+   "cat": "photo",
+   "lat": 55.7484,
+   "lon": 37.5878,
+   "n": {
+    "ru": "Кривоарбатский переулок",
+    "en": "Krivoarbatsky Lane"
+   },
+   "d": {
+    "ru": "Тихий переулок параллельно Арбату с видом на высотку МИД — самая обсуждаемая локация сезона.",
+    "en": "A quiet lane parallel to the Arbat with a view of the Foreign Ministry tower — the location of the season."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Снимают снизу вверх, чтобы высотка замыкала перспективу переулка.",
+    "en": "Shoot upward so the tower closes the perspective of the lane."
+   }
+  },
+  {
+   "id": "savvinskoe",
+   "cat": "photo",
+   "lat": 55.7595,
+   "lon": 37.6096,
+   "n": {
+    "ru": "Саввинское подворье",
+    "en": "Savvinskoye Metochion"
+   },
+   "d": {
+    "ru": "Сказочный терем с майоликой, спрятанный во дворе дома 6 по Тверской.",
+    "en": "A fairy-tale terem with majolica, hidden in the courtyard of 6 Tverskaya."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Заходить через арку с Тверской, фасад виден только изнутри двора.",
+    "en": "Enter through the arch from Tverskaya; the facade is visible only from inside."
+   }
+  },
+  {
+   "id": "khudozhestvenny",
+   "cat": "photo",
+   "lat": 55.7516,
+   "lon": 37.6006,
+   "n": {
+    "ru": "Кинотеатр «Художественный»",
+    "en": "Khudozhestvenny Cinema"
+   },
+   "d": {
+    "ru": "Отреставрированный кинотеатр 1909 года, который блогеры называют самым красивым в городе.",
+    "en": "A restored 1909 cinema that bloggers call the city's most beautiful."
+   },
+   "tr": 1
+  },
+  {
+   "id": "supermetall",
+   "cat": "photo",
+   "lat": 55.768,
+   "lon": 37.6845,
+   "n": {
+    "ru": "«Суперметалл»",
+    "en": "Supermetall"
+   },
+   "d": {
+    "ru": "Бывший институт чёрной металлургии: бетон, металл и зелень в лобби «Цеха».",
+    "en": "A former metallurgy institute: concrete, steel and greenery in the Tsekh lobby."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Вход со стороны Технического переулка, внутрь пускают свободно.",
+    "en": "Enter from Tekhnichesky Lane; admission is free."
+   }
+  },
+  {
+   "id": "dominion",
+   "cat": "photo",
+   "lat": 55.7258,
+   "lon": 37.6793,
+   "n": {
+    "ru": "Dominion Tower",
+    "en": "Dominion Tower"
+   },
+   "d": {
+    "ru": "Единственное здание Захи Хадид в Москве — сдвинутые этажи-пластины в промзоне у Дубровки.",
+    "en": "Zaha Hadid's only Moscow building: offset slab floors in an industrial area near Dubrovka."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Снимают снаружи и из лобби с чёрно-жёлтыми лестницами.",
+    "en": "Shot from outside and from the lobby with its black-and-yellow stairs."
+   }
+  },
+  {
+   "id": "tretyakovsky",
+   "cat": "photo",
+   "lat": 55.759,
+   "lon": 37.6232,
+   "n": {
+    "ru": "Третьяковский проезд",
+    "en": "Tretyakovsky Proyezd"
+   },
+   "d": {
+    "ru": "Короткий проезд с арками, витринами и гирляндами круглый год.",
+    "en": "A short arcaded passage with shop windows and lights all year round."
+   },
+   "tr": 1
+  },
+  {
+   "id": "belaya-ploshad",
+   "cat": "photo",
+   "lat": 55.7765,
+   "lon": 37.5866,
+   "n": {
+    "ru": "Белая площадь",
+    "en": "White Square"
+   },
+   "d": {
+    "ru": "Стеклянные офисы вокруг старой церкви у Белорусского вокзала.",
+    "en": "Glass offices around an old church by the Belorussky station."
+   },
+   "tr": 1
+  },
+  {
+   "id": "akvamarin",
+   "cat": "photo",
+   "lat": 55.7375,
+   "lon": 37.64,
+   "n": {
+    "ru": "БЦ «Аквамарин»",
+    "en": "Aquamarine Business Centre"
+   },
+   "d": {
+    "ru": "Волнистый стеклянный фасад на Озерковской набережной.",
+    "en": "A rippling glass facade on Ozerkovskaya Embankment."
+   },
+   "tr": 1
+  },
+  {
+   "id": "pioneers",
+   "cat": "photo",
+   "lat": 55.7085,
+   "lon": 37.5525,
+   "n": {
+    "ru": "Дворец пионеров на Воробьёвых горах",
+    "en": "Palace of Pioneers"
+   },
+   "d": {
+    "ru": "Модернизм шестидесятых: стекло, мозаики и огромный флагшток.",
+    "en": "Sixties modernism: glass, mosaics and a giant flagpole."
+   },
+   "tr": 1
+  },
+  {
+   "id": "danilovskaya",
+   "cat": "photo",
+   "lat": 55.711,
+   "lon": 37.6215,
+   "n": {
+    "ru": "Даниловская мануфактура",
+    "en": "Danilovskaya Manufactory"
+   },
+   "d": {
+    "ru": "Краснокирпичные корпуса ткацкой фабрики, теперь офисы и кофейни.",
+    "en": "Red-brick textile mill buildings, now offices and coffee shops."
+   },
+   "tr": 1
+  },
+  {
+   "id": "zilart",
+   "cat": "photo",
+   "lat": 55.705,
+   "lon": 37.649,
+   "n": {
+    "ru": "ЖК «Зиларт»",
+    "en": "Zilart"
+   },
+   "d": {
+    "ru": "Разноцветные фасады нового квартала на месте завода ЗИЛ.",
+    "en": "The colourful facades of a new district on the former ZIL plant."
+   },
+   "tr": 1
+  },
+  {
+   "id": "shevchenko",
+   "cat": "photo",
+   "lat": 55.747,
+   "lon": 37.549,
+   "n": {
+    "ru": "Набережная Тараса Шевченко",
+    "en": "Taras Shevchenko Embankment"
+   },
+   "d": {
+    "ru": "Верхняя пешеходная терраса — тот самый вид на Москва-Сити из роликов.",
+    "en": "The upper pedestrian terrace: the Moscow City view from the videos."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Закат и синий час, когда в башнях загорается свет.",
+    "en": "Sunset and blue hour, when the towers light up."
+   }
+  },
+  {
+   "id": "studenetsky",
+   "cat": "photo",
+   "lat": 55.7555,
+   "lon": 37.552,
+   "n": {
+    "ru": "Студенецкий переулок",
+    "en": "Studenetsky Lane"
+   },
+   "d": {
+    "ru": "Переулок с видом на башни ЦМТ, который называют московским Нью-Йорком.",
+    "en": "A lane framing the World Trade Centre towers, nicknamed Moscow's New York."
+   },
+   "tr": 1
+  },
+  {
+   "id": "granatny",
+   "cat": "photo",
+   "lat": 55.7596,
+   "lon": 37.5905,
+   "n": {
+    "ru": "Гранатный переулок",
+    "en": "Granatny Lane"
+   },
+   "d": {
+    "ru": "Особняки, клинкер и новая застройка в одном кадре.",
+    "en": "Mansions, clinker brick and new builds in a single frame."
+   },
+   "tr": 1
+  },
+  {
+   "id": "fili-naberezhnaya",
+   "cat": "photo",
+   "lat": 55.7495,
+   "lon": 37.519,
+   "n": {
+    "ru": "Филёвская набережная",
+    "en": "Filyovskaya Embankment"
+   },
+   "d": {
+    "ru": "Низкий берег напротив стены небоскрёбов — популярный «американский» ракурс.",
+    "en": "A low bank facing a wall of skyscrapers — the popular 'American' angle."
+   },
+   "tr": 1
+  },
+  {
+   "id": "krasnogvardeyskie",
+   "cat": "photo",
+   "lat": 55.7585,
+   "lon": 37.5445,
+   "n": {
+    "ru": "Красногвардейские пруды",
+    "en": "Krasnogvardeyskiye Ponds"
+   },
+   "d": {
+    "ru": "Вода, стекло и башни Сити за спиной.",
+    "en": "Water, glass and the City towers behind."
+   },
+   "tr": 1
+  },
+  {
+   "id": "ivan-great",
+   "cat": "photo",
+   "lat": 55.751,
+   "lon": 37.618,
+   "n": {
+    "ru": "Колокольня Ивана Великого",
+    "en": "Ivan the Great Bell Tower"
+   },
+   "d": {
+    "ru": "Самая центральная смотровая площадка, 81 метр над Соборной площадью.",
+    "en": "The most central viewpoint, 81 metres above Cathedral Square."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Площадка открыта в тёплый сезон, по сеансам и по отдельному билету.",
+    "en": "Open in the warm season, by timed ticket."
+   }
+  },
+  {
+   "id": "ran",
+   "cat": "photo",
+   "lat": 55.7085,
+   "lon": 37.579,
+   "n": {
+    "ru": "Смотровая у Президиума РАН",
+    "en": "RAS Presidium viewpoint"
+   },
+   "d": {
+    "ru": "«Золотые мозги» и бесплатная терраса с видом на центр и Сити.",
+    "en": "The 'golden brains' building and a free terrace facing the centre and Moscow City."
+   },
+   "tr": 1,
+   "tip": {
+    "ru": "Бесплатно и круглосуточно.",
+    "en": "Free and open around the clock."
+   }
+  },
+  {
+   "id": "panorama360",
+   "cat": "photo",
+   "lat": 55.7495,
+   "lon": 37.5375,
+   "n": {
+    "ru": "«Панорама 360»",
+    "en": "Panorama 360"
+   },
+   "d": {
+    "ru": "Смотровая на 89-м этаже башни «Федерация», самая высокая в Европе.",
+    "en": "An observation deck on the 89th floor of Federation Tower, the highest in Europe."
+   },
+   "tr": 1
+  },
+  {
+   "id": "sadovye-kvartaly",
+   "cat": "walk",
+   "lat": 55.729,
+   "lon": 37.57,
+   "n": {
+    "ru": "Садовые кварталы",
+    "en": "Sadovye Kvartaly"
+   },
+   "d": {
+    "ru": "Новый квартал в Хамовниках с прудом, дворами и кирпичной архитектурой.",
+    "en": "A new Khamovniki quarter with a pond, courtyards and brick architecture."
+   },
+   "tr": 1
+  },
+  {
+   "id": "khitrovka",
+   "cat": "walk",
+   "lat": 55.752,
+   "lon": 37.6435,
+   "n": {
+    "ru": "Подколокольный переулок и Хитровка",
+    "en": "Podkolokolny Lane and Khitrovka"
+   },
+   "d": {
+    "ru": "Проходные дворы с граффити и обшарпанные стены старой Москвы.",
+    "en": "Connecting courtyards with murals and the worn walls of old Moscow."
+   },
+   "tr": 1
+  },
+  {
+   "id": "nikitsky-dvory",
+   "cat": "walk",
+   "lat": 55.757,
+   "lon": 37.599,
+   "n": {
+    "ru": "Проходные дворы Никитского бульвара",
+    "en": "Nikitsky Boulevard courtyards"
+   },
+   "d": {
+    "ru": "Самая длинная цепочка проходных дворов в городе — пять подряд.",
+    "en": "The city's longest chain of connecting courtyards — five in a row."
+   },
+   "tr": 1
+  },
+  {
+   "id": "armyansky-dvory",
+   "cat": "walk",
+   "lat": 55.7585,
+   "lon": 37.6365,
+   "n": {
+    "ru": "Дворы Армянского переулка",
+    "en": "Armyansky Lane courtyards"
+   },
+   "d": {
+    "ru": "Двухэтажные домики с верандами, каких почти не осталось в центре.",
+    "en": "Two-storey houses with verandas, a rarity in the centre now."
+   },
+   "tr": 1
+  },
+  {
+   "id": "khlebozavod",
+   "cat": "walk",
+   "lat": 55.8075,
+   "lon": 37.5815,
+   "n": {
+    "ru": "Хлебозавод №9",
+    "en": "Khlebozavod No. 9"
+   },
+   "d": {
+    "ru": "Соседний с «Флаконом» кластер: магазины, кофейни и муралы.",
+    "en": "A cluster next to Flacon: shops, coffee and murals."
+   },
+   "tr": 1
+  },
+  {
+   "id": "ecotrail",
+   "cat": "walk",
+   "lat": 55.837,
+   "lon": 37.633,
+   "n": {
+    "ru": "Экотропа на ВДНХ",
+    "en": "VDNKh eco-trail"
+   },
+   "d": {
+    "ru": "Деревянный настил над Ландшафтным парком, вход свободный.",
+    "en": "A boardwalk above the Landscape Park, free to enter."
+   },
+   "tr": 1
+  },
+  {
+   "id": "grebnoy",
+   "cat": "walk",
+   "lat": 55.757,
+   "lon": 37.412,
+   "n": {
+    "ru": "Гребной канал",
+    "en": "Rowing Canal"
+   },
+   "d": {
+    "ru": "Длинная прямая набережная в Крылатском, почти без людей.",
+    "en": "A long straight waterfront in Krylatskoye, almost empty."
+   },
+   "tr": 1
+  },
+  {
+   "id": "kozikhinsky",
+   "cat": "photo",
+   "lat": 55.7625,
+   "lon": 37.5955,
+   "n": {
+    "ru": "Зеркало в Большом Козихинском",
+    "en": "Mirror in Bolshoy Kozikhinsky Lane"
+   },
+   "d": {
+    "ru": "Зеркальный угол дома 22с1, который в роликах зовут самым инстаграмным зеркалом Москвы.",
+    "en": "The mirrored corner of house 22/1, called Moscow's most Instagrammable mirror."
+   },
+   "tr": 1,
+   "src": "pinterest",
+   "tip": {
+    "ru": "Снимают отражение с угла, лучше в пасмурный день без бликов.",
+    "en": "Shoot the reflection from the corner; an overcast day avoids glare."
+   }
+  },
+  {
+   "id": "barrikadnaya",
+   "cat": "photo",
+   "lat": 55.7595,
+   "lon": 37.582,
+   "n": {
+    "ru": "Высотка на Баррикадной",
+    "en": "Kudrinskaya Square high-rise"
+   },
+   "d": {
+    "ru": "Сталинская высотка на Кудринской площади и переулки вокруг неё.",
+    "en": "The Stalinist tower on Kudrinskaya Square and the lanes around it."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "goncharnaya",
+   "cat": "photo",
+   "lat": 55.7455,
+   "lon": 37.6465,
+   "n": {
+    "ru": "Гончарная улица",
+    "en": "Goncharnaya Street"
+   },
+   "d": {
+    "ru": "Тихая улица на Таганском холме с церквями и видом на высотку.",
+    "en": "A quiet street on the Taganka hill with churches and a tower view."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "ustinsky",
+   "cat": "photo",
+   "lat": 55.7482,
+   "lon": 37.6435,
+   "n": {
+    "ru": "Большой Устьинский мост",
+    "en": "Bolshoy Ustyinsky Bridge"
+   },
+   "d": {
+    "ru": "Устье Яузы, Устьинский сквер и высотка в одном кадре.",
+    "en": "The mouth of the Yauza, the Ustyinsky garden and the tower in one frame."
+   },
+   "tr": 1,
+   "src": "pinterest",
+   "tip": {
+    "ru": "Классика досок Pinterest — снимать с середины моста.",
+    "en": "A Pinterest-board classic: shoot from the middle of the bridge."
+   }
+  },
+  {
+   "id": "kosmodamianskaya",
+   "cat": "photo",
+   "lat": 55.7425,
+   "lon": 37.642,
+   "n": {
+    "ru": "Космодамианская набережная",
+    "en": "Kosmodamianskaya Embankment"
+   },
+   "d": {
+    "ru": "Открытый вид на высотку на Котельнической через реку.",
+    "en": "An open view of the Kotelnicheskaya tower across the river."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "smolenskaya-nab",
+   "cat": "photo",
+   "lat": 55.7455,
+   "lon": 37.5755,
+   "n": {
+    "ru": "Смоленская набережная",
+    "en": "Smolenskaya Embankment"
+   },
+   "d": {
+    "ru": "Широкая набережная между МИДом и Белым домом.",
+    "en": "A wide embankment between the Foreign Ministry and the White House."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "petrovka-yard",
+   "cat": "photo",
+   "lat": 55.7668,
+   "lon": 37.6152,
+   "n": {
+    "ru": "Двор на Петровке 23/10",
+    "en": "Courtyard at Petrovka 23/10"
+   },
+   "d": {
+    "ru": "Проходной двор с аркой и старыми фасадами, частый кадр на досках.",
+    "en": "A courtyard with an arch and old facades, a frequent board pin."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "odeon",
+   "cat": "photo",
+   "lat": 55.7805,
+   "lon": 37.5815,
+   "n": {
+    "ru": "Театр «Одеон» на Ямского Поля",
+    "en": "Odeon Theatre on Yamskogo Polya"
+   },
+   "d": {
+    "ru": "Кирпичный фасад с пожарной лестницей — то самое «нью-йоркское» место.",
+    "en": "A brick facade with a fire escape — the 'New York' spot."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "novoperedelkino",
+   "cat": "photo",
+   "lat": 55.6405,
+   "lon": 37.3395,
+   "n": {
+    "ru": "Метро «Новопеределкино»",
+    "en": "Novoperedelkino metro"
+   },
+   "d": {
+    "ru": "Яркий узорчатый вестибюль в духе русского терема, популярен у фотографов.",
+    "en": "A bright patterned hall in the spirit of a Russian terem, popular with photographers."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "ogni-moskvy",
+   "cat": "museum",
+   "lat": 55.759,
+   "lon": 37.637,
+   "n": {
+    "ru": "Музей «Огни Москвы»",
+    "en": "Lights of Moscow Museum"
+   },
+   "d": {
+    "ru": "Палаты XVII века в Армянском переулке и коллекция старых фонарей.",
+    "en": "17th-century chambers in Armyansky Lane and a collection of old street lamps."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "depo",
+   "cat": "museum",
+   "lat": 55.8255,
+   "lon": 37.5245,
+   "n": {
+    "ru": "Депо «Подмосковная»",
+    "en": "Podmoskovnaya Depot"
+   },
+   "d": {
+    "ru": "Станция начала XX века с паровозами и водонапорной башней.",
+    "en": "An early 20th-century station with steam engines and a water tower."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "peredelkino",
+   "cat": "walk",
+   "lat": 55.645,
+   "lon": 37.345,
+   "n": {
+    "ru": "Переделкино",
+    "en": "Peredelkino"
+   },
+   "d": {
+    "ru": "Дом творчества писателей и дачные улицы среди сосен.",
+    "en": "The writers' retreat and lanes of dachas among pines."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "shagal",
+   "cat": "photo",
+   "lat": 55.702,
+   "lon": 37.643,
+   "n": {
+    "ru": "Набережная Марка Шагала",
+    "en": "Marc Chagall Embankment"
+   },
+   "d": {
+    "ru": "Та самая золотая арка, ради которой сюда и едут снимать.",
+    "en": "The golden arch everyone comes here to shoot."
+   },
+   "tr": 1,
+   "src": "tiktok",
+   "tip": {
+    "ru": "Арка ловит закатное солнце и работает как рамка.",
+    "en": "The arch catches the setting sun and frames the shot."
+   }
+  },
+  {
+   "id": "beregovoy",
+   "cat": "photo",
+   "lat": 55.7595,
+   "lon": 37.5095,
+   "n": {
+    "ru": "Набережная у ЖК «Береговой»",
+    "en": "Beregovoy embankment"
+   },
+   "d": {
+    "ru": "Новая набережная с видом на реку, пешком от МЦК Шелепиха.",
+    "en": "A new embankment with river views, a walk from Shelepikha MCC."
+   },
+   "tr": 1,
+   "src": "tiktok",
+   "tip": {
+    "ru": "Вечер, когда зажигаются огни на том берегу.",
+    "en": "Evening, when the lights come on across the water."
+   }
+  },
+  {
+   "id": "kuryanovo",
+   "cat": "walk",
+   "lat": 55.669,
+   "lon": 37.718,
+   "n": {
+    "ru": "Курьяново",
+    "en": "Kuryanovo"
+   },
+   "d": {
+    "ru": "Посёлок с деревянными домами и палисадниками внутри города.",
+    "en": "A village of wooden houses and front gardens inside the city."
+   },
+   "tr": 1,
+   "src": "tiktok",
+   "tip": {
+    "ru": "Будний день утром — улицы пустые.",
+    "en": "Weekday mornings, when the streets are empty."
+   }
+  },
+  {
+   "id": "tyufeleva",
+   "cat": "walk",
+   "lat": 55.7055,
+   "lon": 37.647,
+   "n": {
+    "ru": "Парк «Тюфелева роща»",
+    "en": "Tyufeleva Roshcha Park"
+   },
+   "d": {
+    "ru": "Пергола-лента, каналы и бетон на месте цехов ЗИЛа.",
+    "en": "A ribbon pergola, canals and concrete on the former ZIL workshops."
+   },
+   "tr": 1,
+   "src": "tiktok"
+  },
+  {
+   "id": "khodynka",
+   "cat": "walk",
+   "lat": 55.7905,
+   "lon": 37.5305,
+   "n": {
+    "ru": "Парк «Ходынское поле»",
+    "en": "Khodynka Field Park"
+   },
+   "d": {
+    "ru": "Панорамные качели, вода и фонтаны на месте аэродрома.",
+    "en": "Panoramic swings, water and fountains on a former airfield."
+   },
+   "tr": 1,
+   "src": "tiktok"
+  },
+  {
+   "id": "meshchersky",
+   "cat": "walk",
+   "lat": 55.677,
+   "lon": 37.4,
+   "n": {
+    "ru": "Мещерский парк",
+    "en": "Meshchersky Park"
+   },
+   "d": {
+    "ru": "Лес, песчаный пляж и длинные дорожки на западе города.",
+    "en": "Forest, a sandy beach and long trails in the west of the city."
+   },
+   "tr": 1,
+   "src": "tiktok"
+  },
+  {
+   "id": "huamin",
+   "cat": "walk",
+   "lat": 55.8405,
+   "lon": 37.644,
+   "n": {
+    "ru": "Парк «Хуамин»",
+    "en": "Huaming Park"
+   },
+   "d": {
+    "ru": "Китайский сад с пагодой, мостиками и иероглифами на дорожках.",
+    "en": "A Chinese garden with a pagoda, bridges and characters along the paths."
+   },
+   "tr": 1,
+   "src": "tiktok"
+  },
+  {
+   "id": "ayva",
+   "cat": "walk",
+   "lat": 55.7565,
+   "lon": 37.419,
+   "n": {
+    "ru": "Парк «Айва»",
+    "en": "Ayva Park"
+   },
+   "d": {
+    "ru": "Новый парк в Крылатском, спокойный и зелёный.",
+    "en": "A new park in Krylatskoye, calm and green."
+   },
+   "tr": 1,
+   "src": "tiktok"
+  },
+  {
+   "id": "tsereteli",
+   "cat": "museum",
+   "lat": 55.764,
+   "lon": 37.581,
+   "n": {
+    "ru": "Музей Зураба Церетели",
+    "en": "Zurab Tsereteli Museum"
+   },
+   "d": {
+    "ru": "Особняк на Большой Грузинской, полный скульптур и мозаик.",
+    "en": "A mansion on Bolshaya Gruzinskaya filled with sculpture and mosaics."
+   },
+   "tr": 1,
+   "src": "tiktok"
+  },
+  {
+   "id": "euphoria",
+   "cat": "photo",
+   "lat": 55.7525,
+   "lon": 37.5855,
+   "n": {
+    "ru": "Арт-пространство «Эйфория»",
+    "en": "Euphoria art space"
+   },
+   "d": {
+    "ru": "Зеркальные залы на Новом Арбате, прогулка минут на десять.",
+    "en": "Mirrored halls on Novy Arbat; about ten minutes to walk through."
+   },
+   "tr": 1,
+   "src": "tiktok",
+   "tip": {
+    "ru": "Вход платный, около 499 ₽.",
+    "en": "Paid entry, around 499 ₽."
+   }
+  },
+  {
+   "id": "khilkov",
+   "cat": "photo",
+   "lat": 55.7398,
+   "lon": 37.5968,
+   "n": {
+    "ru": "Хилков переулок",
+    "en": "Khilkov Lane"
+   },
+   "d": {
+    "ru": "Короткий переулок у Остоженки, который на досках подписывают как «Хилков переулок, 1А».",
+    "en": "A short lane off Ostozhenka, pinned on boards as 'Khilkov Lane 1A'."
+   },
+   "tr": 1,
+   "src": "pinterest",
+   "tip": {
+    "ru": "Снимают у арки дома 1А, свет лучше во второй половине дня.",
+    "en": "Shoot by the arch of house 1A; the light is better in the afternoon."
+   }
+  },
+  {
+   "id": "begovoy",
+   "cat": "photo",
+   "lat": 55.7795,
+   "lon": 37.5565,
+   "n": {
+    "ru": "Беговой проезд, 3",
+    "en": "3 Begovoy Proyezd"
+   },
+   "d": {
+    "ru": "Локация, которую в пинах советуют снять, «пока она ещё не стала мейнстримом».",
+    "en": "A spot pins urge you to shoot 'before it goes mainstream'."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "n-krasnoselskaya",
+   "cat": "photo",
+   "lat": 55.78,
+   "lon": 37.67,
+   "n": {
+    "ru": "Нижняя Красносельская, 35с6",
+    "en": "35/6 Nizhnyaya Krasnoselskaya"
+   },
+   "d": {
+    "ru": "Промышленный корпус у метро Красносельская, частый адрес в описаниях пинов.",
+    "en": "An industrial block by Krasnoselskaya metro, a recurring address in pin captions."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "polden",
+   "cat": "photo",
+   "lat": 55.7633,
+   "lon": 37.645,
+   "n": {
+    "ru": "Кафе «Полдень» на Чистопрудном",
+    "en": "Polden café on Chistoprudny"
+   },
+   "d": {
+    "ru": "Витрины и веранда на бульваре, адрес из подборки локаций для контент-съёмки.",
+    "en": "Windows and a terrace on the boulevard, from a content-shoot pin list."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "ssudnaya-kazna",
+   "cat": "photo",
+   "lat": 55.7663,
+   "lon": 37.6055,
+   "n": {
+    "ru": "Российская ссудная казна",
+    "en": "Russian Loan Treasury"
+   },
+   "d": {
+    "ru": "Неорусский терем в Настасьинском переулке — один из самых сохраняемых пинов.",
+    "en": "A neo-Russian terem in Nastasyinsky Lane, one of the most saved pins."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "vintovaya",
+   "cat": "photo",
+   "lat": 55.762,
+   "lon": 37.6412,
+   "n": {
+    "ru": "Винтовая лестница у Гусятникова",
+    "en": "Spiral staircase at Gusyatnikov Lane"
+   },
+   "d": {
+    "ru": "Памятник архитектуры на углу Гусятникова и Огородной слободы.",
+    "en": "An architectural landmark at the corner of Gusyatnikov and Ogorodnaya Sloboda."
+   },
+   "tr": 1,
+   "src": "pinterest",
+   "tip": {
+    "ru": "Лестница в жилом подъезде: внутрь попадают не всегда, фасад снимают с угла.",
+    "en": "The staircase is in a residential entrance; access is not guaranteed, so the facade is shot from the corner."
+   }
+  },
+  {
+   "id": "futurione",
+   "cat": "photo",
+   "lat": 55.8265,
+   "lon": 37.617,
+   "n": {
+    "ru": "FUTURIONE на ВДНХ",
+    "en": "FUTURIONE at VDNKh"
+   },
+   "d": {
+    "ru": "Интерактивное пространство по адресу 2-я Останкинская, 3.",
+    "en": "An interactive space at 2nd Ostankinskaya Street, 3."
+   },
+   "tr": 1,
+   "src": "pinterest",
+   "tip": {
+    "ru": "В пинах указан билет около 1600 ₽.",
+    "en": "Pins quote a ticket of about 1,600 ₽."
+   }
+  },
+  {
+   "id": "ekaterininsky",
+   "cat": "walk",
+   "lat": 55.785,
+   "lon": 37.6155,
+   "n": {
+    "ru": "Екатерининский парк",
+    "en": "Ekaterininsky Park"
+   },
+   "d": {
+    "ru": "Пруд и аллеи у Суворовской площади; в пинах его советуют за цветение.",
+    "en": "A pond and alleys by Suvorovskaya Square; pins recommend it for the blossom."
+   },
+   "tr": 1,
+   "src": "pinterest",
+   "tip": {
+    "ru": "Конец апреля и начало мая, пока цветение не кончилось.",
+    "en": "Late April and early May, while the blossom lasts."
+   }
+  },
+  {
+   "id": "trubetskoy",
+   "cat": "walk",
+   "lat": 55.7285,
+   "lon": 37.5745,
+   "n": {
+    "ru": "Усадьба Трубецких в Хамовниках",
+    "en": "Trubetskoy Estate in Khamovniki"
+   },
+   "d": {
+    "ru": "Небольшой парк бывшей подмосковной усадьбы князей Трубецких.",
+    "en": "A small park of the former Trubetskoy princes' country estate."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "msu-sakura",
+   "cat": "walk",
+   "lat": 55.7045,
+   "lon": 37.5255,
+   "n": {
+    "ru": "Сакура в ботаническом саду МГУ",
+    "en": "Sakura at the MSU botanical garden"
+   },
+   "d": {
+    "ru": "Цветущие деревья на территории МГУ — весенний адрес из пинов.",
+    "en": "Blossoming trees on the MSU grounds, a spring address from pins."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "river-park",
+   "cat": "photo",
+   "lat": 55.683,
+   "lon": 37.6545,
+   "n": {
+    "ru": "Нагатинская набережная, «Ривер Парк»",
+    "en": "Nagatinskaya Embankment, River Park"
+   },
+   "d": {
+    "ru": "Новая набережная с деревянными террасами у воды.",
+    "en": "A new embankment with wooden terraces by the water."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  },
+  {
+   "id": "yuzhny-rechnoy",
+   "cat": "photo",
+   "lat": 55.679,
+   "lon": 37.676,
+   "n": {
+    "ru": "Южный речной вокзал",
+    "en": "Southern River Terminal"
+   },
+   "d": {
+    "ru": "Обновлённый вокзал на проспекте Андропова, тихая альтернатива Северному.",
+    "en": "The renovated terminal on Andropova Avenue, a quiet alternative to the Northern one."
+   },
+   "tr": 1,
+   "src": "pinterest"
+  }
+ ],
+ "routes": [
+  {
+   "id": "boulevards",
+   "km": 5.5,
+   "n": {
+    "ru": "Бульварное кольцо",
+    "en": "Boulevard Ring"
+   },
+   "d": {
+    "ru": "От Гоголевского бульвара до Яузского: десять бульваров подряд.",
+    "en": "From Gogolevsky to Yauzsky: ten boulevards in a row."
+   },
+   "pts": [
+    [
+     55.7445,
+     37.603
+    ],
+    [
+     55.753,
+     37.6
+    ],
+    [
+     55.76,
+     37.6
+    ],
+    [
+     55.7665,
+     37.609
+    ],
+    [
+     55.768,
+     37.617
+    ],
+    [
+     55.766,
+     37.6275
+    ],
+    [
+     55.765,
+     37.6355
+    ],
+    [
+     55.761,
+     37.643
+    ],
+    [
+     55.756,
+     37.648
+    ],
+    [
+     55.75,
+     37.645
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Гоголевский бульвар",
+     "Никитский бульвар",
+     "Тверской бульвар",
+     "Страстной бульвар",
+     "Петровский бульвар",
+     "Рождественский бульвар",
+     "Сретенский бульвар",
+     "Чистопрудный бульвар",
+     "Покровский бульвар",
+     "Яузский бульвар"
+    ],
+    "en": [
+     "Gogolevsky Blvd",
+     "Nikitsky Blvd",
+     "Tverskoy Blvd",
+     "Strastnoy Blvd",
+     "Petrovsky Blvd",
+     "Rozhdestvensky Blvd",
+     "Sretensky Blvd",
+     "Chistoprudny Blvd",
+     "Pokrovsky Blvd",
+     "Yauzsky Blvd"
+    ]
+   }
+  },
+  {
+   "id": "riverside",
+   "km": 4.5,
+   "n": {
+    "ru": "Крымский мост — Воробьёвы горы",
+    "en": "Krymsky Bridge to Sparrow Hills"
+   },
+   "d": {
+    "ru": "Музеон, Парк Горького, Нескучный сад и подъём на смотровую.",
+    "en": "Muzeon, Gorky Park, Neskuchny Garden and the climb to the viewpoint."
+   },
+   "pts": [
+    [
+     55.734,
+     37.6005
+    ],
+    [
+     55.729,
+     37.601
+    ],
+    [
+     55.72,
+     37.59
+    ],
+    [
+     55.715,
+     37.573
+    ],
+    [
+     55.7106,
+     37.5536
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Крымская набережная",
+     "Пушкинская набережная",
+     "Нескучный сад",
+     "Андреевская набережная",
+     "Воробьёвская набережная",
+     "подъём на смотровую площадку"
+    ],
+    "en": [
+     "Krymskaya Embankment",
+     "Pushkinskaya Embankment",
+     "Neskuchny Garden",
+     "Andreevskaya Embankment",
+     "Vorobyovskaya Embankment",
+     "climb to the viewpoint"
+    ]
+   }
+  },
+  {
+   "id": "kitay-gorod",
+   "km": 2.5,
+   "n": {
+    "ru": "Красная площадь — Хохловка",
+    "en": "Red Square to Khokhlovka"
+   },
+   "d": {
+    "ru": "Через Зарядье, Варварку и Маросейку к Ивановской горке.",
+    "en": "Through Zaryadye, Varvarka and Maroseyka to Ivanovskaya Hill."
+   },
+   "pts": [
+    [
+     55.7539,
+     37.6208
+    ],
+    [
+     55.7512,
+     37.628
+    ],
+    [
+     55.754,
+     37.632
+    ],
+    [
+     55.7575,
+     37.6375
+    ],
+    [
+     55.7558,
+     37.6418
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Красная площадь",
+     "Васильевский спуск",
+     "парк «Зарядье»",
+     "улица Варварка",
+     "Старая площадь",
+     "улица Маросейка",
+     "Армянский переулок",
+     "Хохловская площадь"
+    ],
+    "en": [
+     "Red Square",
+     "Vasilyevsky Descent",
+     "Zaryadye Park",
+     "Varvarka St",
+     "Staraya Square",
+     "Maroseyka St",
+     "Armyansky Lane",
+     "Khokhlovskaya Square"
+    ]
+   }
+  },
+  {
+   "id": "patriarch-arbat",
+   "km": 3,
+   "n": {
+    "ru": "Патриаршие — Арбат",
+    "en": "Patriarch’s Ponds to Arbat"
+   },
+   "d": {
+    "ru": "Переулки Пресни, Никитские ворота и Старый Арбат.",
+    "en": "Presnya lanes, Nikitsky Gates and the Old Arbat."
+   },
+   "pts": [
+    [
+     55.7631,
+     37.5925
+    ],
+    [
+     55.759,
+     37.596
+    ],
+    [
+     55.754,
+     37.599
+    ],
+    [
+     55.752,
+     37.599
+    ],
+    [
+     55.7495,
+     37.5915
+    ],
+    [
+     55.747,
+     37.584
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Патриаршие пруды",
+     "Малая Бронная улица",
+     "Спиридоньевский переулок",
+     "площадь Никитские Ворота",
+     "Большая Никитская улица",
+     "Арбатская площадь",
+     "улица Арбат"
+    ],
+    "en": [
+     "Patriarch's Ponds",
+     "Malaya Bronnaya St",
+     "Spiridonyevsky Lane",
+     "Nikitskiye Vorota Square",
+     "Bolshaya Nikitskaya St",
+     "Arbatskaya Square",
+     "Arbat St"
+    ]
+   }
+  },
+  {
+   "id": "zamoskvorechye",
+   "km": 3.0,
+   "n": {
+    "ru": "Замоскворечье",
+    "en": "Zamoskvorechye"
+   },
+   "d": {
+    "ru": "От Третьяковки по Лаврушинскому и Пятницкой к Климентовскому храму.",
+    "en": "From the Tretyakov along Lavrushinsky and Pyatnitskaya to the Klimentovsky church."
+   },
+   "pts": [
+    [
+     55.7414,
+     37.6208
+    ],
+    [
+     55.7405,
+     37.625
+    ],
+    [
+     55.739,
+     37.6285
+    ],
+    [
+     55.7375,
+     37.629
+    ],
+    [
+     55.7355,
+     37.6275
+    ],
+    [
+     55.734,
+     37.6265
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Лаврушинский переулок",
+     "Большой Толмачёвский переулок",
+     "Климентовский переулок",
+     "Пятницкая улица",
+     "Новокузнецкая улица"
+    ],
+    "en": [
+     "Lavrushinsky Lane",
+     "Bolshoy Tolmachyovsky Lane",
+     "Klimentovsky Lane",
+     "Pyatnitskaya St",
+     "Novokuznetskaya St"
+    ]
+   }
+  },
+  {
+   "id": "khamovniki",
+   "km": 3.5,
+   "n": {
+    "ru": "Хамовники и набережные",
+    "en": "Khamovniki and the embankments"
+   },
+   "d": {
+    "ru": "Парк Горького, Пречистенская набережная, Храм Христа Спасителя и Остоженка.",
+    "en": "Gorky Park, Prechistenskaya Embankment, Christ the Saviour and Ostozhenka."
+   },
+   "pts": [
+    [
+     55.7298,
+     37.6011
+    ],
+    [
+     55.7345,
+     37.6035
+    ],
+    [
+     55.7395,
+     37.6055
+    ],
+    [
+     55.7425,
+     37.6031
+    ],
+    [
+     55.7446,
+     37.6054
+    ],
+    [
+     55.746,
+     37.5995
+    ],
+    [
+     55.7437,
+     37.5965
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Крымская набережная",
+     "Пречистенская набережная",
+     "Соймоновский проезд",
+     "улица Волхонка",
+     "улица Пречистенка"
+    ],
+    "en": [
+     "Krymskaya Embankment",
+     "Prechistenskaya Embankment",
+     "Soymonovsky Passage",
+     "Volkhonka St",
+     "Prechistenka St"
+    ]
+   }
+  },
+  {
+   "id": "vdnh-walk",
+   "km": 4.0,
+   "n": {
+    "ru": "ВДНХ и Останкино",
+    "en": "VDNKh and Ostankino"
+   },
+   "d": {
+    "ru": "От «Рабочего и колхозницы» через Центральную аллею к Останкинскому пруду.",
+    "en": "From Worker and Kolkhoz Woman along the Central Alley to the Ostankino pond."
+   },
+   "pts": [
+    [
+     55.8283,
+     37.6463
+    ],
+    [
+     55.8265,
+     37.6295
+    ],
+    [
+     55.829,
+     37.633
+    ],
+    [
+     55.833,
+     37.626
+    ],
+    [
+     55.826,
+     37.619
+    ],
+    [
+     55.8215,
+     37.614
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "проспект Мира",
+     "Центральная аллея ВДНХ",
+     "площадь Промышленности",
+     "Останкинский пруд"
+    ],
+    "en": [
+     "Prospekt Mira",
+     "VDNKh Central Alley",
+     "Industry Square",
+     "Ostankino Pond"
+    ]
+   }
+  }
+ ]
+}
