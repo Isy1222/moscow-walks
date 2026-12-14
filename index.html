@@ -40,6 +40,7 @@ main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:0}
 .tl li::before{content:counter(s);position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
   background:var(--rc,var(--ink));color:#fff;font:600 11px/20px "Golos Text",sans-serif;text-align:center}
 .tl li:not(:last-child)::after{content:"";position:absolute;left:9.5px;top:22px;bottom:2px;width:2px;background:var(--line)}
+.hit{cursor:pointer}
 .arw{display:block;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;
   border-bottom:9px solid currentColor;filter:drop-shadow(0 0 1.5px #fff)}
 .wp{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
@@ -69,7 +70,13 @@ aside{border-left:1px solid var(--line);display:flex;flex-direction:column;min-h
   aside .chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;margin:0 -16px;padding-inline:16px}
   aside .chips::-webkit-scrollbar{display:none}
   aside .chip{flex:none}
-  aside #det{padding:14px 16px}
+  aside #det{padding:14px 16px;max-height:none}
+  body[data-card] aside #list{display:none}
+  body[data-card] aside #det{flex:1;overflow:auto}
+  body[data-card] aside .ctl{display:none}
+  aside #det .back{display:inline-flex;align-items:center;min-height:40px;padding:0 12px 0 0;margin:-2px 0 8px;
+    border:0;background:none;font:600 15px/1 "Golos Text",sans-serif;color:var(--red)}
+  aside #det .x{display:none}
   #det{max-height:none}
   #list{-webkit-overflow-scrolling:touch}
   aside{padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -98,6 +105,7 @@ h2.sec{font:600 13px/1 "Golos Text",sans-serif;color:var(--mute);margin:14px 16p
 #det .tip{border-inline-start:3px solid var(--photo);padding-inline-start:10px}
 #det .lk{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
 #det a,.btn{min-height:40px;display:inline-flex;align-items:center;padding:0 12px;border-radius:8px;border:1px solid var(--line);text-decoration:none;color:var(--ink);background:var(--bg);font-size:15px}
+#det .back{display:none}
 #det .x{float:inline-end;width:40px;height:40px;border:0;background:none;font-size:22px;margin:-8px -8px 0 0}
 form{display:grid;gap:8px}form label{font-size:14px;font-weight:600}
 form input,form select,form textarea{width:100%;min-height:44px;font-size:16px;border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:var(--bg)}
@@ -107,8 +115,10 @@ form input,form select,form textarea{width:100%;min-height:44px;font-size:16px;b
 .leaflet-control-attribution{font-size:11px}
 .dot{display:block;width:16px;height:16px;border-radius:50%;border:2px solid #fff;box-shadow:0 1px 3px rgba(0,0,0,.45)}
 .dot.big{width:26px;height:26px;border:3px solid #1c1512}
-.cl{background:var(--red);color:#fff;border:3px solid #fff;border-radius:50%;box-shadow:0 1px 4px rgba(0,0,0,.4);
- display:flex;align-items:center;justify-content:center;font:600 13px/1 "Golos Text",sans-serif}
+.cl{display:flex;align-items:center;justify-content:center;border-radius:50%;
+ box-shadow:0 1px 4px rgba(0,0,0,.35);outline:2px solid #fff;outline-offset:-2px}
+.cl b{display:flex;align-items:center;justify-content:center;width:64%;height:64%;border-radius:50%;
+ background:var(--card);color:var(--ink);font:600 12px/1 "Golos Text",sans-serif}
 .leaflet-shadow-pane{pointer-events:none}
 .leaflet-gl-layer canvas{outline:none}
 .maplibregl-ctrl-attrib{display:none}
@@ -162,25 +172,25 @@ const DB={places:[],routes:[]};
 <script>
 {
 const T={
- ru:{t:'Москва пешком',s:'Музеи, места для фото и прогулок',add:'+ Своё место',q:'Поиск по названию',museum:'Музеи',photo:'Фото',walk:'Прогулки',route:'Маршруты',mine:'Мои места',
-  ban:'Нажмите на карту, чтобы поставить метку',osm:'OpenStreetMap',ya:'Яндекс Карты',tip:'Совет фотографу',km:'км',src:'Источник',
+ ru:{t:'Москва пешком',s:'Музеи, места для фото и прогулок',add:'+ Своё место',q:'Поиск по названию',museum:'Музеи',photo:'Фото',walk:'Прогулки',ny:'Новый год',route:'Маршруты',mine:'Мои места',
+  ban:'Нажмите на карту, чтобы поставить метку',osm:'OpenStreetMap',ya:'Яндекс Карты',tip:'Совет фотографу',when:'Когда',km:'км',src:'Источник',
   fn:'Название',fl:'Ссылка (Pinterest, TikTok и др.)',fc:'Категория',fd:'Заметка',save:'Сохранить',cancel:'Отмена',del:'Удалить',
   newp:'Новое место',copy:'Скопировать мои места (JSON)',copied:'Скопировано — пришлите в чат, и я добавлю их в базу',nores:'Ничего не найдено',
   mhint:'Хранятся только в этом браузере.',route1:'Пеший маршрут',hrs:'ч',mins:'мин',cont:'Продолжить рядом',walkto:'переход',mtr:'м',b0:'Чистая',b1:'Улицы',b2:'Спутник',
-  ph:'Фото',phnone:'Свободных фото этого места на Викискладе не нашлось.',phfail:'Фото не загрузились — нет связи с Викискладом.',phwait:'Загружаю фото…',pin:'Pinterest',tik:'TikTok',trend:'В тренде',trhint:'Места, которые сейчас чаще всего снимают в Pinterest и TikTok',frm:'Найдено в',places:'Места',show:'Показать места',add2:'+ Место',phsrc:'Фото: Викисклад, по лицензии автора',
+  ph:'Фото',phnone:'Свободных фото этого места на Викискладе не нашлось.',phfail:'Фото не загрузились — нет связи с Викискладом.',phwait:'Загружаю фото…',pin:'Pinterest',tik:'TikTok',trend:'В тренде',trhint:'Места, которые сейчас чаще всего снимают в Pinterest и TikTok',frm:'Найдено в',places:'Места',show:'Показать места',allp:'Все места',add2:'+ Место',phsrc:'Фото: Викисклад, по лицензии автора',
   rok:'Маршрут проложен по пешеходным путям OpenStreetMap (OSRM).',rbusy:'Прокладываю по улицам…',rfail:'Не удалось проложить по улицам — показана приблизительная линия и список улиц.',
   tilefail:'Карта не загружается. Проверьте интернет или попробуйте другую подложку кнопками слева сверху.'},
- en:{t:'Moscow on foot',s:'Museums, photo spots and walks',add:'+ Add place',q:'Search by name',museum:'Museums',photo:'Photo',walk:'Walks',route:'Routes',mine:'My places',
-  ban:'Tap the map to drop a pin',osm:'OpenStreetMap',ya:'Yandex Maps',tip:'Photo tip',km:'km',src:'Source',
+ en:{t:'Moscow on foot',s:'Museums, photo spots and walks',add:'+ Add place',q:'Search by name',museum:'Museums',photo:'Photo',walk:'Walks',ny:'Christmas',route:'Routes',mine:'My places',
+  ban:'Tap the map to drop a pin',osm:'OpenStreetMap',ya:'Yandex Maps',tip:'Photo tip',when:'When',km:'km',src:'Source',
   fn:'Name',fl:'Link (Pinterest, TikTok, etc.)',fc:'Category',fd:'Note',save:'Save',cancel:'Cancel',del:'Delete',
   newp:'New place',copy:'Copy my places (JSON)',copied:'Copied — paste it in the chat and I will add them to the database',nores:'Nothing found',
   mhint:'Stored in this browser only.',route1:'Walking route',hrs:'h',mins:'min',cont:'Continue nearby',walkto:'walk',mtr:'m',b0:'Clean',b1:'Streets',b2:'Satellite',
-  ph:'Photos',phnone:'No freely licensed photos of this place on Wikimedia Commons.',phfail:'Photos did not load — no connection to Wikimedia Commons.',phwait:'Loading photos…',pin:'Pinterest',tik:'TikTok',trend:'Trending',trhint:'Places most photographed on Pinterest and TikTok right now',frm:'Found on',places:'Places',show:'Show places',add2:'+ Add',phsrc:'Photos: Wikimedia Commons, under each author\'s licence',
+  ph:'Photos',phnone:'No freely licensed photos of this place on Wikimedia Commons.',phfail:'Photos did not load — no connection to Wikimedia Commons.',phwait:'Loading photos…',pin:'Pinterest',tik:'TikTok',trend:'Trending',trhint:'Places most photographed on Pinterest and TikTok right now',frm:'Found on',places:'Places',show:'Show places',allp:'All places',add2:'+ Add',phsrc:'Photos: Wikimedia Commons, under each author\'s licence',
   rok:'Routed along OpenStreetMap footpaths (OSRM).',rbusy:'Routing along the streets…',rfail:'Could not route along streets — showing an approximate line and a street list.',
   tilefail:'The map is not loading. Check your connection or try another base map with the buttons at the top left.'}
 };
-const CATS=['museum','photo','walk','route','mine'];
-const COL={museum:'#b8282d',photo:'#d98a00',walk:'#2f8a4e',route:'#1c1512',mine:'#2a6fdb'};
+const CATS=['museum','photo','walk','ny','route','mine'];
+const COL={museum:'#b8282d',photo:'#d98a00',walk:'#2f8a4e',ny:'#0e8a5f',route:'#1c1512',mine:'#2a6fdb'};
 const RC=['#b8282d','#1f6fb2','#2f8a4e','#c2185b','#7a4fc0','#0f8f98','#d98a00','#4a5d23'];
 const rcol=r=>RC[Math.max(0,DB.routes.findIndex(x=>x.id===r.id))%RC.length];
 const st=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
@@ -197,7 +207,9 @@ const BASES=[
  {k:'b1',url:'https://tile.openstreetmap.org/{z}/{x}/{y}.png',at:OSM},
  {k:'b2',retina:true,url:E+'World_Imagery/MapServer/tile/{z}/{y}/{x}',ref:E+'Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',nat:18,at:'Esri, Maxar, Earthstar Geographics'}
 ];
-const map=L.map('map',{zoomControl:false,attributionControl:true,minZoom:9,maxZoom:19}).fitBounds(HOME);
+const REGION=L.latLngBounds([54.20,35.10],[56.95,40.30]);
+const map=L.map('map',{zoomControl:false,attributionControl:true,minZoom:8,maxZoom:19,
+  maxBounds:REGION,maxBoundsViscosity:1}).fitBounds(HOME);
 const VSTYLE='https://tiles.openfreemap.org/styles/positron';
 let rasterOnly=false,vecFailed=false,gen=0;
 let cur=[],swap=null,baseI=Math.min(2,Math.max(0,+st('mm.base')||0));
@@ -243,7 +255,17 @@ $('zi').onclick=()=>map.zoomIn();$('zo').onclick=()=>map.zoomOut();$('zr').oncli
 
 const gPin=L.markerClusterGroup({maxClusterRadius:55,disableClusteringAtZoom:16,showCoverageOnHover:false,
   spiderfyOnMaxZoom:false,chunkedLoading:true,
-  iconCreateFunction:c=>L.divIcon({html:'<b>'+c.getChildCount()+'</b>',className:'cl',iconSize:[34,34]})}).addTo(map);
+  iconCreateFunction:c=>{
+    const n=c.getChildCount(),cnt={};
+    for(const mk of c.getAllChildMarkers()){const k=mk.options.cat||'photo';cnt[k]=(cnt[k]||0)+1}
+    let acc=0;const stops=[];
+    for(const k of CATS){if(!cnt[k])continue;const f=cnt[k]/n;
+      stops.push(COL[k]+' '+(acc*100).toFixed(2)+'% '+((acc+f)*100).toFixed(2)+'%');acc+=f}
+    const size=n<10?36:n<50?42:48;
+    return L.divIcon({className:'',iconSize:[size,size],iconAnchor:[size/2,size/2],
+      html:'<span class="cl" style="width:'+size+'px;height:'+size+'px;background:conic-gradient('+
+        (stops.join(',')||COL.photo+' 0% 100%')+')"><b>'+n+'</b></span>'})
+  }}).addTo(map);
 const gRoute=L.layerGroup().addTo(map);
 
 // --- freely licensed photos from Wikimedia Commons ---
@@ -312,18 +334,19 @@ function items(){
   const s=q.trim().toLowerCase();
   const m=x=>(!s||((x.n?(x.n.ru||'')+' '+(x.n.en||''):x.name||'')).toLowerCase().includes(s))&&(!onlyTrend||x.tr);
   return [...DB.places.filter(p=>on.has(p.cat)&&m(p)),
-          ...(on.has('route')?DB.routes.filter(m).map(x=>({...x,cat:'route'})):[]),
+          ...DB.routes.filter(r=>on.has(r.ny?'ny':'route')&&m(r)).map(x=>({...x,cat:x.ny?'ny':'route'})),
           ...(on.has('mine')?mine.filter(m).map(x=>({...x,cat:'mine'})):[])];
 }
 const find=id=>DB.places.find(p=>p.id===id)||
-  (DB.routes.find(r=>r.id===id)?{...DB.routes.find(r=>r.id===id),cat:'route'}:null)||
+  (DB.routes.find(r=>r.id===id)?{...DB.routes.find(r=>r.id===id),cat:DB.routes.find(r=>r.id===id).ny?'ny':'route'}:null)||
   (mine.find(m=>m.id===id)?{...mine.find(m=>m.id===id),cat:'mine'}:null);
 function draw(){
   const list=items();gPin.clearLayers();gRoute.clearLayers();
-  for(const r of list.filter(i=>i.cat==='route')){
+  for(const r of list.filter(i=>i.pts)){
     const geo=(snapped[r.id]||r).pts,act=sel===r.id,c=rcol(r);
     L.polyline(geo,{color:'#fff',weight:act?11:7,opacity:.85,lineCap:'round',lineJoin:'round'}).addTo(gRoute);
-    L.polyline(geo,{color:c,weight:act?5.5:3,opacity:act?1:.6,lineCap:'round',lineJoin:'round'})
+    L.polyline(geo,{color:c,weight:act?5.5:3,opacity:act?1:.6,lineCap:'round',lineJoin:'round',interactive:false}).addTo(gRoute);
+    L.polyline(geo,{color:c,weight:20,opacity:0,lineCap:'round',lineJoin:'round',className:'hit'})
       .on('click',()=>select(r.id)).bindTooltip(L_(r.n)).addTo(gRoute);
     if(act){
       // стрелки направления
@@ -343,17 +366,17 @@ function draw(){
       });
     }
   }
-  for(const p of list.filter(i=>i.cat!=='route')){
+  for(const p of list.filter(i=>!i.pts)){
     const c=p.cat==='mine'?COL.mine:COL[p.cat],on_=p.id===sel;
     L.marker([p.lat,p.lon],{icon:L.divIcon({className:'',iconSize:on_?[26,26]:[16,16],iconAnchor:on_?[13,13]:[8,8],
       html:'<span class="dot'+(on_?' big':'')+'" style="background:'+c+'"></span>'}),
-      zIndexOffset:on_?1000:0,title:L_(p.n)||p.name})
+      cat:p.cat==='mine'?'mine':p.cat,zIndexOffset:on_?1000:0,title:L_(p.n)||p.name})
       .on('click',()=>select(p.id)).bindTooltip(L_(p.n)||p.name).addTo(gPin);
   }
   const t=T[lang];
   const html=CATS.filter(c=>on.has(c)).map(c=>{
     const g=list.filter(i=>i.cat===c);if(!g.length)return'';
-    return `<h2 class="sec">${t[c]} · ${g.length}</h2>`+g.map(i=>`<button class="it${i.id===sel?' sel':''}" data-id="${esc(i.id)}"><i style="background:${c==='route'?rcol(i):(c==='mine'?COL.mine:COL[c])}"></i><div><b>${i.tr?'★ ':''}${esc(L_(i.n)||i.name)}</b><span>${esc(c==='route'?rkm(i)+' '+t.km+' · '+(snapped[i.id]?'':'≈')+fmtT(rmin(i))+' · '+L_(i.d):c==='mine'?(i.note||i.link||''):L_(i.d))}</span></div></button>`).join('')}).join('');
+    return `<h2 class="sec">${t[c]} · ${g.length}</h2>`+g.map(i=>`<button class="it${i.id===sel?' sel':''}" data-id="${esc(i.id)}"><i style="background:${i.pts?rcol(i):(c==='mine'?COL.mine:COL[c])}"></i><div><b>${i.tr?'★ ':''}${esc(L_(i.n)||i.name)}</b><span>${esc(i.pts?rkm(i)+' '+t.km+' · '+(snapped[i.id]?'':'≈')+fmtT(rmin(i))+' · '+L_(i.d):c==='mine'?(i.note||i.link||''):L_(i.d))}</span></div></button>`).join('')}).join('');
   if(phone())grabText();
   $('list').innerHTML=html||`<p style="padding:16px;color:var(--mute)">${t.nores}</p>`;
   if(on.has('mine')&&mine.length)$('list').insertAdjacentHTML('beforeend',`<div style="padding:12px 16px"><button class="btn" id="cp">${t.copy}</button><p id="cpm" style="font-size:14px;color:var(--mute);margin:8px 0 0">${t.mhint}</p></div>`);
@@ -364,9 +387,9 @@ $('list').addEventListener('click',e=>{
 });
 function select(id,center){
   sel=id;const p=id&&find(id);
-  if(!p){sel=null;$('det').innerHTML='';draw();return}
+  if(!p){sel=null;$('det').innerHTML='';card(false);draw();return}
   const t=T[lang];let ll,body;
-  if(p.cat==='route'){
+  if(p.pts){
     const sn=snapped[p.id],geo=(sn||p).pts;ll=geo[0];
     if(center)map.fitBounds(L.latLngBounds(geo).pad(.15));
     const names=sn&&sn.streets&&sn.streets.length?sn.streets:(p.streets?(p.streets[lang]||p.streets.ru):[]);
@@ -380,23 +403,25 @@ function select(id,center){
   else{ll=[p.lat,p.lon];if(center)map.setView(ll,Math.max(map.getZoom(),16));
     body=p.cat==='mine'
       ?`${p.note?`<p>${esc(p.note)}</p>`:''}${p.link?`<p><a href="${esc(p.link)}" target="_blank" rel="noopener">${t.src} ↗</a></p>`:''}`
-      :`<p>${esc(L_(p.d))}</p>${p.tip?`<p class="tip"><b>${t.tip}.</b> ${esc(L_(p.tip))}</p>`:''}`}
+      :`<p>${esc(L_(p.d))}</p>${p.tip?`<p class="tip"><b>${p.cat==='ny'?t.when:t.tip}.</b> ${esc(L_(p.tip))}</p>`:''}`}
   const c=p.cat==='mine'?(p.cat2||'mine'):p.cat;
-  $('det').innerHTML=`<button class="x" id="dx" aria-label="Закрыть">×</button><div class="k"><i style="background:${p.cat==='mine'?COL.mine:COL[c]}"></i>${t[p.cat]}</div><h3>${esc(L_(p.n)||p.name)}</h3>
+  $('det').innerHTML=`<button class="back" id="dback">← ${t.allp}</button><button class="x" id="dx" aria-label="Закрыть">×</button><div class="k"><i style="background:${p.cat==='mine'?COL.mine:COL[c]}"></i>${t[p.cat]}</div><h3>${esc(L_(p.n)||p.name)}</h3>
    ${p.src?`<p class="from">${t.frm} ${p.src==='tiktok'?'TikTok':'Pinterest'}</p>`:''}
-   ${p.cat!=='route'?`<div id="ph" data-for="${esc(p.id)}"><p class="rst">${t.phwait}</p></div>`:''}${body}
-   <div class="lk"><a href="https://www.openstreetmap.org/?mlat=${ll[0]}&mlon=${ll[1]}#map=17/${ll[0]}/${ll[1]}" target="_blank" rel="noopener">${t.osm} ↗</a><a href="https://yandex.ru/maps/?pt=${ll[1]},${ll[0]}&z=17&l=map" target="_blank" rel="noopener">${t.ya} ↗</a>${p.cat!=='route'?`<a href="https://ru.pinterest.com/search/pins/?q=${encodeURIComponent((L_(p.n)||p.name)+' Москва')}" target="_blank" rel="noopener">${t.pin} ↗</a><a href="https://www.tiktok.com/search?q=${encodeURIComponent((L_(p.n)||p.name)+' Москва')}" target="_blank" rel="noopener">${t.tik} ↗</a>`:''}${p.cat==='mine'?`<button class="btn" id="dd">${t.del}</button>`:''}</div>`;
+   ${!p.pts?`<div id="ph" data-for="${esc(p.id)}"><p class="rst">${t.phwait}</p></div>`:''}${body}
+   <div class="lk"><a href="https://www.openstreetmap.org/?mlat=${ll[0]}&mlon=${ll[1]}#map=17/${ll[0]}/${ll[1]}" target="_blank" rel="noopener">${t.osm} ↗</a><a href="https://yandex.ru/maps/?pt=${ll[1]},${ll[0]}&z=17&l=map" target="_blank" rel="noopener">${t.ya} ↗</a>${!p.pts?`<a href="https://ru.pinterest.com/search/pins/?q=${encodeURIComponent((L_(p.n)||p.name)+' Москва')}" target="_blank" rel="noopener">${t.pin} ↗</a><a href="https://www.tiktok.com/search?q=${encodeURIComponent((L_(p.n)||p.name)+' Москва')}" target="_blank" rel="noopener">${t.tik} ↗</a>`:''}${p.cat==='mine'?`<button class="btn" id="dd">${t.del}</button>`:''}</div>`;
   if(phone()&&sheet===0)setSheet(1);
+  if($('dback'))$('dback').onclick=()=>select(null);
+  card(true);
   for(const btn of $('det').querySelectorAll('[data-go]'))btn.onclick=()=>select(btn.dataset.go,true);
   $('dx').onclick=()=>select(null);
-  if(p.cat!=='route')fillPhotos(p);
+  if(!p.pts)fillPhotos(p);
   if($('dd'))$('dd').onclick=()=>{mine=mine.filter(m=>m.id!==id);sv('mm.mine',mine);select(null)};
   draw();
 }
 function setPick(v){picking=v;$('map').classList.toggle('pick',v);$('banner').classList.toggle('on',v);$('add').setAttribute('aria-pressed',v)}
-$('add').onclick=()=>{setPick(!picking);if(picking){sel=null;$('det').innerHTML='';setSheet(0)}};
+$('add').onclick=()=>{setPick(!picking);if(picking){sel=null;$('det').innerHTML='';card(false);setSheet(0)}};
 map.on('click',e=>{if(!picking)return;setPick(false);openForm({lat:+e.latlng.lat.toFixed(5),lon:+e.latlng.lng.toFixed(5)})});
-function openForm(ll){setSheet(1);
+function openForm(ll){setSheet(1);card(true);
   const t=T[lang];draft=ll;
   $('det').innerHTML=`<form id="f"><h3 style="margin:0 0 4px">${t.newp}</h3><span style="font-size:13px;color:var(--mute)">${ll.lat}, ${ll.lon}</span>
   <label for="fn">${t.fn}</label><input id="fn" required>
@@ -404,7 +429,7 @@ function openForm(ll){setSheet(1);
   <label for="fc">${t.fc}</label><select id="fc"><option value="photo">${t.photo}</option><option value="walk">${t.walk}</option><option value="museum">${t.museum}</option></select>
   <label for="fd">${t.fd}</label><textarea id="fd" rows="2"></textarea>
   <div class="row"><button class="btn pri" type="submit">${t.save}</button><button class="btn" type="button" id="fx">${t.cancel}</button></div></form>`;
-  $('fn').focus();$('fx').onclick=()=>{$('det').innerHTML=''};
+  $('fn').focus();$('fx').onclick=()=>{$('det').innerHTML='';card(false)};
   $('f').onsubmit=e=>{e.preventDefault();const v=$('fn').value.trim();
     const m={id:'my-'+Date.now(),name:v,n:{ru:v,en:v},link:$('fl').value.trim(),cat2:$('fc').value,note:$('fd').value.trim(),lat:draft.lat,lon:draft.lon,saved:new Date().toLocaleString()};
     mine.push(m);sv('mm.mine',mine);on.add('mine');chips();select(m.id)};
@@ -425,6 +450,7 @@ $('l-ru').onclick=()=>setLang('ru');$('l-en').onclick=()=>setLang('en');
 
 // --- bottom sheet on phones ---
 const phone=()=>matchMedia('(max-width:820px)').matches;
+function card(v){if(v)document.body.dataset.card='1';else delete document.body.dataset.card}
 const aside=document.querySelector('aside');
 let sheet=0;
 const stops=()=>{const h=aside.getBoundingClientRect().height;return [h-92,Math.round(h*.45),0]};

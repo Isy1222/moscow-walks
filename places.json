@@ -3356,6 +3356,282 @@
     "ru": "Сквер и клиники Хамовников между Пироговкой и Новодевичьим.",
     "en": "A green square and the Khamovniki clinics between Pirogovka and Novodevichy."
    }
+  },
+  {
+   "id": "gum-fair",
+   "cat": "ny",
+   "lat": 55.7546,
+   "lon": 37.6215,
+   "n": {
+    "ru": "ГУМ-ярмарка на Красной площади",
+    "en": "GUM Fair on Red Square"
+   },
+   "d": {
+    "ru": "Домики, карусели и каток у главного фасада ГУМа.",
+    "en": "Wooden stalls, carousels and a rink by the GUM facade."
+   },
+   "tip": {
+    "ru": "Работает с 29 ноября по 28 февраля: будни 11:00–22:00, пятница до 23:00, выходные 10:00–23:00.",
+    "en": "29 November to 28 February: weekdays 11:00–22:00, Friday to 23:00, weekends 10:00–23:00."
+   }
+  },
+  {
+   "id": "manezh-fair",
+   "cat": "ny",
+   "lat": 55.7557,
+   "lon": 37.614,
+   "n": {
+    "ru": "Ярмарка на Манежной площади",
+    "en": "Manezhnaya Square Fair"
+   },
+   "d": {
+    "ru": "Главная площадка фестиваля «Путешествие в Рождество».",
+    "en": "The main site of the Journey to Christmas festival."
+   },
+   "tip": {
+    "ru": "11 декабря — 10 января, вход свободный.",
+    "en": "11 December to 10 January, free entry."
+   }
+  },
+  {
+   "id": "tver-fair",
+   "cat": "ny",
+   "lat": 55.7627,
+   "lon": 37.6075,
+   "n": {
+    "ru": "Тверская площадь: ярмарка и квест",
+    "en": "Tverskaya Square fair and quest"
+   },
+   "d": {
+    "ru": "Ярмарка и бесплатный квест «Время волшебства».",
+    "en": "A fair and the free quest 'Time of Magic'."
+   },
+   "tip": {
+    "ru": "11 декабря — 10 января, квест бесплатный.",
+    "en": "11 December to 10 January; the quest is free."
+   }
+  },
+  {
+   "id": "revol-rink",
+   "cat": "ny",
+   "lat": 55.757,
+   "lon": 37.62,
+   "n": {
+    "ru": "Каток на площади Революции",
+    "en": "Rink on Revolution Square"
+   },
+   "d": {
+    "ru": "Каток под кованой галереей с ресторанными шале рядом.",
+    "en": "A rink under the wrought-iron gallery, with food chalets alongside."
+   }
+  },
+  {
+   "id": "ny-express",
+   "cat": "ny",
+   "lat": 55.7563,
+   "lon": 37.617,
+   "n": {
+    "ru": "Новогодний экспресс",
+    "en": "The Christmas Express"
+   },
+   "d": {
+    "ru": "Сказочный поезд-фотозона между Манежной и площадью Революции.",
+    "en": "A fairy-tale train photo spot between Manezhnaya and Revolution squares."
+   },
+   "tip": {
+    "ru": "Самая очевидная фототочка праздника — приходите до полудня или поздно вечером.",
+    "en": "The most obvious photo spot of the season — come before noon or late evening."
+   }
+  },
+  {
+   "id": "snow-factory",
+   "cat": "ny",
+   "lat": 55.7425,
+   "lon": 37.618,
+   "n": {
+    "ru": "«Снежная фабрика» на Болотной",
+    "en": "Snow Factory on Bolotnaya"
+   },
+   "d": {
+    "ru": "Маркет с четырьмя сотнями локальных брендов и каток в Репинском сквере.",
+    "en": "A market of 400-plus local brands and a rink in Repinsky Garden."
+   },
+   "tip": {
+    "ru": "1 декабря — 28 февраля, каток с 9:00 до 21:00.",
+    "en": "1 December to 28 February; the rink runs 9:00–21:00."
+   }
+  },
+  {
+   "id": "luzhniki-rink",
+   "cat": "ny",
+   "lat": 55.7158,
+   "lon": 37.5535,
+   "n": {
+    "ru": "Большой каток в «Лужниках»",
+    "en": "Big rink at Luzhniki"
+   },
+   "d": {
+    "ru": "Один из крупнейших катков города под открытым небом.",
+    "en": "One of the city's largest open-air rinks."
+   }
+  },
+  {
+   "id": "moscow-express",
+   "cat": "ny",
+   "lat": 55.7615,
+   "lon": 37.6235,
+   "n": {
+    "ru": "Ретропоезд на Кузнецком Мосту",
+    "en": "Retro train on Kuznetsky Most"
+   },
+   "d": {
+    "ru": "«Московский экспресс» — ретросостав посреди пешеходной улицы.",
+    "en": "The Moscow Express, a retro train in the middle of the pedestrian street."
+   }
+  },
+  {
+   "id": "curling",
+   "cat": "ny",
+   "lat": 55.747,
+   "lon": 37.669,
+   "n": {
+    "ru": "Керлинг на Школьной улице",
+    "en": "Curling on Shkolnaya Street"
+   },
+   "d": {
+    "ru": "Бесплатная арена для керлинга на отреставрированной купеческой улице.",
+    "en": "A free curling arena on a restored merchant street."
+   }
+  },
+  {
+   "id": "vdnh-rink",
+   "cat": "ny",
+   "lat": 55.829,
+   "lon": 37.633,
+   "n": {
+    "ru": "Каток на ВДНХ",
+    "en": "VDNKh rink"
+   },
+   "d": {
+    "ru": "Лёд между павильонами и подсвеченными фонтанами.",
+    "en": "Ice between the pavilions and the floodlit fountains."
+   }
+  },
+  {
+   "id": "dom-korabl",
+   "cat": "photo",
+   "lat": 55.7085,
+   "lon": 37.618,
+   "n": {
+    "ru": "Дом-корабль на Тульской",
+    "en": "Ship House on Tulskaya"
+   },
+   "d": {
+    "ru": "Четырёхсотметровый дом с «иллюминаторами», прозванный кораблём.",
+    "en": "A 400-metre block with porthole-like windows, nicknamed the ship."
+   }
+  },
+  {
+   "id": "dom-aviatorov",
+   "cat": "photo",
+   "lat": 55.776,
+   "lon": 37.558,
+   "n": {
+    "ru": "Дом авиаторов на Беговой",
+    "en": "Aviators' House on Begovaya"
+   },
+   "d": {
+    "ru": "Дом на сорока бетонных «ногах» работы Андрея Меерсона.",
+    "en": "A house on forty concrete legs by Andrey Meyerson."
+   },
+   "tip": {
+    "ru": "Снимать снизу, от опор — так виден весь масштаб.",
+    "en": "Shoot from below, among the supports, to catch the scale."
+   }
+  },
+  {
+   "id": "dom-knizhka",
+   "cat": "photo",
+   "lat": 55.7525,
+   "lon": 37.586,
+   "n": {
+    "ru": "Дома-книжки на Новом Арбате",
+    "en": "Book Houses on Novy Arbat"
+   },
+   "d": {
+    "ru": "Четыре раскрытые «книги» — символ московского модернизма.",
+    "en": "Four open 'books', a symbol of Moscow modernism."
+   }
+  },
+  {
+   "id": "kruglyy-nezhinskaya",
+   "cat": "photo",
+   "lat": 55.719,
+   "lon": 37.459,
+   "n": {
+    "ru": "Круглый дом на Нежинской",
+    "en": "Round House on Nezhinskaya"
+   },
+   "d": {
+    "ru": "Жилое кольцо 1972 года с двором внутри.",
+    "en": "A 1972 residential ring with a courtyard inside."
+   }
+  },
+  {
+   "id": "kruglyy-dovzhenko",
+   "cat": "photo",
+   "lat": 55.719,
+   "lon": 37.487,
+   "n": {
+    "ru": "Круглый дом на Довженко",
+    "en": "Round House on Dovzhenko"
+   },
+   "d": {
+    "ru": "Второй круглый дом, задумывался как серия к Олимпиаде.",
+    "en": "The second round house, planned as a series for the Olympics."
+   }
+  },
+  {
+   "id": "chertanovo-severnoe",
+   "cat": "photo",
+   "lat": 55.64,
+   "lon": 37.596,
+   "n": {
+    "ru": "Северное Чертаново",
+    "en": "Severnoye Chertanovo"
+   },
+   "d": {
+    "ru": "Экспериментальный микрорайон «победившего коммунизма» с подземными проездами.",
+    "en": "An experimental district of 'achieved communism', with underground driveways."
+   }
+  },
+  {
+   "id": "9-kvartal",
+   "cat": "photo",
+   "lat": 55.689,
+   "lon": 37.568,
+   "n": {
+    "ru": "9-й квартал Новых Черёмушек",
+    "en": "9th Block of Novye Cheryomushki"
+   },
+   "d": {
+    "ru": "Родина хрущёвок: тринадцать четырёхэтажек и три восьмиэтажки за 22 месяца.",
+    "en": "The birthplace of the khrushchyovka: thirteen four-storey and three eight-storey blocks in 22 months."
+   }
+  },
+  {
+   "id": "kosmos-hotel",
+   "cat": "photo",
+   "lat": 55.8215,
+   "lon": 37.642,
+   "n": {
+    "ru": "Гостиница «Космос»",
+    "en": "Hotel Cosmos"
+   },
+   "d": {
+    "ru": "Изогнутая стеклянная дуга напротив ВДНХ.",
+    "en": "A curved glass arc facing VDNKh."
+   }
   }
  ],
  "routes": [
@@ -5322,6 +5598,378 @@
      "m": 1170,
      "a": "start",
      "b": "start"
+    }
+   ]
+  },
+  {
+   "id": "ny-centre",
+   "km": 3.0,
+   "n": {
+    "ru": "Новогодний центр",
+    "en": "Christmas in the centre"
+   },
+   "d": {
+    "ru": "Круг по главным площадкам фестиваля: ярмарки, каток, экспресс и иллюминация.",
+    "en": "A loop of the festival's main sites: fairs, the rink, the express and the lights."
+   },
+   "pts": [
+    [
+     55.7557,
+     37.614
+    ],
+    [
+     55.757,
+     37.62
+    ],
+    [
+     55.7577,
+     37.6229
+    ],
+    [
+     55.7546,
+     37.6215
+    ],
+    [
+     55.7539,
+     37.6208
+    ],
+    [
+     55.76,
+     37.615
+    ],
+    [
+     55.7627,
+     37.6075
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Манежная площадь",
+     "площадь Революции",
+     "Никольская улица",
+     "ГУМ-ярмарка",
+     "Красная площадь",
+     "Охотный Ряд",
+     "Тверская площадь"
+    ],
+    "en": [
+     "Manezhnaya Square",
+     "Revolution Square",
+     "Nikolskaya St",
+     "GUM Fair",
+     "Red Square",
+     "Okhotny Ryad",
+     "Tverskaya Square"
+    ]
+   },
+   "ny": 1
+  },
+  {
+   "id": "ny-bolotnaya",
+   "km": 2.2,
+   "n": {
+    "ru": "Болотная и Замоскворечье зимой",
+    "en": "Bolotnaya and Zamoskvorechye in winter"
+   },
+   "d": {
+    "ru": "От «Снежной фабрики» через Лужков мост к подсвеченной Третьяковке.",
+    "en": "From the Snow Factory across Luzhkov Bridge to the floodlit Tretyakov."
+   },
+   "pts": [
+    [
+     55.7425,
+     37.618
+    ],
+    [
+     55.7428,
+     37.6212
+    ],
+    [
+     55.7418,
+     37.6215
+    ],
+    [
+     55.7414,
+     37.6208
+    ],
+    [
+     55.74,
+     37.625
+    ],
+    [
+     55.739,
+     37.6285
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "«Снежная фабрика»",
+     "Лужков мост",
+     "Кадашёвская набережная",
+     "Третьяковская галерея",
+     "Лаврушинский переулок",
+     "Климентовский переулок"
+    ],
+    "en": [
+     "Snow Factory",
+     "Luzhkov Bridge",
+     "Kadashyovskaya Embankment",
+     "Tretyakov Gallery",
+     "Lavrushinsky Lane",
+     "Klimentovsky Lane"
+    ]
+   },
+   "ny": 1
+  },
+  {
+   "id": "cheryomushki",
+   "km": 2.3,
+   "n": {
+    "ru": "9-й квартал Новых Черёмушек",
+    "en": "The 9th Block of Novye Cheryomushki"
+   },
+   "d": {
+    "ru": "Родина хрущёвок: первый экспериментальный микрорайон страны, построенный за 22 месяца.",
+    "en": "The birthplace of the khrushchyovka: the country's first experimental district, built in 22 months."
+   },
+   "pts": [
+    [
+     55.6878,
+     37.5735
+    ],
+    [
+     55.6886,
+     37.57
+    ],
+    [
+     55.6896,
+     37.5672
+    ],
+    [
+     55.6906,
+     37.5646
+    ],
+    [
+     55.6888,
+     37.5624
+    ],
+    [
+     55.6872,
+     37.5652
+    ],
+    [
+     55.6872,
+     37.57
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "площадь Хо Ши Мина",
+     "улица Дмитрия Ульянова",
+     "улица Гримау",
+     "улица Шверника",
+     "проспект 60-летия Октября",
+     "улица Кедрова",
+     "метро Академическая"
+    ],
+    "en": [
+     "Ho Chi Minh Square",
+     "Dmitriya Ulyanova St",
+     "Grimau St",
+     "Shvernika St",
+     "60-letiya Oktyabrya Ave",
+     "Kedrova St",
+     "Akademicheskaya metro"
+    ]
+   }
+  },
+  {
+   "id": "chertanovo",
+   "km": 2.8,
+   "n": {
+    "ru": "Северное Чертаново: район будущего",
+    "en": "Severnoye Chertanovo: the district of the future"
+   },
+   "d": {
+    "ru": "Микрорайон, построенный к Олимпиаде как витрина коммунизма: дворы без машин и подземные проезды.",
+    "en": "A district built for the 1980 Olympics as a showcase of communism: car-free yards and underground driveways."
+   },
+   "pts": [
+    [
+     55.6358,
+     37.6005
+    ],
+    [
+     55.6388,
+     37.5976
+    ],
+    [
+     55.6418,
+     37.5956
+    ],
+    [
+     55.6446,
+     37.5984
+    ],
+    [
+     55.6424,
+     37.6024
+    ],
+    [
+     55.6392,
+     37.604
+    ],
+    [
+     55.6362,
+     37.6032
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Чертановская",
+     "Северное Чертаново",
+     "микрорайон 1",
+     "Чертановские пруды",
+     "Сумская улица",
+     "Балаклавский проспект",
+     "Чертановская улица"
+    ],
+    "en": [
+     "Chertanovskaya metro",
+     "Severnoye Chertanovo",
+     "Microdistrict 1",
+     "Chertanovo Ponds",
+     "Sumskaya St",
+     "Balaklavsky Ave",
+     "Chertanovskaya St"
+    ]
+   }
+  },
+  {
+   "id": "belyaevo",
+   "km": 3.4,
+   "n": {
+    "ru": "Беляево: урбанистическая матрёшка",
+    "en": "Belyayevo: the urban matryoshka"
+   },
+   "d": {
+    "ru": "Модернизм юго-запада: панельные кварталы, мозаики и корпуса университета на Островитянова.",
+    "en": "South-western modernism: panel blocks, mosaics and the university quarter on Ostrovityanova."
+   },
+   "pts": [
+    [
+     55.6425,
+     37.5265
+    ],
+    [
+     55.6448,
+     37.5202
+    ],
+    [
+     55.6468,
+     37.5132
+    ],
+    [
+     55.6442,
+     37.5052
+    ],
+    [
+     55.641,
+     37.4958
+    ],
+    [
+     55.6398,
+     37.4872
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Беляево",
+     "улица Миклухо-Маклая",
+     "улица Островитянова",
+     "улица Академика Волгина",
+     "Профсоюзная улица",
+     "Тропарёвский парк"
+    ],
+    "en": [
+     "Belyayevo metro",
+     "Miklukho-Maklaya St",
+     "Ostrovityanova St",
+     "Akademika Volgina St",
+     "Profsoyuznaya St",
+     "Troparyovsky Park"
+    ]
+   },
+   "links": [
+    {
+     "id": "olympic-village",
+     "m": 690,
+     "a": "end",
+     "b": "end"
+    }
+   ]
+  },
+  {
+   "id": "olympic-village",
+   "km": 3.2,
+   "n": {
+    "ru": "Олимпийская деревня",
+    "en": "The Olympic Village"
+   },
+   "d": {
+    "ru": "Квартал, построенный к Олимпиаде-80: свободная планировка, зелень между домами и спортивные корпуса.",
+    "en": "A quarter built for the 1980 Olympics: open planning, greenery between the blocks and sports halls."
+   },
+   "pts": [
+    [
+     55.669,
+     37.4935
+    ],
+    [
+     55.6668,
+     37.4878
+    ],
+    [
+     55.664,
+     37.4836
+    ],
+    [
+     55.6596,
+     37.4812
+    ],
+    [
+     55.652,
+     37.4798
+    ],
+    [
+     55.644,
+     37.4792
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "улица Лобачевского",
+     "Олимпийская деревня",
+     "Мичуринский проспект",
+     "улица Никулинская",
+     "Тропарёвский парк",
+     "Юго-Западный лесопарк"
+    ],
+    "en": [
+     "Lobachevskogo St",
+     "Olympic Village",
+     "Michurinsky Ave",
+     "Nikulinskaya St",
+     "Troparyovsky Park",
+     "Yugo-Zapadny Forest Park"
+    ]
+   },
+   "links": [
+    {
+     "id": "belyaevo",
+     "m": 690,
+     "a": "end",
+     "b": "end"
     }
    ]
   }
