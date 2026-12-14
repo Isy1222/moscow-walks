@@ -2,7 +2,7 @@
 
 Карта мест для прогулок и фотографий в Москве: музеи, фототочки, парки и пешие маршруты.
 
-Открыть: https://Isy1222.github.io/moscow-walks/
+Открыть: https://USERNAME.github.io/moscow-walks/
 
 ## Что внутри
 - `index.html` — само приложение

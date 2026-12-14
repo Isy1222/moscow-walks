@@ -260,8 +260,8 @@
   {
    "id": "kolomenskoye",
    "cat": "museum",
-   "lat": 55.667,
-   "lon": 37.671,
+   "lat": 55.66944,
+   "lon": 37.66889,
    "n": {
     "ru": "Коломенское",
     "en": "Kolomenskoye"
@@ -1356,8 +1356,8 @@
   {
    "id": "shukhov-tower",
    "cat": "photo",
-   "lat": 55.719,
-   "lon": 37.6115,
+   "lat": 55.71722,
+   "lon": 37.61139,
    "n": {
     "ru": "Шуховская башня",
     "en": "Shukhov Tower"
@@ -2978,6 +2978,384 @@
    },
    "tr": 1,
    "src": "pinterest"
+  },
+  {
+   "id": "elokhovsky",
+   "cat": "photo",
+   "lat": 55.772,
+   "lon": 37.676,
+   "n": {
+    "ru": "Богоявленский собор в Елохове",
+    "en": "Yelokhovo Cathedral"
+   },
+   "d": {
+    "ru": "Пятиглавый собор ампирной эпохи, здесь крестили Пушкина.",
+    "en": "An Empire-era five-domed cathedral where Pushkin was baptised."
+   }
+  },
+  {
+   "id": "nikitniki",
+   "cat": "photo",
+   "lat": 55.754,
+   "lon": 37.6295,
+   "n": {
+    "ru": "Церковь Троицы в Никитниках",
+    "en": "Trinity Church in Nikitniki"
+   },
+   "d": {
+    "ru": "Узорочье XVII века во дворах за Варваркой, красное с белым.",
+    "en": "17th-century uzorochye in the courtyards behind Varvarka, red and white."
+   }
+  },
+  {
+   "id": "klimenta",
+   "cat": "photo",
+   "lat": 55.739,
+   "lon": 37.6285,
+   "n": {
+    "ru": "Церковь Климента папы Римского",
+    "en": "Church of St Clement"
+   },
+   "d": {
+    "ru": "Тёмно-красное барокко с пятью куполами в Замоскворечье.",
+    "en": "Deep-red baroque with five domes in Zamoskvorechye."
+   }
+  },
+  {
+   "id": "marfo",
+   "cat": "photo",
+   "lat": 55.7358,
+   "lon": 37.6247,
+   "n": {
+    "ru": "Марфо-Мариинская обитель",
+    "en": "Martha and Mary Convent"
+   },
+   "d": {
+    "ru": "Белый храм Щусева в неорусском стиле и тихий сад за оградой.",
+    "en": "Shchusev's white neo-Russian church and a quiet walled garden."
+   }
+  },
+  {
+   "id": "znamensky",
+   "cat": "photo",
+   "lat": 55.7525,
+   "lon": 37.628,
+   "n": {
+    "ru": "Знаменский монастырь на Варварке",
+    "en": "Znamensky Monastery"
+   },
+   "d": {
+    "ru": "Пятиглавый собор над Зарядьем, рядом палаты Романовых.",
+    "en": "A five-domed cathedral above Zaryadye, next to the Romanov chambers."
+   }
+  },
+  {
+   "id": "averky",
+   "cat": "photo",
+   "lat": 55.7435,
+   "lon": 37.6085,
+   "n": {
+    "ru": "Палаты Аверкия Кириллова",
+    "en": "Averky Kirillov Chambers"
+   },
+   "d": {
+    "ru": "Купеческие палаты XVII века на Берсеневской набережной.",
+    "en": "17th-century merchant chambers on Bersenevskaya Embankment."
+   }
+  },
+  {
+   "id": "igumnov",
+   "cat": "photo",
+   "lat": 55.7375,
+   "lon": 37.6105,
+   "n": {
+    "ru": "Дом Игумнова",
+    "en": "Igumnov House"
+   },
+   "d": {
+    "ru": "Сказочный терем из красного кирпича на Большой Якиманке.",
+    "en": "A fairy-tale red-brick terem on Bolshaya Yakimanka."
+   }
+  },
+  {
+   "id": "kekusheva",
+   "cat": "photo",
+   "lat": 55.739,
+   "lon": 37.5958,
+   "n": {
+    "ru": "Особняк Кекушевой",
+    "en": "Kekusheva Mansion"
+   },
+   "d": {
+    "ru": "Модерн Кекушева на Остоженке, с башней и львом на крыше.",
+    "en": "Kekushev's Art Nouveau on Ostozhenka, with a turret and a lion on the roof."
+   }
+  },
+  {
+   "id": "perlov",
+   "cat": "photo",
+   "lat": 55.7637,
+   "lon": 37.6345,
+   "n": {
+    "ru": "Чайный дом Перлова",
+    "en": "Perlov Tea House"
+   },
+   "d": {
+    "ru": "Китайский фасад с драконами посреди Мясницкой.",
+    "en": "A Chinese facade with dragons in the middle of Myasnitskaya."
+   }
+  },
+  {
+   "id": "dom-yaytso",
+   "cat": "photo",
+   "lat": 55.766,
+   "lon": 37.652,
+   "n": {
+    "ru": "Дом-яйцо на Машкова",
+    "en": "Egg House on Mashkova"
+   },
+   "d": {
+    "ru": "Особняк в форме яйца Фаберже, курьёз девяностых.",
+    "en": "A mansion shaped like a Fabergé egg, a curiosity of the 1990s."
+   }
+  },
+  {
+   "id": "dom-zverey",
+   "cat": "photo",
+   "lat": 55.7617,
+   "lon": 37.6442,
+   "n": {
+    "ru": "Дом со зверями",
+    "en": "House with Animals"
+   },
+   "d": {
+    "ru": "Доходный дом на Чистопрудном с керамическим фризом из птиц и зверей.",
+    "en": "An apartment house on Chistoprudny with a ceramic frieze of birds and beasts."
+   }
+  },
+  {
+   "id": "sanduny",
+   "cat": "photo",
+   "lat": 55.764,
+   "lon": 37.623,
+   "n": {
+    "ru": "Сандуновские бани",
+    "en": "Sanduny Baths"
+   },
+   "d": {
+    "ru": "Дворцовые интерьеры и нарядный фасад в Неглинном проезде.",
+    "en": "Palatial interiors and an ornate facade on Neglinny Lane."
+   }
+  },
+  {
+   "id": "gostiny",
+   "cat": "photo",
+   "lat": 55.754,
+   "lon": 37.625,
+   "n": {
+    "ru": "Старый Гостиный двор",
+    "en": "Old Gostiny Dvor"
+   },
+   "d": {
+    "ru": "Классицистский двор с колоннадой и стеклянной крышей.",
+    "en": "A neoclassical courtyard with a colonnade and a glass roof."
+   }
+  },
+  {
+   "id": "udarnik",
+   "cat": "photo",
+   "lat": 55.743,
+   "lon": 37.613,
+   "n": {
+    "ru": "Кинотеатр «Ударник»",
+    "en": "Udarnik Cinema"
+   },
+   "d": {
+    "ru": "Конструктивистский полукруг в Доме на набережной.",
+    "en": "A constructivist semicircle inside the House on the Embankment."
+   }
+  },
+  {
+   "id": "spaso",
+   "cat": "photo",
+   "lat": 55.756,
+   "lon": 37.587,
+   "n": {
+    "ru": "Особняк Второва",
+    "en": "Vtorov Mansion"
+   },
+   "d": {
+    "ru": "Неоклассический дворец в Спасопесковском переулке.",
+    "en": "A neoclassical palace in Spasopeskovsky Lane."
+   }
+  },
+  {
+   "id": "army-theatre",
+   "cat": "photo",
+   "lat": 55.7865,
+   "lon": 37.61,
+   "n": {
+    "ru": "Театр Российской армии",
+    "en": "Russian Army Theatre"
+   },
+   "d": {
+    "ru": "Здание в форме пятиконечной звезды, видно только сверху.",
+    "en": "A building shaped like a five-pointed star, visible only from above."
+   }
+  },
+  {
+   "id": "zil-palace",
+   "cat": "photo",
+   "lat": 55.7085,
+   "lon": 37.661,
+   "n": {
+    "ru": "ДК ЗИЛ",
+    "en": "ZIL Palace of Culture"
+   },
+   "d": {
+    "ru": "Крупнейший конструктивистский дворец культуры братьев Весниных.",
+    "en": "The Vesnin brothers' largest constructivist palace of culture."
+   }
+  },
+  {
+   "id": "andreevsky",
+   "cat": "photo",
+   "lat": 55.7098,
+   "lon": 37.5816,
+   "n": {
+    "ru": "Андреевский монастырь",
+    "en": "Andreyevsky Monastery"
+   },
+   "d": {
+    "ru": "Тихий монастырь под Воробьёвыми горами, рядом смотровая у РАН.",
+    "en": "A quiet monastery below Sparrow Hills, near the RAS viewpoint."
+   }
+  },
+  {
+   "id": "bauman-garden",
+   "cat": "walk",
+   "lat": 55.7665,
+   "lon": 37.654,
+   "n": {
+    "ru": "Сад имени Баумана",
+    "en": "Bauman Garden"
+   },
+   "d": {
+    "ru": "Старый сад с гротом и эстрадой в глубине басманных переулков.",
+    "en": "An old garden with a grotto and a bandstand deep in the Basmanny lanes."
+   }
+  },
+  {
+   "id": "sokolniki-ponds",
+   "cat": "walk",
+   "lat": 55.808,
+   "lon": 37.688,
+   "n": {
+    "ru": "Оленьи пруды в Сокольниках",
+    "en": "Olenyi Ponds in Sokolniki"
+   },
+   "d": {
+    "ru": "Лесная часть парка с прудами, куда доходят немногие.",
+    "en": "The wooded part of the park with ponds, where few people go."
+   }
+  },
+  {
+   "id": "yauza-park",
+   "cat": "walk",
+   "lat": 55.86,
+   "lon": 37.66,
+   "n": {
+    "ru": "Парк «Яуза»",
+    "en": "Yauza Park"
+   },
+   "d": {
+    "ru": "Длинная зелёная долина вдоль реки на северо-востоке.",
+    "en": "A long green river valley in the north-east."
+   }
+  },
+  {
+   "id": "sad-buduschego",
+   "cat": "walk",
+   "lat": 55.837,
+   "lon": 37.642,
+   "n": {
+    "ru": "Сад будущего",
+    "en": "Garden of the Future"
+   },
+   "d": {
+    "ru": "Усадебный парк Леоново с прудом у Ботанического сада.",
+    "en": "The Leonovo estate park with a pond next to the Botanical Garden."
+   }
+  },
+  {
+   "id": "sviblovo",
+   "cat": "walk",
+   "lat": 55.848,
+   "lon": 37.642,
+   "n": {
+    "ru": "Усадьба Свиблово",
+    "en": "Sviblovo Estate"
+   },
+   "d": {
+    "ru": "Церковь, флигели и спуск к Яузе, почти деревенская тишина.",
+    "en": "A church, outbuildings and a slope to the Yauza, almost village quiet."
+   }
+  },
+  {
+   "id": "troparevo",
+   "cat": "walk",
+   "lat": 55.64,
+   "lon": 37.48,
+   "n": {
+    "ru": "Тропарёвский парк",
+    "en": "Troparyovsky Park"
+   },
+   "d": {
+    "ru": "Большой лесопарк с прудом на юго-западе.",
+    "en": "A large wooded park with a pond in the south-west."
+   }
+  },
+  {
+   "id": "bittsa",
+   "cat": "walk",
+   "lat": 55.6,
+   "lon": 37.55,
+   "n": {
+    "ru": "Битцевский лес",
+    "en": "Bitsa Forest"
+   },
+   "d": {
+    "ru": "Второй по величине лес Москвы, настоящие лесные тропы.",
+    "en": "Moscow's second-largest forest, with real woodland trails."
+   }
+  },
+  {
+   "id": "losiny",
+   "cat": "walk",
+   "lat": 55.85,
+   "lon": 37.75,
+   "n": {
+    "ru": "Лосиный Остров",
+    "en": "Losiny Ostrov"
+   },
+   "d": {
+    "ru": "Национальный парк в черте города, лоси и лосиная биостанция.",
+    "en": "A national park inside the city, with elk and an elk station."
+   }
+  },
+  {
+   "id": "devichye",
+   "cat": "walk",
+   "lat": 55.73,
+   "lon": 37.576,
+   "n": {
+    "ru": "Девичье поле",
+    "en": "Devichye Pole"
+   },
+   "d": {
+    "ru": "Сквер и клиники Хамовников между Пироговкой и Новодевичьим.",
+    "en": "A green square and the Khamovniki clinics between Pirogovka and Novodevichy."
+   }
   }
  ],
  "routes": [
@@ -3062,6 +3440,12 @@
    },
    "links": [
     {
+     "id": "ostozhenka",
+     "m": 150,
+     "a": "start",
+     "b": "end"
+    },
+    {
      "id": "shvivaya-gorka",
      "m": 360,
      "a": "end",
@@ -3078,12 +3462,6 @@
      "m": 440,
      "a": "start",
      "b": "end"
-    },
-    {
-     "id": "ivanovskaya-gorka",
-     "m": 660,
-     "a": "end",
-     "b": "start"
     }
    ]
   },
@@ -3123,19 +3501,17 @@
    "streets": {
     "ru": [
      "Крымская набережная",
-     "Пушкинская набережная",
+     "Парк Горького",
      "Нескучный сад",
      "Андреевская набережная",
-     "Воробьёвская набережная",
-     "подъём на смотровую площадку"
+     "смотровая на Воробьёвых горах"
     ],
     "en": [
      "Krymskaya Embankment",
-     "Pushkinskaya Embankment",
+     "Gorky Park",
      "Neskuchny Garden",
      "Andreevskaya Embankment",
-     "Vorobyovskaya Embankment",
-     "climb to the viewpoint"
+     "Sparrow Hills viewpoint"
     ]
    },
    "links": [
@@ -3152,14 +3528,14 @@
      "b": "start"
     },
     {
-     "id": "balchug",
-     "m": 1030,
+     "id": "ostozhenka",
+     "m": 470,
      "a": "start",
-     "b": "end"
+     "b": "start"
     },
     {
-     "id": "boulevards",
-     "m": 1180,
+     "id": "devichye-walk",
+     "m": 470,
      "a": "start",
      "b": "start"
     }
@@ -3201,22 +3577,16 @@
    "streets": {
     "ru": [
      "Красная площадь",
-     "Васильевский спуск",
      "парк «Зарядье»",
      "улица Варварка",
-     "Старая площадь",
      "улица Маросейка",
-     "Армянский переулок",
      "Хохловская площадь"
     ],
     "en": [
      "Red Square",
-     "Vasilyevsky Descent",
      "Zaryadye Park",
      "Varvarka St",
-     "Staraya Square",
      "Maroseyka St",
-     "Armyansky Lane",
      "Khokhlovskaya Square"
     ]
    },
@@ -3234,16 +3604,16 @@
      "b": "start"
     },
     {
-     "id": "balchug",
-     "m": 630,
+     "id": "tverskaya",
+     "m": 490,
      "a": "start",
      "b": "start"
     },
     {
-     "id": "boulevards",
-     "m": 680,
-     "a": "end",
-     "b": "end"
+     "id": "balchug",
+     "m": 630,
+     "a": "start",
+     "b": "start"
     }
    ]
   },
@@ -3287,24 +3657,34 @@
    "streets": {
     "ru": [
      "Патриаршие пруды",
-     "Малая Бронная улица",
      "Спиридоньевский переулок",
-     "площадь Никитские Ворота",
      "Большая Никитская улица",
      "Арбатская площадь",
-     "улица Арбат"
+     "улица Арбат",
+     "Смоленская площадь"
     ],
     "en": [
      "Patriarch's Ponds",
-     "Malaya Bronnaya St",
      "Spiridonyevsky Lane",
-     "Nikitskiye Vorota Square",
      "Bolshaya Nikitskaya St",
      "Arbatskaya Square",
-     "Arbat St"
+     "Arbat St",
+     "Smolenskaya Square"
     ]
    },
    "links": [
+    {
+     "id": "tverskaya",
+     "m": 0,
+     "a": "start",
+     "b": "end"
+    },
+    {
+     "id": "presnya",
+     "m": 800,
+     "a": "start",
+     "b": "start"
+    },
     {
      "id": "khamovniki",
      "m": 870,
@@ -3356,14 +3736,16 @@
      "Большой Толмачёвский переулок",
      "Климентовский переулок",
      "Пятницкая улица",
-     "Новокузнецкая улица"
+     "Новокузнецкая улица",
+     "Большая Ордынка"
     ],
     "en": [
      "Lavrushinsky Lane",
      "Bolshoy Tolmachyovsky Lane",
      "Klimentovsky Lane",
      "Pyatnitskaya St",
-     "Novokuznetskaya St"
+     "Novokuznetskaya St",
+     "Bolshaya Ordynka"
     ]
    },
    "links": [
@@ -3376,6 +3758,12 @@
     {
      "id": "balchug",
      "m": 770,
+     "a": "start",
+     "b": "end"
+    },
+    {
+     "id": "ostozhenka",
+     "m": 1030,
      "a": "start",
      "b": "end"
     },
@@ -3430,16 +3818,20 @@
    ],
    "streets": {
     "ru": [
-     "Крымская набережная",
+     "Парк Горького",
+     "Крымский мост",
      "Пречистенская набережная",
-     "Соймоновский проезд",
+     "Берсеневская набережная",
+     "Храм Христа Спасителя",
      "улица Волхонка",
      "улица Пречистенка"
     ],
     "en": [
-     "Krymskaya Embankment",
+     "Gorky Park",
+     "Krymsky Bridge",
      "Prechistenskaya Embankment",
-     "Soymonovsky Passage",
+     "Bersenevskaya Embankment",
+     "Christ the Saviour",
      "Volkhonka St",
      "Prechistenka St"
     ]
@@ -3458,14 +3850,14 @@
      "b": "start"
     },
     {
-     "id": "balchug",
-     "m": 770,
+     "id": "ostozhenka",
+     "m": 570,
      "a": "end",
      "b": "end"
     },
     {
-     "id": "patriarch-arbat",
-     "m": 870,
+     "id": "balchug",
+     "m": 770,
      "a": "end",
      "b": "end"
     }
@@ -3510,15 +3902,19 @@
    ],
    "streets": {
     "ru": [
-     "проспект Мира",
+     "«Рабочий и колхозница»",
+     "Главный павильон ВДНХ",
+     "фонтан «Каменный цветок»",
+     "павильон «Космос»",
      "Центральная аллея ВДНХ",
-     "площадь Промышленности",
      "Останкинский пруд"
     ],
     "en": [
-     "Prospekt Mira",
+     "Worker and Kolkhoz Woman",
+     "VDNKh Main Pavilion",
+     "Stone Flower fountain",
+     "Cosmos Pavilion",
      "VDNKh Central Alley",
-     "Industry Square",
      "Ostankino Pond"
     ]
    }
@@ -3778,6 +4174,12 @@
      "m": 800,
      "a": "start",
      "b": "start"
+    },
+    {
+     "id": "sretenka",
+     "m": 970,
+     "a": "start",
+     "b": "start"
     }
    ]
   },
@@ -3844,6 +4246,12 @@
    },
    "links": [
     {
+     "id": "ostozhenka",
+     "m": 340,
+     "a": "end",
+     "b": "end"
+    },
+    {
      "id": "boulevards",
      "m": 440,
      "a": "end",
@@ -3860,12 +4268,6 @@
      "m": 770,
      "a": "end",
      "b": "start"
-    },
-    {
-     "id": "khamovniki",
-     "m": 770,
-     "a": "end",
-     "b": "end"
     }
    ]
   },
@@ -3946,6 +4348,12 @@
      "b": "end"
     },
     {
+     "id": "ostozhenka",
+     "m": 1030,
+     "a": "end",
+     "b": "end"
+    },
+    {
      "id": "boulevards",
      "m": 1170,
      "a": "end",
@@ -4018,6 +4426,18 @@
    "tr": 1,
    "links": [
     {
+     "id": "tverskaya",
+     "m": 200,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "sretenka",
+     "m": 400,
+     "a": "end",
+     "b": "start"
+    },
+    {
      "id": "kitay-gorod",
      "m": 460,
      "a": "start",
@@ -4026,12 +4446,6 @@
     {
      "id": "myasnitskaya",
      "m": 800,
-     "a": "start",
-     "b": "start"
-    },
-    {
-     "id": "balchug",
-     "m": 1080,
      "a": "start",
      "b": "start"
     }
@@ -4223,7 +4637,15 @@
     ]
    },
    "src": "tiktok",
-   "tr": 1
+   "tr": 1,
+   "links": [
+    {
+     "id": "presnya",
+     "m": 250,
+     "a": "end",
+     "b": "end"
+    }
+   ]
   },
   {
    "id": "luzhniki-kievskaya",
@@ -4292,6 +4714,614 @@
      "m": 0,
      "a": "start",
      "b": "end"
+    }
+   ]
+  },
+  {
+   "id": "ostozhenka",
+   "km": 2.6,
+   "n": {
+    "ru": "Остоженка и Золотая миля",
+    "en": "Ostozhenka and the Golden Mile"
+   },
+   "d": {
+    "ru": "От Парка культуры переулками Остоженки к Храму Христа Спасителя.",
+    "en": "From Park Kultury through the Ostozhenka lanes to Christ the Saviour."
+   },
+   "pts": [
+    [
+     55.7355,
+     37.5935
+    ],
+    [
+     55.7372,
+     37.5948
+    ],
+    [
+     55.739,
+     37.5958
+    ],
+    [
+     55.7405,
+     37.599
+    ],
+    [
+     55.742,
+     37.6012
+    ],
+    [
+     55.7437,
+     37.6035
+    ],
+    [
+     55.7446,
+     37.6054
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Парк культуры",
+     "улица Остоженка",
+     "особняк Кекушевой",
+     "Лопухинский переулок",
+     "Пречистенский переулок",
+     "Соймоновский проезд",
+     "Храм Христа Спасителя"
+    ],
+    "en": [
+     "Park Kultury metro",
+     "Ostozhenka St",
+     "Kekusheva Mansion",
+     "Lopukhinsky Lane",
+     "Prechistensky Lane",
+     "Soymonovsky Passage",
+     "Christ the Saviour"
+    ]
+   },
+   "links": [
+    {
+     "id": "devichye-walk",
+     "m": 0,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "boulevards",
+     "m": 150,
+     "a": "end",
+     "b": "start"
+    },
+    {
+     "id": "balchug",
+     "m": 340,
+     "a": "end",
+     "b": "end"
+    },
+    {
+     "id": "riverside",
+     "m": 470,
+     "a": "start",
+     "b": "start"
+    }
+   ]
+  },
+  {
+   "id": "sretenka",
+   "km": 2.4,
+   "n": {
+    "ru": "Сретенка и Трубная",
+    "en": "Sretenka and Trubnaya"
+   },
+   "d": {
+    "ru": "Подъём от Трубной площади по Рождественскому бульвару и узкой Сретенке.",
+    "en": "Up from Trubnaya Square along Rozhdestvensky Boulevard and narrow Sretenka."
+   },
+   "pts": [
+    [
+     55.7672,
+     37.6208
+    ],
+    [
+     55.768,
+     37.6248
+    ],
+    [
+     55.769,
+     37.6278
+    ],
+    [
+     55.7697,
+     37.631
+    ],
+    [
+     55.7712,
+     37.6322
+    ],
+    [
+     55.773,
+     37.633
+    ],
+    [
+     55.7745,
+     37.6335
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Трубная площадь",
+     "Рождественский бульвар",
+     "Рождественский монастырь",
+     "Печатников переулок",
+     "улица Сретенка",
+     "Большая Сухаревская площадь",
+     "Садовое кольцо"
+    ],
+    "en": [
+     "Trubnaya Square",
+     "Rozhdestvensky Blvd",
+     "Nativity Convent",
+     "Pechatnikov Lane",
+     "Sretenka St",
+     "Bolshaya Sukharevskaya Square",
+     "Garden Ring"
+    ]
+   },
+   "links": [
+    {
+     "id": "kamergersky",
+     "m": 400,
+     "a": "start",
+     "b": "end"
+    },
+    {
+     "id": "myasnitskaya",
+     "m": 970,
+     "a": "start",
+     "b": "start"
+    }
+   ]
+  },
+  {
+   "id": "presnya",
+   "km": 4.3,
+   "n": {
+    "ru": "Пресня: от зоопарка к Сити",
+    "en": "Presnya: from the zoo to the City"
+   },
+   "d": {
+    "ru": "От Баррикадной мимо зоопарка и парка Красная Пресня к небоскрёбам.",
+    "en": "From Barrikadnaya past the zoo and Krasnaya Presnya park to the towers."
+   },
+   "pts": [
+    [
+     55.76,
+     37.581
+    ],
+    [
+     55.7618,
+     37.5782
+    ],
+    [
+     55.762,
+     37.57
+    ],
+    [
+     55.7605,
+     37.56
+    ],
+    [
+     55.756,
+     37.552
+    ],
+    [
+     55.752,
+     37.544
+    ],
+    [
+     55.7495,
+     37.5375
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Кудринская площадь",
+     "Московский зоопарк",
+     "Большая Грузинская улица",
+     "улица Красная Пресня",
+     "парк «Красная Пресня»",
+     "Шмитовский проезд",
+     "Москва-Сити"
+    ],
+    "en": [
+     "Kudrinskaya Square",
+     "Moscow Zoo",
+     "Bolshaya Gruzinskaya St",
+     "Krasnaya Presnya St",
+     "Krasnaya Presnya Park",
+     "Shmitovsky Passage",
+     "Moscow City"
+    ]
+   },
+   "links": [
+    {
+     "id": "shelepikha",
+     "m": 250,
+     "a": "end",
+     "b": "end"
+    },
+    {
+     "id": "patriarch-arbat",
+     "m": 800,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "tverskaya",
+     "m": 800,
+     "a": "start",
+     "b": "end"
+    }
+   ]
+  },
+  {
+   "id": "basmanny",
+   "km": 3.4,
+   "n": {
+    "ru": "Басманный: от Елохова к Яузе",
+    "en": "Basmanny: from Yelokhovo to the Yauza"
+   },
+   "d": {
+    "ru": "Собор, Разгуляй, старые басманные улицы и выход к арт-кварталам на Яузе.",
+    "en": "The cathedral, Razgulyay, the old Basmanny streets and on to the art quarters by the Yauza."
+   },
+   "pts": [
+    [
+     55.772,
+     37.676
+    ],
+    [
+     55.77,
+     37.67
+    ],
+    [
+     55.7678,
+     37.664
+    ],
+    [
+     55.7645,
+     37.6612
+    ],
+    [
+     55.76,
+     37.66
+    ],
+    [
+     55.756,
+     37.664
+    ],
+    [
+     55.754,
+     37.669
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Богоявленский собор",
+     "площадь Разгуляй",
+     "Старая Басманная улица",
+     "Басманный тупик",
+     "Курский вокзал",
+     "Нижний Сусальный переулок",
+     "Artplay"
+    ],
+    "en": [
+     "Yelokhovo Cathedral",
+     "Razgulyay Square",
+     "Staraya Basmannaya St",
+     "Basmanny Dead End",
+     "Kursky Terminal",
+     "Nizhny Susalny Lane",
+     "Artplay"
+    ]
+   }
+  },
+  {
+   "id": "tverskaya",
+   "km": 3.1,
+   "n": {
+    "ru": "Тверская и переулки",
+    "en": "Tverskaya and its lanes"
+   },
+   "d": {
+    "ru": "От Манежной вверх по главной улице, с заходами в Столешников и к Патриаршим.",
+    "en": "Up the main street from Manezhnaya, with detours into Stoleshnikov and to Patriarch's Ponds."
+   },
+   "pts": [
+    [
+     55.7558,
+     37.6137
+    ],
+    [
+     55.759,
+     37.6115
+    ],
+    [
+     55.7622,
+     37.614
+    ],
+    [
+     55.764,
+     37.6085
+    ],
+    [
+     55.7655,
+     37.605
+    ],
+    [
+     55.7648,
+     37.5985
+    ],
+    [
+     55.7631,
+     37.5925
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Манежная площадь",
+     "улица Тверская",
+     "Столешников переулок",
+     "Большая Дмитровка",
+     "Пушкинская площадь",
+     "Большой Палашёвский переулок",
+     "Патриаршие пруды"
+    ],
+    "en": [
+     "Manezhnaya Square",
+     "Tverskaya St",
+     "Stoleshnikov Lane",
+     "Bolshaya Dmitrovka",
+     "Pushkinskaya Square",
+     "Bolshoy Palashyovsky Lane",
+     "Patriarch's Ponds"
+    ]
+   },
+   "links": [
+    {
+     "id": "patriarch-arbat",
+     "m": 0,
+     "a": "end",
+     "b": "start"
+    },
+    {
+     "id": "kamergersky",
+     "m": 200,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "kitay-gorod",
+     "m": 490,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "presnya",
+     "m": 800,
+     "a": "end",
+     "b": "start"
+    }
+   ]
+  },
+  {
+   "id": "sokolniki-walk",
+   "km": 3.6,
+   "n": {
+    "ru": "Сокольники до Оленьих прудов",
+    "en": "Sokolniki to the Olenyi Ponds"
+   },
+   "d": {
+    "ru": "По лучевым просекам из парадной части парка в настоящий лес.",
+    "en": "Along the radial avenues from the formal part of the park into real forest."
+   },
+   "pts": [
+    [
+     55.7893,
+     37.679
+    ],
+    [
+     55.792,
+     37.678
+    ],
+    [
+     55.796,
+     37.68
+    ],
+    [
+     55.7998,
+     37.683
+    ],
+    [
+     55.8035,
+     37.6855
+    ],
+    [
+     55.806,
+     37.687
+    ],
+    [
+     55.808,
+     37.688
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Сокольники",
+     "Сокольнический круг",
+     "Первый Лучевой просек",
+     "Митьковский проезд",
+     "Третий Лучевой просек",
+     "Майский просек",
+     "Оленьи пруды"
+    ],
+    "en": [
+     "Sokolniki metro",
+     "Sokolnichesky Circle",
+     "First Luchevoy Avenue",
+     "Mitkovsky Passage",
+     "Third Luchevoy Avenue",
+     "Maysky Avenue",
+     "Olenyi Ponds"
+    ]
+   }
+  },
+  {
+   "id": "nagatino",
+   "km": 4.0,
+   "n": {
+    "ru": "Нагатино и Коломенское",
+    "en": "Nagatino and Kolomenskoye"
+   },
+   "d": {
+    "ru": "От Южного речного вокзала вдоль новых набережных к царской усадьбе.",
+    "en": "From the Southern River Terminal along the new embankments to the tsar's estate."
+   },
+   "pts": [
+    [
+     55.679,
+     37.676
+    ],
+    [
+     55.6805,
+     37.668
+    ],
+    [
+     55.683,
+     37.66
+    ],
+    [
+     55.683,
+     37.6545
+    ],
+    [
+     55.677,
+     37.66
+    ],
+    [
+     55.67,
+     37.668
+    ],
+    [
+     55.667,
+     37.671
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "Южный речной вокзал",
+     "проспект Андропова",
+     "Нагатинская набережная",
+     "ЖК «Ривер Парк»",
+     "Коломенская набережная",
+     "парк «Коломенское»",
+     "церковь Вознесения"
+    ],
+    "en": [
+     "Southern River Terminal",
+     "Andropova Ave",
+     "Nagatinskaya Embankment",
+     "River Park",
+     "Kolomenskaya Embankment",
+     "Kolomenskoye Park",
+     "Church of the Ascension"
+    ]
+   }
+  },
+  {
+   "id": "devichye-walk",
+   "km": 3.3,
+   "n": {
+    "ru": "Девичье поле и Новодевичий",
+    "en": "Devichye Pole and Novodevichy"
+   },
+   "d": {
+    "ru": "Тихие Хамовники: сквер, клиники Пироговки, монастырь и пруд с отражением.",
+    "en": "Quiet Khamovniki: the green square, the Pirogovka clinics, the convent and its mirror pond."
+   },
+   "pts": [
+    [
+     55.7355,
+     37.5935
+    ],
+    [
+     55.733,
+     37.586
+    ],
+    [
+     55.73,
+     37.576
+    ],
+    [
+     55.7285,
+     37.566
+    ],
+    [
+     55.7262,
+     37.559
+    ],
+    [
+     55.7258,
+     37.5562
+    ],
+    [
+     55.724,
+     37.557
+    ]
+   ],
+   "streets": {
+    "ru": [
+     "метро Парк культуры",
+     "улица Льва Толстого",
+     "Девичье поле",
+     "Большая Пироговская улица",
+     "Новодевичий проезд",
+     "Новодевичий монастырь",
+     "Большой Новодевичий пруд"
+    ],
+    "en": [
+     "Park Kultury metro",
+     "Lva Tolstogo St",
+     "Devichye Pole",
+     "Bolshaya Pirogovskaya St",
+     "Novodevichy Passage",
+     "Novodevichy Convent",
+     "Bolshoy Novodevichy Pond"
+    ]
+   },
+   "links": [
+    {
+     "id": "ostozhenka",
+     "m": 0,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "riverside",
+     "m": 470,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "khamovniki",
+     "m": 790,
+     "a": "start",
+     "b": "start"
+    },
+    {
+     "id": "boulevards",
+     "m": 1170,
+     "a": "start",
+     "b": "start"
     }
    ]
   }

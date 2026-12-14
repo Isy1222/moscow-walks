@@ -35,9 +35,15 @@ main{flex:1;display:grid;grid-template-columns:minmax(0,1fr) 380px;min-height:0}
 .banner.on{display:block}
 .warn{position:absolute;left:12px;right:12px;bottom:28px;z-index:1100;background:var(--red);color:#fff;padding:10px 14px;border-radius:10px;font-size:14px;display:none;max-width:460px}
 .warn.on{display:block}
-.streets{display:flex;flex-wrap:wrap;gap:4px 0;align-items:center;margin:0 0 10px;padding:0;list-style:none}
-.streets li{font-size:14px}
-.streets li:not(:last-child)::after{content:" → ";color:var(--mute);white-space:pre}
+.tl{list-style:none;margin:0 0 12px;padding:0;counter-reset:s}
+.tl li{position:relative;padding:0 0 10px 30px;font-size:15px;counter-increment:s}
+.tl li::before{content:counter(s);position:absolute;left:0;top:0;width:20px;height:20px;border-radius:50%;
+  background:var(--rc,var(--ink));color:#fff;font:600 11px/20px "Golos Text",sans-serif;text-align:center}
+.tl li:not(:last-child)::after{content:"";position:absolute;left:9.5px;top:22px;bottom:2px;width:2px;background:var(--line)}
+.arw{display:block;width:0;height:0;border-left:5px solid transparent;border-right:5px solid transparent;
+  border-bottom:9px solid currentColor;filter:drop-shadow(0 0 1.5px #fff)}
+.wp{display:flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;
+  border:2px solid #fff;color:#fff;font:600 11px/1 "Golos Text",sans-serif;box-shadow:0 1px 3px rgba(0,0,0,.4)}
 .rst{font-size:13px;color:var(--mute);margin:0 0 10px}
 aside{border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;background:var(--bg)}
 .grab{display:none}
@@ -175,6 +181,8 @@ const T={
 };
 const CATS=['museum','photo','walk','route','mine'];
 const COL={museum:'#b8282d',photo:'#d98a00',walk:'#2f8a4e',route:'#1c1512',mine:'#2a6fdb'};
+const RC=['#b8282d','#1f6fb2','#2f8a4e','#c2185b','#7a4fc0','#0f8f98','#d98a00','#4a5d23'];
+const rcol=r=>RC[Math.max(0,DB.routes.findIndex(x=>x.id===r.id))%RC.length];
 const st=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
 const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}};
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -313,13 +321,26 @@ const find=id=>DB.places.find(p=>p.id===id)||
 function draw(){
   const list=items();gPin.clearLayers();gRoute.clearLayers();
   for(const r of list.filter(i=>i.cat==='route')){
-    const geo=(snapped[r.id]||r).pts,act=sel===r.id;
-    L.polyline(geo,{color:'#fff',weight:act?10:7,opacity:.75,lineCap:'round',lineJoin:'round'}).addTo(gRoute);
-    L.polyline(geo,{color:COL.route,weight:act?5:3.5,opacity:act?1:.7,lineCap:'round',lineJoin:'round'})
+    const geo=(snapped[r.id]||r).pts,act=sel===r.id,c=rcol(r);
+    L.polyline(geo,{color:'#fff',weight:act?11:7,opacity:.85,lineCap:'round',lineJoin:'round'}).addTo(gRoute);
+    L.polyline(geo,{color:c,weight:act?5.5:3,opacity:act?1:.6,lineCap:'round',lineJoin:'round'})
       .on('click',()=>select(r.id)).bindTooltip(L_(r.n)).addTo(gRoute);
     if(act){
-      L.circleMarker(geo[0],{radius:7,color:'#fff',weight:2,fillColor:COL.walk,fillOpacity:1}).addTo(gRoute);
-      L.circleMarker(geo[geo.length-1],{radius:7,color:'#fff',weight:2,fillColor:COL.red||'#b8282d',fillOpacity:1}).addTo(gRoute);
+      // стрелки направления
+      const n=geo.length,step=Math.max(2,Math.floor(n/9));
+      for(let i=step;i<n-1;i+=step){
+        const a=geo[i-1],b=geo[i+1]||geo[i];
+        const ang=Math.atan2((b[1]-a[1])*Math.cos(a[0]*Math.PI/180),b[0]-a[0])*180/Math.PI;
+        L.marker(geo[i],{interactive:false,keyboard:false,icon:L.divIcon({className:'',iconSize:[16,16],iconAnchor:[8,8],
+          html:'<span class="arw" style="transform:rotate('+ang.toFixed(0)+'deg);color:'+c+'"></span>'})}).addTo(gRoute);
+      }
+      // нумерованные остановки по исходным точкам
+      r.pts.forEach((pt,i)=>{
+        const nm=(r.streets&&(r.streets[lang]||r.streets.ru)||[])[i]||'';
+        L.marker(pt,{icon:L.divIcon({className:'',iconSize:[24,24],iconAnchor:[12,12],
+          html:'<span class="wp" style="background:'+c+'">'+(i+1)+'</span>'}),zIndexOffset:900,title:nm})
+          .bindTooltip(nm||L_(r.n)).addTo(gRoute);
+      });
     }
   }
   for(const p of list.filter(i=>i.cat!=='route')){
@@ -332,7 +353,7 @@ function draw(){
   const t=T[lang];
   const html=CATS.filter(c=>on.has(c)).map(c=>{
     const g=list.filter(i=>i.cat===c);if(!g.length)return'';
-    return `<h2 class="sec">${t[c]} · ${g.length}</h2>`+g.map(i=>`<button class="it${i.id===sel?' sel':''}" data-id="${esc(i.id)}"><i style="background:${c==='mine'?COL.mine:COL[c]}"></i><div><b>${i.tr?'★ ':''}${esc(L_(i.n)||i.name)}</b><span>${esc(c==='route'?rkm(i)+' '+t.km+' · '+fmtT(rmin(i))+' · '+L_(i.d):c==='mine'?(i.note||i.link||''):L_(i.d))}</span></div></button>`).join('')}).join('');
+    return `<h2 class="sec">${t[c]} · ${g.length}</h2>`+g.map(i=>`<button class="it${i.id===sel?' sel':''}" data-id="${esc(i.id)}"><i style="background:${c==='route'?rcol(i):(c==='mine'?COL.mine:COL[c])}"></i><div><b>${i.tr?'★ ':''}${esc(L_(i.n)||i.name)}</b><span>${esc(c==='route'?rkm(i)+' '+t.km+' · '+(snapped[i.id]?'':'≈')+fmtT(rmin(i))+' · '+L_(i.d):c==='mine'?(i.note||i.link||''):L_(i.d))}</span></div></button>`).join('')}).join('');
   if(phone())grabText();
   $('list').innerHTML=html||`<p style="padding:16px;color:var(--mute)">${t.nores}</p>`;
   if(on.has('mine')&&mine.length)$('list').insertAdjacentHTML('beforeend',`<div style="padding:12px 16px"><button class="btn" id="cp">${t.copy}</button><p id="cpm" style="font-size:14px;color:var(--mute);margin:8px 0 0">${t.mhint}</p></div>`);
@@ -351,11 +372,11 @@ function select(id,center){
     const names=sn&&sn.streets&&sn.streets.length?sn.streets:(p.streets?(p.streets[lang]||p.streets.ru):[]);
     const note=sn?t.rok:snapState==='busy'?t.rbusy:snapState==='fail'?t.rfail:'';
     const near=(p.links||[]).map(l=>{const q=DB.routes.find(x=>x.id===l.id);return q?{q,m:l.m}:null}).filter(Boolean);
-    body=`<p class="meta"><b>${fmtT(rmin(p))}</b> · ${(sn?sn.km:p.km)} ${t.km} · ${t.route1}</p>
+    body=`<p class="meta"><b>${sn?'':'≈'}${fmtT(rmin(p))}</b> · ${(sn?sn.km:p.km)} ${t.km} · ${t.route1}</p>
       <p>${esc(L_(p.d))}</p>
-      <ul class="streets">${(names||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ul>
+      <ol class="tl" style="--rc:${rcol(p)}">${(names||[]).map(n=>`<li>${esc(n)}</li>`).join('')}</ol>
       ${note?`<p class="rst">${note}</p>`:''}
-      ${near.length?`<div class="cont"><h4>${t.cont}</h4>${near.map(x=>`<button class="lnk" data-go="${esc(x.q.id)}"><b>${esc(L_(x.q.n))}</b><span>${t.walkto} ${x.m<50?'&lt;50':x.m} ${t.mtr} · ${fmtT(rmin(x.q))}</span></button>`).join('')}</div>`:''}`}
+      ${near.length?`<div class="cont"><h4>${t.cont}</h4>${near.map(x=>`<button class="lnk" data-go="${esc(x.q.id)}"><b>${esc(L_(x.q.n))}</b><span>${t.walkto} ${x.m<50?'&lt;50':x.m} ${t.mtr} · ${snapped[x.q.id]?'':'≈'}${fmtT(rmin(x.q))}</span></button>`).join('')}</div>`:''}`}
   else{ll=[p.lat,p.lon];if(center)map.setView(ll,Math.max(map.getZoom(),16));
     body=p.cat==='mine'
       ?`${p.note?`<p>${esc(p.note)}</p>`:''}${p.link?`<p><a href="${esc(p.link)}" target="_blank" rel="noopener">${t.src} ↗</a></p>`:''}`
